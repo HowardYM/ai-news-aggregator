@@ -137,8 +137,222 @@ def load_history():
 # ====================================
 
 
+
+# ====================================
+# RSS security configuration
+# ====================================
+
+import time
+import ipaddress
+
+from urllib.request import (
+    HTTPRedirectHandler,
+    build_opener
+)
+
+MAX_FEED_BYTES = 10 * 1024 * 1024
+MAX_TITLE_LENGTH = 1000
+MAX_LINK_LENGTH = 4096
+REQUEST_TIMEOUT = 45
+
+ALLOWED_FEED_HOSTS = {
+    "openai.com",
+    "www.openai.com",
+    "deepmind.google",
+    "www.deepmind.google",
+    "huggingface.co",
+    "www.huggingface.co",
+    "blogs.nvidia.com",
+    "techmeme.com",
+    "www.techmeme.com",
+    "techcrunch.com",
+    "www.techcrunch.com",
+    "theverge.com",
+    "www.theverge.com",
+    "newsletter.semianalysis.com",
+    "semianalysis.com",
+    "www.semianalysis.com"
+}
+
+
+# ====================================
+# Validate RSS request URLs
+# ====================================
+
+def valid_feed_url(url):
+    try:
+        parsed = urlsplit(url)
+
+        return (
+            parsed.scheme == "https"
+            and parsed.hostname in ALLOWED_FEED_HOSTS
+            and parsed.username is None
+            and parsed.password is None
+            and parsed.port in (None, 443)
+        )
+
+    except ValueError:
+        return False
+
+
+class SafeRedirectHandler(HTTPRedirectHandler):
+
+    def redirect_request(
+        self, req, fp, code, msg, headers, newurl
+    ):
+
+        if not valid_feed_url(newurl):
+            raise ValueError("Unsafe RSS redirect blocked")
+
+        return super().redirect_request(
+            req, fp, code, msg, headers, newurl
+        )
+
+
+# ====================================
+# Validate article links
+# ====================================
+
+def valid_article_link(link):
+
+    if not link or len(link) > MAX_LINK_LENGTH:
+        return False
+
+    if "\\" in link:
+        return False
+
+    if any(
+        c.isspace() or ord(c) < 32 or ord(c) == 127
+        for c in link
+    ):
+        return False
+
+    try:
+        parsed = urlsplit(link)
+
+        if parsed.scheme not in ("https", "http"):
+            return False
+
+        if parsed.username is not None:
+            return False
+
+        if parsed.password is not None:
+            return False
+
+        host = (parsed.hostname or "").lower().rstrip(".")
+
+        if not host or "%" in host:
+            return False
+
+        if parsed.port not in (None, 80, 443):
+            return False
+
+        if host == "localhost":
+            return False
+
+        if host.endswith((
+            ".localhost",
+            ".local",
+            ".internal",
+            ".lan",
+            ".home.arpa"
+        )):
+            return False
+
+        try:
+            ipaddress.ip_address(host)
+
+            # Article links should use public domain names.
+            return False
+
+        except ValueError:
+            pass
+
+        if "." not in host:
+            return False
+
+        if host.split(".")[-1].isdigit():
+            return False
+
+        return True
+
+    except ValueError:
+        return False
+
+
+# ====================================
+# Download RSS with a size limit
+# ====================================
+
+def download_feed(url):
+
+    if not valid_feed_url(url):
+        raise ValueError("RSS URL is not allowed")
+
+    opener = build_opener(SafeRedirectHandler())
+
+    request = Request(
+        url,
+        headers={
+            "User-Agent":
+                "GlobalTechIntelligence/1.3 RSS Reader",
+            "Accept":
+                "application/rss+xml, application/atom+xml, "
+                "application/xml, text/xml, */*",
+            "Accept-Encoding": "identity"
+        }
+    )
+
+    with opener.open(
+        request,
+        timeout=REQUEST_TIMEOUT
+    ) as response:
+
+        final_url = response.geturl()
+
+        if not valid_feed_url(final_url):
+            raise ValueError("Unsafe final RSS URL")
+
+        encoding = response.headers.get(
+            "Content-Encoding", "identity"
+        ).lower().strip()
+
+        if encoding not in ("", "identity"):
+            raise ValueError("Unexpected content encoding")
+
+        declared_size = response.headers.get(
+            "Content-Length"
+        )
+
+        if declared_size is not None:
+            declared_size = int(declared_size)
+
+            if declared_size < 0:
+                raise ValueError("Invalid content length")
+
+            if declared_size > MAX_FEED_BYTES:
+                raise ValueError("RSS file exceeds size limit")
+
+        content = response.read(MAX_FEED_BYTES + 1)
+
+        if len(content) > MAX_FEED_BYTES:
+            raise ValueError("RSS download exceeds 10 MiB")
+
+        if (
+            declared_size is not None
+            and not response.headers.get("Transfer-Encoding")
+            and len(content) != declared_size
+        ):
+            raise ValueError("Incomplete RSS download")
+
+    return content, final_url
+
+
+# ====================================
+# Fetch one RSS source
+# ====================================
+
 def fetch_source(source):
-    import time
 
     urls = [source["url"]]
 
@@ -149,23 +363,21 @@ def fetch_source(source):
     last_error = None
 
     for url in urls:
+
         for attempt in range(3):
+
             try:
+
                 print(f"  Attempt {attempt + 1}/3: {url}")
 
-                request = Request(
-                    url,
-                    headers={
-                        "User-Agent": "GlobalTechIntelligence/1.2 RSS Reader",
-                        "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*",
-                        "Accept-Encoding": "identity"
+                content, final_url = download_feed(url)
+
+                candidate = feedparser.parse(
+                    content,
+                    response_headers={
+                        "content-location": final_url
                     }
                 )
-
-                with urlopen(request, timeout=45) as response:
-                    content = response.read()
-
-                candidate = feedparser.parse(content)
 
                 if not candidate.entries:
                     raise RuntimeError("No RSS entries found")
@@ -174,7 +386,9 @@ def fetch_source(source):
                 break
 
             except Exception as error:
+
                 last_error = error
+
                 print(f"  [RETRY] {error}")
 
                 if attempt < 2:
@@ -186,27 +400,34 @@ def fetch_source(source):
     if feed is None:
         raise RuntimeError(str(last_error))
 
-
     items = []
+    skipped = 0
 
     for entry in feed.entries[:MAX_ITEMS_PER_SOURCE]:
 
         title = unescape(
-            entry.get("title", "")
-        ).strip()
+            str(entry.get("title", ""))
+        )
 
-        link = entry.get("link", "").strip()
+        title = " ".join(title.split())
 
-        if not title or not link:
+        link = str(entry.get("link", "")).strip()
+
+        if not title:
+            skipped += 1
             continue
 
-        parsed_link = urlsplit(link)
-
-        if parsed_link.scheme not in ("https", "http"):
+        if not valid_article_link(link):
+            skipped += 1
             continue
 
-        if not parsed_link.netloc:
-            continue
+        title = title[:MAX_TITLE_LENGTH]
+
+        try:
+            published = get_published(entry)
+
+        except (ValueError, OverflowError, OSError):
+            published = ""
 
         items.append({
             "title": title,
@@ -217,14 +438,19 @@ def fetch_source(source):
                 title,
                 source["category"]
             ),
-            "published": get_published(entry),
+            "published": published,
             "collected_at": now_utc()
         })
+
+    if skipped:
+        print(f"  [SECURITY] Skipped entries: {skipped}")
 
     if not items:
         raise RuntimeError("No valid articles found")
 
     return items
+
+
 
 
 # ====================================

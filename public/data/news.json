@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T05:03:16.008466+00:00",
-  "total": 145,
-  "new_count": 42,
+  "updated_at": "2026-12-10T07:24:06.404571+00:00",
+  "total": 152,
+  "new_count": 7,
   "active_sources": 8,
   "total_sources": 8,
   "source_status": [
@@ -47,6 +47,69 @@
     }
   ],
   "items": [
+    {
+      "title": "Nvidia's stock rally after Jensen Huang's reinstatement was driven by Trump's backing rather than Huang's return, as gains faded during congressional hearings (Robert Armstrong/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p7#a261210p7",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T07:05:02+00:00",
+      "collected_at": "2026-12-10T07:23:49.645756+00:00"
+    },
+    {
+      "title": "Bengaluru-based Oolka, which develops a personal finance AI agent, raised a $45M Series B led by Bessemer, with Prosus, Accel, Lightspeed, and Z47 participating (Harsh Upadhyay/Entrackr)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p6#a261210p6",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T06:50:01+00:00",
+      "collected_at": "2026-12-10T07:23:49.645791+00:00"
+    },
+    {
+      "title": "EU Employment Commissioner Roxana Mînzatu says companies should not delegate HR processes to AI without human oversight as the EC prepares workplace AI rules (Barbara Moens/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p5#a261210p5",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T06:10:13+00:00",
+      "collected_at": "2026-12-10T07:23:49.646470+00:00"
+    },
+    {
+      "title": "NYC Mayor Zohran Mamdani and the City Council reach a deal on the Delivery Protection Act, a bill to regulate Amazon's hiring of delivery workers in the city (New York Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p4#a261210p4",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T05:55:24+00:00",
+      "collected_at": "2026-12-10T07:23:49.646509+00:00"
+    },
+    {
+      "title": "Some Chinese companies are exploring ways to rent access to Nvidia AI chips in the US to bypass tighter US export rules on remote access from Southeast Asia (Wall Street Journal)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p3#a261210p3",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-10T05:50:01+00:00",
+      "collected_at": "2026-12-10T07:23:49.646538+00:00"
+    },
+    {
+      "title": "Auterion, which develops software and avionics for autonomous systems including drone swarms, raised a $150M Series C led by Valor Equity at a $1.75B valuation (Sylvia Pfeifer/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p2#a261210p2",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T05:40:22+00:00",
+      "collected_at": "2026-12-10T07:23:49.646568+00:00"
+    },
+    {
+      "title": "Australia eSafety Commissioner survey: more children aged 10 to 15 reported accessing eight of the 10 restricted platforms after the under-16 social media ban (Angus Whitley/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p1#a261210p1",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T05:10:09+00:00",
+      "collected_at": "2026-12-10T07:23:49.646599+00:00"
+    },
     {
       "title": "Mattel says it has no AI toys in development, amid safety concerns; Mattel announced a collaboration with OpenAI in June 2025 to create AI-powered products (Jared Perlo/NBC News)",
       "title_zh": "",

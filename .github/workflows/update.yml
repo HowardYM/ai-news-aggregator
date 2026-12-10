@@ -6,8 +6,7 @@ on:
     - cron: '17 */3 * * *'
   workflow_dispatch:
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
   group: news-update
@@ -15,38 +14,116 @@ concurrency:
 
 jobs:
   update-news:
+
+    if: github.ref == 'refs/heads/main'
+
     runs-on: ubuntu-latest
+
     timeout-minutes: 20
 
+    permissions:
+      contents: write
+
     steps:
+
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: main
+          fetch-depth: 1
 
       - name: Set up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
         with:
           python-version: '3.14'
 
-      - name: Install dependencies
-        run: python -m pip install -r requirements.txt
+      - name: Install pinned dependencies
+        run: |
+          python -m pip install --disable-pip-version-check --no-deps --only-binary=:all: -r requirements.txt
+          python -m pip check
+
+      - name: Check Python syntax
+        run: |
+          python -m py_compile scripts/fetch_feeds.py
+
+      - name: Back up existing news data
+        run: |
+          cp public/data/news.json "$RUNNER_TEMP/news_before_update.json"
 
       - name: Fetch global tech news
-        run: python -u scripts/fetch_feeds.py
+        run: |
+          python -u scripts/fetch_feeds.py
 
       - name: Validate news data
         run: |
-          python -c "import json; d=json.load(open('public/data/news.json', encoding='utf-8')); assert d['items']; print('Total articles:', len(d['items']))"
+          python - <<'PY'
+          import json
+          import os
+
+          from pathlib import Path
+          from scripts.fetch_feeds import valid_article_link
+
+          path = Path("public/data/news.json")
+
+          old_path = (
+              Path(os.environ["RUNNER_TEMP"])
+              / "news_before_update.json"
+          )
+
+          data = json.loads(
+              path.read_text(encoding="utf-8")
+          )
+
+          old_data = json.loads(
+              old_path.read_text(encoding="utf-8")
+          )
+
+          items = data["items"]
+
+          assert items, "News data is empty"
+
+          assert data["total"] == len(items), \
+              "Incorrect total count"
+
+          assert 1 <= data["active_sources"] <= 8, \
+              "Invalid source count"
+
+          links = [
+              item["link"] for item in items
+          ]
+
+          assert len(links) == len(set(links)), \
+              "Duplicate article links"
+
+          assert all(
+              valid_article_link(link)
+              for link in links
+          ), "Invalid article link detected"
+
+          old_links = {
+              item["link"]
+              for item in old_data["items"]
+          }
+
+          assert old_links <= set(links), \
+              "Historical news data was lost"
+
+          print("News data validation passed")
+          print("Previous articles:", len(old_links))
+          print("Current articles:", len(items))
+          print("Active sources:", data["active_sources"])
+          PY
 
       - name: Commit updated news
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add public/data/news.json
+          git add -- public/data/news.json
 
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
             git commit -m "Auto update global tech news"
-            git push
+            git push origin HEAD:main
           fi
