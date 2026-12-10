@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T07:24:06.404571+00:00",
-  "total": 152,
-  "new_count": 7,
+  "updated_at": "2026-12-10T07:47:55.623169+00:00",
+  "total": 153,
+  "new_count": 1,
   "active_sources": 8,
   "total_sources": 8,
   "source_status": [
@@ -47,6 +47,15 @@
     }
   ],
   "items": [
+    {
+      "title": "Anthropic finds that Claude models can learn some misaligned behaviors from their pretraining data and that standard post-training doesn't reliably remove them (Anthropic)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p8#a261210p8",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T07:30:02+00:00",
+      "collected_at": "2026-12-10T07:47:54.528412+00:00"
+    },
     {
       "title": "Nvidia's stock rally after Jensen Huang's reinstatement was driven by Trump's backing rather than Huang's return, as gains faded during congressional hearings (Robert Armstrong/Financial Times)",
       "title_zh": "",
