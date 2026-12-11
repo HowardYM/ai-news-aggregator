@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T02:36:38.489640+00:00",
-  "total": 196,
-  "new_count": 43,
+  "updated_at": "2026-12-11T19:29:36.134059+00:00",
+  "total": 224,
+  "new_count": 28,
   "active_sources": 8,
   "total_sources": 8,
   "source_status": [
@@ -48,6 +48,231 @@
   ],
   "items": [
     {
+      "title": "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day (Zac Hall/9to5Mac)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261211/p22#a261211p22",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-11T19:25:01+00:00",
+      "collected_at": "2026-12-11T19:29:35.412164+00:00"
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra can natively process audio and video together instead of as still images and transcripts, making video faster and cheaper to analyze (Emma Roth/The Verge)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261211/p21#a261211p21",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-11T19:21:01+00:00",
+      "collected_at": "2026-12-11T19:29:35.412190+00:00"
+    },
+    {
+      "title": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261211/p20#a261211p20",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-11T19:11:20+00:00",
+      "collected_at": "2026-12-11T19:29:35.412211+00:00"
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-11T19:00:00+00:00",
+      "collected_at": "2026-12-11T19:29:35.632297+00:00"
+    },
+    {
+      "title": "Gavin Newsom signs his fifth AI EO this year on his way out of office, ordering emergency AI shutoff guidance, RSI monitoring metrics, and stronger encryption (Politico)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261211/p19#a261211p19",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-11T18:45:02+00:00",
+      "collected_at": "2026-12-11T19:29:35.412229+00:00"
+    },
+    {
+      "title": "Sources: US officials and AI labs discuss \"soft nationalization\", like classifying frontier research, but many top researchers would struggle to get clearances (Axios)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261211/p18#a261211p18",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-11T18:10:02+00:00",
+      "collected_at": "2026-12-11T19:29:35.412246+00:00"
+    },
+    {
+      "title": "Source: Netflix won the US rights to the 2030 and 2034 men's World Cups in a $3.75B-$4B deal, topping the next highest bid by $700M; Fox paid $485M for 2026 (New York Post)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261211/p17#a261211p17",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-11T18:01:43+00:00",
+      "collected_at": "2026-12-11T19:29:35.412263+00:00"
+    },
+    {
+      "title": "Brazil's Congress approves a 5% digital services tax on companies with €750M+ in global turnover, likely hitting Meta and Google, despite US tariff threats (Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261211/p16#a261211p16",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-11T17:45:01+00:00",
+      "collected_at": "2026-12-11T19:29:35.412295+00:00"
+    },
+    {
+      "title": "Perfect, which lets users scroll personalized AI shopping videos generated in real time, faces backlash; it raised a $70M seed from Index, Sequoia, and others (Business Insider)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261211/p15#a261211p15",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-11T17:10:02+00:00",
+      "collected_at": "2026-12-11T19:29:35.412313+00:00"
+    },
+    {
+      "title": "HashiCorp suspends its HCP Terraform cloud service after unauthorized access, days after restricting new releases over malicious activity in its build systems (Sinisa Markovic/Help Net Security)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261211/p14#a261211p14",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-11T16:35:51+00:00",
+      "collected_at": "2026-12-11T19:29:35.412330+00:00"
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source": "TechCrunch",
+      "category": "芯片算力",
+      "published": "2026-12-11T16:10:27+00:00",
+      "collected_at": "2026-12-11T19:29:35.508964+00:00"
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-11T16:05:06+00:00",
+      "collected_at": "2026-12-11T19:29:35.508990+00:00"
+    },
+    {
+      "title": "Google puts TensorFlow into maintenance mode with version 2.22 and recommends Keras 3, JAX, or TorchTPU, which runs PyTorch on TPUs, for new generative AI work (Joab Jackson/The Register)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261211/p13#a261211p13",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-11T16:00:14+00:00",
+      "collected_at": "2026-12-11T19:29:35.412345+00:00"
+    },
+    {
+      "title": "Jensen Huang had another bad day in Congress",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-11T15:59:27+00:00",
+      "collected_at": "2026-12-11T19:29:35.509009+00:00"
+    },
+    {
+      "title": "Anthropic's Risk Report update: misalignment risk is still \"low\" but has risen as its more capable \"Model 7\" is harder to assess, AI R&D risk is now \"uncertain\" (Anthropic)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261211/p12#a261211p12",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-11T15:30:01+00:00",
+      "collected_at": "2026-12-11T19:29:35.412368+00:00"
+    },
+    {
+      "title": "The minimalist phones are starting to figure it out",
+      "title_zh": "",
+      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-11T15:00:00+00:00",
+      "collected_at": "2026-12-11T19:29:35.632323+00:00"
+    },
+    {
+      "title": "Easing power grid congestion",
+      "title_zh": "",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "category": "模型更新",
+      "published": "2026-12-11T14:59:34+00:00",
+      "collected_at": "2026-12-11T19:29:34.554393+00:00"
+    },
+    {
+      "title": "Volkswagen plans to develop custom chips to power functions like driver assistance, turning a factory in Dresden, Germany into a semiconductor research hub (William Wilkes/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261211/p11#a261211p11",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-11T14:55:01+00:00",
+      "collected_at": "2026-12-11T19:29:35.412383+00:00"
+    },
+    {
+      "title": "The FDIC approves a final rule implementing the GENIUS Act, creating a pathway for agency-supervised banks to issue payment stablecoins through subsidiaries (Danny Park/The Block)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261211/p10#a261211p10",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-11T13:55:01+00:00",
+      "collected_at": "2026-12-11T19:29:35.412398+00:00"
+    },
+    {
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "title_zh": "",
+      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-11T13:00:00+00:00",
+      "collected_at": "2026-12-11T19:29:35.632364+00:00"
+    },
+    {
+      "title": "Meta’s Muse Charm is a little too cute",
+      "title_zh": "",
+      "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-11T13:00:00+00:00",
+      "collected_at": "2026-12-11T19:29:35.632346+00:00"
+    },
+    {
+      "title": "A survey of 5,000 Europeans in six countries shows 52% support Tesla's self-driving software and 33% oppose, as the EU prepares to vote to approve its rollout (Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261211/p9#a261211p9",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-11T12:55:08+00:00",
+      "collected_at": "2026-12-11T19:29:35.412414+00:00"
+    },
+    {
+      "title": "Karman Industries, which is building a heat processing unit for cooling data centers, raised $320M co-led by Interlagos and Riot Ventures at a $1.6B valuation (Micah Barkley/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261211/p8#a261211p8",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-11T12:50:29+00:00",
+      "collected_at": "2026-12-11T19:29:35.412429+00:00"
+    },
+    {
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-11T09:07:13+00:00",
+      "collected_at": "2026-12-11T19:29:35.632386+00:00"
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-11T07:41:20+00:00",
+      "collected_at": "2026-12-11T19:29:35.509027+00:00"
+    },
+    {
       "title": "Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was \"alarmed about the reckless pace of AI development\" at the company (Rebecca Bellan/TechCrunch)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261210/p54#a261210p54",
@@ -73,6 +298,33 @@
       "category": "产品应用",
       "published": "2026-12-11T00:55:42+00:00",
       "collected_at": "2026-12-11T02:36:37.446664+00:00"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "title_zh": "",
+      "link": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face",
+      "category": "模型更新",
+      "published": "2026-12-11T00:00:00+00:00",
+      "collected_at": "2026-12-11T19:29:34.800620+00:00"
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "title_zh": "",
+      "link": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face",
+      "category": "模型更新",
+      "published": "2026-12-11T00:00:00+00:00",
+      "collected_at": "2026-12-11T19:29:34.800596+00:00"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "title_zh": "",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-11T00:00:00+00:00",
+      "collected_at": "2026-12-11T19:29:34.421615+00:00"
     },
     {
       "title": "OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December (Mark Stenberg/Adweek)",
