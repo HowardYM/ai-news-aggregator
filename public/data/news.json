@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T07:47:55.623169+00:00",
-  "total": 153,
-  "new_count": 1,
+  "updated_at": "2026-12-11T02:36:38.489640+00:00",
+  "total": 196,
+  "new_count": 43,
   "active_sources": 8,
   "total_sources": 8,
   "source_status": [
@@ -47,6 +47,366 @@
     }
   ],
   "items": [
+    {
+      "title": "Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was \"alarmed about the reckless pace of AI development\" at the company (Rebecca Bellan/TechCrunch)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p54#a261210p54",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-11T01:45:01+00:00",
+      "collected_at": "2026-12-11T02:36:37.366311+00:00"
+    },
+    {
+      "title": "Sources: Plaid has hired bankers for an IPO that could come in Q1 2027 and could seek a valuation of around $15B or more, up from $8B earlier this year (Wall Street Journal)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p53#a261210p53",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-11T01:00:49+00:00",
+      "collected_at": "2026-12-11T02:36:37.366359+00:00"
+    },
+    {
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-11T00:55:42+00:00",
+      "collected_at": "2026-12-11T02:36:37.446664+00:00"
+    },
+    {
+      "title": "OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December (Mark Stenberg/Adweek)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p52#a261210p52",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T23:45:00+00:00",
+      "collected_at": "2026-12-11T02:36:37.366403+00:00"
+    },
+    {
+      "title": "At a hearing, Trump's cyber director nominee Kirsten Davies endorsed a reporting requirement for rogue AI incidents, refused to call January 6 an attack, more (Eric Geller/Cybersecurity Dive)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p51#a261210p51",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T22:40:02+00:00",
+      "collected_at": "2026-12-11T02:36:37.366442+00:00"
+    },
+    {
+      "title": "Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+ (Julie Bort/TechCrunch)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p50#a261210p50",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T22:10:00+00:00",
+      "collected_at": "2026-12-11T02:36:37.366480+00:00"
+    },
+    {
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "title_zh": "",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-10T21:59:56+00:00",
+      "collected_at": "2026-12-11T02:36:37.537569+00:00"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "title_zh": "",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge",
+      "category": "芯片算力",
+      "published": "2026-12-10T21:28:16+00:00",
+      "collected_at": "2026-12-11T02:36:37.537620+00:00"
+    },
+    {
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch",
+      "category": "芯片算力",
+      "published": "2026-12-10T21:20:03+00:00",
+      "collected_at": "2026-12-11T02:36:37.446713+00:00"
+    },
+    {
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-10T21:14:59+00:00",
+      "collected_at": "2026-12-11T02:36:37.446757+00:00"
+    },
+    {
+      "title": "AI agent Instinct launches its own app and expands to Android; CEO says it will stay free as costs fall, and its deals could take up to 20%-30% per transaction (Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p49#a261210p49",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T20:55:04+00:00",
+      "collected_at": "2026-12-11T02:36:37.366539+00:00"
+    },
+    {
+      "title": "Nasdaq plans to launch Latitude ATS, a trading venue for tokenized stocks, in Q2 2027; Cboe explores bringing its listed ETFs and stocks on chain with Ondo (Tanaya Macheel/CNBC)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p48#a261210p48",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T20:45:01+00:00",
+      "collected_at": "2026-12-11T02:36:37.366579+00:00"
+    },
+    {
+      "title": "Apple releases HomeView 27.3, adding support for third-party \"conversational apps\", which include AI chatbot apps like ChatGPT, Claude, and Gemini (Ryan Christoffel/9to5Mac)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p47#a261210p47",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T20:35:01+00:00",
+      "collected_at": "2026-12-11T02:36:37.366617+00:00"
+    },
+    {
+      "title": "ZaiNar, which turns wireless networks into 3D spatial sensors for robots, raised a $190M Series A2 at a $3.5B post-money valuation, up from $1B+ in February (Chris Metinko/Axios)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p46#a261210p46",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T20:25:02+00:00",
+      "collected_at": "2026-12-11T02:36:37.366653+00:00"
+    },
+    {
+      "title": "Sources: Nscale is holding talks on urgently raising capital, including the option of selling its flagship West Virginia site, as its $35B IPO is delayed (Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p45#a261210p45",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T19:50:01+00:00",
+      "collected_at": "2026-12-11T02:36:37.366689+00:00"
+    },
+    {
+      "title": "Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation, bringing its total funding to $132M+ (Aaron Holmes/The Information)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p44#a261210p44",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T19:45:02+00:00",
+      "collected_at": "2026-12-11T02:36:37.366724+00:00"
+    },
+    {
+      "title": "Affirm wins FDIC approval for an industrial bank to take deposits and originate loans, set to open in July 2027; rivals Klarna and Block already have banks (MacKenzie Sigalos/CNBC)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p43#a261210p43",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T19:35:16+00:00",
+      "collected_at": "2026-12-11T02:36:37.366760+00:00"
+    },
+    {
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "title_zh": "",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-10T19:29:32+00:00",
+      "collected_at": "2026-12-11T02:36:37.537665+00:00"
+    },
+    {
+      "title": "Anthropic's Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro, Max, Ultra, and Team subscribers (Claude)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p42#a261210p42",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T19:20:01+00:00",
+      "collected_at": "2026-12-11T02:36:37.366796+00:00"
+    },
+    {
+      "title": "The Open Data Behind Nemotron Models",
+      "title_zh": "",
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face",
+      "category": "模型更新",
+      "published": "2026-12-10T19:15:09+00:00",
+      "collected_at": "2026-12-11T02:36:36.954879+00:00"
+    },
+    {
+      "title": "Jensen Huang tells the Intelligence Committee his affair and device handling \"reflected poor judgment about security\", and admits he held security clearances (CNBC)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p41#a261210p41",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T19:15:01+00:00",
+      "collected_at": "2026-12-11T02:36:37.366831+00:00"
+    },
+    {
+      "title": "Jensen Huang tells Congress that Nvidia plans to retain ownership of systems supplied to regional clouds, rather than sell them, giving it visibility into users (Michael Acton/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261210/p40#a261210p40",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-10T19:05:00+00:00",
+      "collected_at": "2026-12-11T02:36:37.366867+00:00"
+    },
+    {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-10T18:49:39+00:00",
+      "collected_at": "2026-12-11T02:36:37.446797+00:00"
+    },
+    {
+      "title": "Cryptography for normies",
+      "title_zh": "",
+      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-10T17:37:01+00:00",
+      "collected_at": "2026-12-11T02:36:37.537704+00:00"
+    },
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "title_zh": "",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "Google DeepMind",
+      "category": "模型更新",
+      "published": "2026-12-10T17:06:40+00:00",
+      "collected_at": "2026-12-11T02:36:36.581379+00:00"
+    },
+    {
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "title_zh": "",
+      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "source": "NVIDIA",
+      "category": "芯片算力",
+      "published": "2026-12-10T17:00:35+00:00",
+      "collected_at": "2026-12-11T02:36:37.161343+00:00"
+    },
+    {
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-10T16:39:55+00:00",
+      "collected_at": "2026-12-11T02:36:37.446836+00:00"
+    },
+    {
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-10T16:00:00+00:00",
+      "collected_at": "2026-12-11T02:36:37.446875+00:00"
+    },
+    {
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-10T15:20:13+00:00",
+      "collected_at": "2026-12-11T02:36:37.446917+00:00"
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "title_zh": "",
+      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face",
+      "category": "模型更新",
+      "published": "2026-12-10T15:05:52+00:00",
+      "collected_at": "2026-12-11T02:36:36.954924+00:00"
+    },
+    {
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "title_zh": "",
+      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-10T15:00:00+00:00",
+      "collected_at": "2026-12-11T02:36:37.537748+00:00"
+    },
+    {
+      "title": "Investing in San Francisco",
+      "title_zh": "",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-10T15:00:00+00:00",
+      "collected_at": "2026-12-11T02:36:33.249945+00:00"
+    },
+    {
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch",
+      "category": "芯片算力",
+      "published": "2026-12-10T14:58:02+00:00",
+      "collected_at": "2026-12-11T02:36:37.446956+00:00"
+    },
+    {
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "title_zh": "",
+      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-10T14:00:00+00:00",
+      "collected_at": "2026-12-11T02:36:37.537790+00:00"
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "title_zh": "",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-10T14:00:00+00:00",
+      "collected_at": "2026-12-11T02:36:33.250009+00:00"
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "title_zh": "",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind",
+      "category": "模型更新",
+      "published": "2026-12-10T13:59:25+00:00",
+      "collected_at": "2026-12-11T02:36:36.581426+00:00"
+    },
+    {
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-10T13:00:00+00:00",
+      "collected_at": "2026-12-11T02:36:37.446995+00:00"
+    },
+    {
+      "title": "Additional privacy information for Australian users",
+      "title_zh": "",
+      "link": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-10T12:00:00+00:00",
+      "collected_at": "2026-12-11T02:36:33.250053+00:00"
+    },
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "title_zh": "",
+      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face",
+      "category": "芯片算力",
+      "published": "2026-12-10T09:18:08+00:00",
+      "collected_at": "2026-12-11T02:36:36.954961+00:00"
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "title_zh": "",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-10T08:00:00+00:00",
+      "collected_at": "2026-12-11T02:36:33.250092+00:00"
+    },
     {
       "title": "Anthropic finds that Claude models can learn some misaligned behaviors from their pretraining data and that standard post-training doesn't reliably remove them (Anthropic)",
       "title_zh": "",
@@ -280,6 +640,33 @@
       "category": "行业动态",
       "published": "2026-12-10T00:00:59+00:00",
       "collected_at": "2026-12-10T04:48:41.249333+00:00"
+    },
+    {
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "title_zh": "",
+      "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face",
+      "category": "模型更新",
+      "published": "2026-12-10T00:00:00+00:00",
+      "collected_at": "2026-12-11T02:36:36.955074+00:00"
+    },
+    {
+      "title": "Accelerating Color’s beta development with open models",
+      "title_zh": "",
+      "link": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face",
+      "category": "模型更新",
+      "published": "2026-12-10T00:00:00+00:00",
+      "collected_at": "2026-12-11T02:36:36.955036+00:00"
+    },
+    {
+      "title": "Phonon TTS now speaks 15 languages",
+      "title_zh": "",
+      "link": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face",
+      "category": "模型更新",
+      "published": "2026-12-10T00:00:00+00:00",
+      "collected_at": "2026-12-11T02:36:36.954997+00:00"
     },
     {
       "title": "OpenAI says it's testing, with a small group, the ability for its Dots agents to place outbound phone calls on users' behalf; the agents disclose they're AI (Natalie Lung/Bloomberg)",
