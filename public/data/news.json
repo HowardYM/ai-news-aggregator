@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T11:02:47.293953+00:00",
-  "total": 244,
-  "new_count": 20,
+  "updated_at": "2026-12-13T04:23:06.436121+00:00",
+  "total": 262,
+  "new_count": 18,
   "active_sources": 8,
   "total_sources": 8,
   "source_status": [
@@ -47,6 +47,168 @@
     }
   ],
   "items": [
+    {
+      "title": "Peru's central bank pilots TAPP, an open payments platform modeled after India's UPI, to challenge Yape, used by half of the country's population (Carla Samon Ros/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261212/p22#a261212p22",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-13T04:10:00+00:00",
+      "collected_at": "2026-12-13T04:23:05.313917+00:00"
+    },
+    {
+      "title": "Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access (Anthropic)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261212/p21#a261212p21",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-13T03:10:01+00:00",
+      "collected_at": "2026-12-13T04:23:05.313964+00:00"
+    },
+    {
+      "title": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently (Derek Thompson)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261212/p20#a261212p20",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-12T22:11:06+00:00",
+      "collected_at": "2026-12-13T04:23:05.314007+00:00"
+    },
+    {
+      "title": "Deep dive on the online gambling boom's effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ's AG unveiled rules to flag at-risk bettors (NBC News)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261212/p19#a261212p19",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-12T21:26:04+00:00",
+      "collected_at": "2026-12-13T04:23:05.314047+00:00"
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-12T20:50:56+00:00",
+      "collected_at": "2026-12-13T04:23:05.391272+00:00"
+    },
+    {
+      "title": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X's Lovot, Sharp's Poketomo, and more (Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261212/p18#a261212p18",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-12T20:26:06+00:00",
+      "collected_at": "2026-12-13T04:23:05.314086+00:00"
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-12T19:13:02+00:00",
+      "collected_at": "2026-12-13T04:23:05.482178+00:00"
+    },
+    {
+      "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261212/p17#a261212p17",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-12T19:00:01+00:00",
+      "collected_at": "2026-12-13T04:23:05.314144+00:00"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-12T18:00:00+00:00",
+      "collected_at": "2026-12-13T04:23:05.391321+00:00"
+    },
+    {
+      "title": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261212/p16#a261212p16",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-12T17:56:08+00:00",
+      "collected_at": "2026-12-13T04:23:05.314181+00:00"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-12T17:27:55+00:00",
+      "collected_at": "2026-12-13T04:23:05.391360+00:00"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "title_zh": "",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-12T17:24:57+00:00",
+      "collected_at": "2026-12-13T04:23:05.482232+00:00"
+    },
+    {
+      "title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261212/p15#a261212p15",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-12T17:05:01+00:00",
+      "collected_at": "2026-12-13T04:23:05.314217+00:00"
+    },
+    {
+      "title": "Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken (Peter Campbell/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261212/p14#a261212p14",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-12T15:45:01+00:00",
+      "collected_at": "2026-12-13T04:23:05.314252+00:00"
+    },
+    {
+      "title": "The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites \"remain safe and secure\" (Rachel Millard/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261212/p13#a261212p13",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-12T15:10:46+00:00",
+      "collected_at": "2026-12-13T04:23:05.314288+00:00"
+    },
+    {
+      "title": "Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments (Will Maddox/Axios)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261212/p12#a261212p12",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-12T14:55:47+00:00",
+      "collected_at": "2026-12-13T04:23:05.314322+00:00"
+    },
+    {
+      "title": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more (Nature)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261212/p11#a261212p11",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-12T12:50:01+00:00",
+      "collected_at": "2026-12-13T04:23:05.314368+00:00"
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-12T12:00:00+00:00",
+      "collected_at": "2026-12-13T04:23:05.482280+00:00"
+    },
     {
       "title": "Is the US Running Out of People to Build Datacenters?",
       "title_zh": "",
