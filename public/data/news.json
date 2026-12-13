@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T04:23:06.436121+00:00",
-  "total": 262,
+  "updated_at": "2026-12-13T21:29:21.086905+00:00",
+  "total": 280,
   "new_count": 18,
   "active_sources": 8,
   "total_sources": 8,
@@ -47,6 +47,168 @@
     }
   ],
   "items": [
+    {
+      "title": "C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story \"the tip of the iceberg\" and flags Foxconn-linked chip transshipment intermediaries (Connie Loizos/TechCrunch)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261213/p18#a261213p18",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-13T20:26:04+00:00",
+      "collected_at": "2026-12-13T21:29:20.354634+00:00"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-13T19:33:17+00:00",
+      "collected_at": "2026-12-13T21:29:20.404162+00:00"
+    },
+    {
+      "title": "Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle (Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261213/p17#a261213p17",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-13T18:56:00+00:00",
+      "collected_at": "2026-12-13T21:29:20.354662+00:00"
+    },
+    {
+      "title": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261213/p16#a261213p16",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-13T17:30:01+00:00",
+      "collected_at": "2026-12-13T21:29:20.354687+00:00"
+    },
+    {
+      "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more (Mark Gurman/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261213/p15#a261213p15",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-13T16:20:01+00:00",
+      "collected_at": "2026-12-13T21:29:20.354709+00:00"
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-13T16:00:00+00:00",
+      "collected_at": "2026-12-13T21:29:20.404193+00:00"
+    },
+    {
+      "title": "Researchers: planting \"game lures\" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models (Bill Toulas/BleepingComputer)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261213/p14#a261213p14",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-13T15:35:01+00:00",
+      "collected_at": "2026-12-13T21:29:20.354728+00:00"
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-13T15:00:00+00:00",
+      "collected_at": "2026-12-13T21:29:20.404218+00:00"
+    },
+    {
+      "title": "Analysis: US PC prices rose 10.5% in the year to November, while Eurozone prices rose 13%+ in the year to October, more than twice the overall inflation rate (Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261213/p13#a261213p13",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-13T13:35:00+00:00",
+      "collected_at": "2026-12-13T21:29:20.354749+00:00"
+    },
+    {
+      "title": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261213/p12#a261213p12",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-13T11:35:00+00:00",
+      "collected_at": "2026-12-13T21:29:20.354771+00:00"
+    },
+    {
+      "title": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261213/p11#a261213p11",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-13T09:35:05+00:00",
+      "collected_at": "2026-12-13T21:29:20.354798+00:00"
+    },
+    {
+      "title": "A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running (Rachel Brazil/Knowable Magazine)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261213/p10#a261213p10",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-13T07:00:00+00:00",
+      "collected_at": "2026-12-13T21:29:20.354817+00:00"
+    },
+    {
+      "title": "China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A (TechNode)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261213/p9#a261213p9",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-13T06:55:02+00:00",
+      "collected_at": "2026-12-13T21:29:20.354835+00:00"
+    },
+    {
+      "title": "Setpoint, whose AI-powered tools help lenders and borrowers navigate asset-backed financing transactions, raised ~$330M from Hg to drive its European expansion (Dan Willis/FinTech Global)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261213/p8#a261213p8",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-13T06:50:01+00:00",
+      "collected_at": "2026-12-13T21:29:20.354854+00:00"
+    },
+    {
+      "title": "Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A (Abhinaya Prabhu/Tech Funding News)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261213/p7#a261213p7",
+      "source": "Techmeme",
+      "category": "政策监管",
+      "published": "2026-12-13T06:40:02+00:00",
+      "collected_at": "2026-12-13T21:29:20.354869+00:00"
+    },
+    {
+      "title": "Sonera, which develops compliance technology for businesses to manage outbound customer communications, raised $126M from Silversmith (Ventureburn)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261213/p6#a261213p6",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-13T06:35:01+00:00",
+      "collected_at": "2026-12-13T21:29:20.354887+00:00"
+    },
+    {
+      "title": "Big funds like BlackRock and Fidelity joining efforts to shore up Bitcoin's security amid AI encryption fears risk a clash with ideological Bitcoin hardliners (Wall Street Journal)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261213/p5#a261213p5",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-13T06:30:01+00:00",
+      "collected_at": "2026-12-13T21:29:20.354904+00:00"
+    },
+    {
+      "title": "Nord Quantique, which is building qubit-level error correction tech, raised a $34M Series A extension, bringing its total Series A to $64M at a $1.4B valuation (Madison McLauchlan/BetaKit)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261213/p4#a261213p4",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-13T06:20:14+00:00",
+      "collected_at": "2026-12-13T21:29:20.354923+00:00"
+    },
     {
       "title": "Peru's central bank pilots TAPP, an open payments platform modeled after India's UPI, to challenge Yape, used by half of the country's population (Carla Samon Ros/Bloomberg)",
       "title_zh": "",
