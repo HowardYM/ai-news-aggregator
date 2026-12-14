@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T21:29:21.086905+00:00",
-  "total": 280,
-  "new_count": 18,
+  "updated_at": "2026-12-14T13:59:12.689802+00:00",
+  "total": 296,
+  "new_count": 16,
   "active_sources": 8,
   "total_sources": 8,
   "source_status": [
@@ -47,6 +47,150 @@
     }
   ],
   "items": [
+    {
+      "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261214/p22#a261214p22",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-14T13:56:47+00:00",
+      "collected_at": "2026-12-14T13:59:11.262999+00:00"
+    },
+    {
+      "title": "Ampere Analysis expects global streaming subscription revenue to hit a record $175B in 2026, or $198B with ad revenue, passing pay-TV's $164B for the first time (Scott Roxborough/The Hollywood Reporter)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261214/p21#a261214p21",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-14T12:55:01+00:00",
+      "collected_at": "2026-12-14T13:59:11.263046+00:00"
+    },
+    {
+      "title": "Trade unions like Iron Workers International caution 2028 Democratic presidential candidates that data center moratoriums may alienate construction workers (Alex Thompson/Axios)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261214/p20#a261214p20",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-14T12:45:02+00:00",
+      "collected_at": "2026-12-14T13:59:11.263088+00:00"
+    },
+    {
+      "title": "Unsealed court docs detail Meta's Project Vellum, an industrial-scale operation to buy physical books, cut off their spines, and scan the text to train its AI (Hassan Ali Kanu/Politico)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261214/p19#a261214p19",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-14T12:15:01+00:00",
+      "collected_at": "2026-12-14T13:59:11.263127+00:00"
+    },
+    {
+      "title": "Frustrated by federal inaction, US state lawmakers passed 181 AI laws across 40 states in 2026, defying Trump's threats and overcoming heavy Big Tech lobbying (Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261214/p18#a261214p18",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-14T12:00:49+00:00",
+      "collected_at": "2026-12-14T13:59:11.263165+00:00"
+    },
+    {
+      "title": "UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers (Lawrence White/Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261214/p17#a261214p17",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-14T11:45:01+00:00",
+      "collected_at": "2026-12-14T13:59:11.263201+00:00"
+    },
+    {
+      "title": "A UN panel publishes a report detailing 10 risk areas of AI for children, including sexual exploitation and privacy violations, to help guide safety regulations (Cecilia Kang/New York Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261214/p16#a261214p16",
+      "source": "Techmeme",
+      "category": "政策监管",
+      "published": "2026-12-14T11:35:03+00:00",
+      "collected_at": "2026-12-14T13:59:11.263253+00:00"
+    },
+    {
+      "title": "A record super El Niño is bringing heat and drought stress to Southeast Asia's data center boom, as Asia counts 1,500+ projects now operating or in development (Owen Walker/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261214/p15#a261214p15",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-14T11:20:00+00:00",
+      "collected_at": "2026-12-14T13:59:11.263292+00:00"
+    },
+    {
+      "title": "Industrial AI startups like Squint are deploying video and sensor-driven tools to capture undocumented \"tribal knowledge\" from aging manufacturing workforces (John Keilman/Wall Street Journal)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261214/p14#a261214p14",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-14T11:05:04+00:00",
+      "collected_at": "2026-12-14T13:59:11.263328+00:00"
+    },
+    {
+      "title": "Chinese state-backed server supplier H3C is halving its credit guarantee to buy Nvidia chips to $1B for April 2027 to May 2029, as companies brace for US curbs (Cheng Leng/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261214/p13#a261214p13",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-14T10:45:01+00:00",
+      "collected_at": "2026-12-14T13:59:11.263363+00:00"
+    },
+    {
+      "title": "South Korea, a top market for paid AI, plans to roll out free, state-backed AI services with SK Telecom, KT, and Kakao, using Kakao and LG AI models (Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261214/p12#a261214p12",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-14T09:35:01+00:00",
+      "collected_at": "2026-12-14T13:59:11.263397+00:00"
+    },
+    {
+      "title": "A look at how police use Revelen's AI to trace shell casings in minutes; Revelen says experts verify matches, but critics warn of \"rubber stamping\" results (Aishvarya Kavi/New York Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261214/p11#a261214p11",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-14T09:25:01+00:00",
+      "collected_at": "2026-12-14T13:59:11.263432+00:00"
+    },
+    {
+      "title": "Analysis: the US has enough workers for the data center buildout through 2028, but filling local gaps takes higher pay or more modular construction (SemiAnalysis)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261214/p10#a261214p10",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-14T09:05:01+00:00",
+      "collected_at": "2026-12-14T13:59:11.263465+00:00"
+    },
+    {
+      "title": "Inside a week of upheaval in math: Anthropic settles the invariant subspace problem, an anonymous 4.5M-line Lean proof resolves singularities, and more (Konstantin Kakaes/Quanta Magazine)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261214/p9#a261214p9",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-14T08:49:03+00:00",
+      "collected_at": "2026-12-14T13:59:11.263501+00:00"
+    },
+    {
+      "title": "SMIC co-founder Xie Zhifeng says China's chipmakers, once a year behind TSMC, are now five or six years behind, and the gap is widening amid US restrictions (Shane Downing/Tom's Hardware)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261214/p8#a261214p8",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-14T06:40:00+00:00",
+      "collected_at": "2026-12-14T13:59:11.263534+00:00"
+    },
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-13T21:51:05+00:00",
+      "collected_at": "2026-12-14T13:59:11.424841+00:00"
+    },
     {
       "title": "C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story \"the tip of the iceberg\" and flags Foxconn-linked chip transshipment intermediaries (Connie Loizos/TechCrunch)",
       "title_zh": "",
