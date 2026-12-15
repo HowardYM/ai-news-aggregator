@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "topic_id": "TEST-001",
+      "title": "仅供导入测试的虚构选题",
+      "category": "其他资讯",
+      "tags": ["测试"],
+      "source_links": ["https://example.org/test"],
+      "summary_zh": "",
+      "key_facts": "",
+      "business_model": "",
+      "china_insights": "",
+      "research_notes": "仅限隔离测试",
+      "risk_notes": "",
+      "score": null,
+      "status": "待研究",
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  ]
+}

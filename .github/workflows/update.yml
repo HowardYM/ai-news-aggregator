@@ -82,6 +82,7 @@ jobs:
           validate_snapshot(data, previous)
           print("Validated articles:", data["total"])
           print("Active sources:", data["active_sources"], "/", data["total_sources"])
+          PY
 
       - name: Commit updated news
         run: |

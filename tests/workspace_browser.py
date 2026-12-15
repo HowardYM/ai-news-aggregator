@@ -5,7 +5,7 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
-KEY = "gzq-research-v1"
+KEY = "gzq-research-v2"
 OLD = "global-tech-reading-v1"
 PAYLOAD = '<img src=x onerror="window.injected=1"><script>window.injected=1</script>'
 LINK = "https://example.org/manual"
@@ -164,7 +164,7 @@ def check(browser, width):
     assert page.evaluate("(k)=>JSON.parse(localStorage.getItem(k))", OLD)[LINK]["saved"]
     invalid(backup)
     assert "跳过重复" in dialogs[-1]
-    for bad in [b"not json", b'{"version":2,"topics":[]}', b" " * (4194304+1)]:
+    for bad in [b"not json", b'{"version":3,"topics":[]}', b" " * (4194304+1)]:
         invalid(bad)
     sample = json.loads(Path("examples/topics-test.json").read_text())
     item = sample["topics"][0]

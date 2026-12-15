@@ -191,3 +191,4 @@ __pycache__/
 # Local research exports must stay private
 gzq-private-*.json
 /private-research/
+gzq-private-*.md

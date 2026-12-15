@@ -38,3 +38,21 @@ button, select { cursor:pointer; }
   #edit-form { padding:0 12px; }
   #editor .bottom button { font-size:13px; }
 }
+#editor details, #topics details {
+  margin:12px 0; padding:12px; border:1px solid #34516a; border-radius:10px; min-width:0;
+}
+#editor summary, #topics summary { color:var(--gold); cursor:pointer; padding:5px 0; }
+#editor details[open] > summary { margin-bottom:12px; }
+.record { border-top:1px solid #34516a; padding-top:12px; margin:10px 0; }
+#topics .progress { color:#9cd7d3; }
+#topics textarea, #release-day {
+  background:#091d31; color:#e3edf7; border:1px solid #34516a; border-radius:8px;
+  padding:10px; max-width:100%; min-width:0; font-size:16px; box-sizing:border-box;
+}
+#topics textarea { width:100%; height:14rem; }
+@media (max-width:600px) {
+  #editor details, #topics details { padding:8px; }
+  #editor input { min-width:0; }
+  .release-filter { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .release-filter :is(select,input) { min-width:0; width:100%; font-size:14px; }
+}

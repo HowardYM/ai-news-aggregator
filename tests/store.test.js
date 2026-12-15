@@ -5,7 +5,7 @@ import { key, legacy, load, merge, parseBackup, save, total, url, weights } from
 
 const sample = parseBackup(readFileSync("examples/topics-test.json", "utf8")).topics[0];
 const empty = parseBackup(readFileSync("examples/topics-template.json", "utf8"));
-const parse = topics => parseBackup(JSON.stringify({ version: 1, topics }));
+const parse = topics => parseBackup(JSON.stringify({ version: 2, topics }));
 
 test("30 synthetic records preserve IDs, distinct angles and production progress", () => {
   const rows = Array.from({ length: 30 }, (_, n) => ({

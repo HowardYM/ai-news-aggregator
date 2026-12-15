@@ -1,5 +1,10 @@
-// Both exports use schema v1. A topics-only file omits all three private collections.
-export const key = "gzq-research-v1";
+import {
+  blankReview, blankPublication, canConfirm, checks, extraFields, kinds,
+  metrics, sourceTypes, stages, upgrade
+} from "./research.js";
+
+export const previousKey = "gzq-research-v1";
+export const key = "gzq-research-v2";
 export const legacy = "global-tech-reading-v1";
 export const limit = 4 * 1024 * 1024;
 export const statuses = ["待研究", "研究中", "待创作", "待发布", "已发布", "已归档"];
@@ -41,11 +46,57 @@ export function url(value) {
 // Only deduplication ignores fragments. Reading keys retain the exact browser href.
 export const identity = link => url(link).split("#")[0];
 function date(value) {
-  check(typeof value === "string" && /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(\.\d{1,3})?(Z|[+-]\d\d:\d\d)$/.test(value)
+  check(typeof value === "string" && value.slice(11,13) < "24" && /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(\.\d{1,3})?(Z|[+-]\d\d:\d\d)$/.test(value)
     && Number.isFinite(Date.parse(value)) && new Date(value.slice(0,10)).toISOString().slice(0,10) === value.slice(0,10), "日期格式无效");
 }
-function topic(t) {
-  shape(t, ["topic_id","title","category","tags","source_links",...Object.keys(fields),"score","status","created_at","updated_at"]);
+function day(value) {
+  if (value === "") return;
+  check(typeof value === "string" && /^\d{4}-\d\d-\d\d$/.test(value), "日期应为 YYYY-MM-DD");
+  date(value + "T00:00:00Z");
+}
+function research(t) {
+  for (const k of ["background","opinion","pending","copyright"]) text(t[k]);
+  check(t.production === "" || stages.includes(t.production), "内容生产进度无效");
+  check(Array.isArray(t.reviews) && t.reviews.length === t.source_links.length, "信源核查记录与链接不匹配");
+  t.reviews.forEach((r,i) => {
+    shape(r,Object.keys(blankReview("")));
+    check(r.link === t.source_links[i], "核查链接或顺序与原始来源不一致");
+    for (const k of ["name","author","rights","notes"]) text(r[k]);
+    check((r.type === "" || sourceTypes.includes(r.type)) && checks.includes(r.status), "来源类型或核查状态无效");
+    day(r.published_on);
+    day(r.checked_on);
+    check(Array.isArray(r.claims) && r.claims.length <= 100, "每个来源最多 100 条事实记录");
+    for (const c of r.claims) {
+      shape(c,["kind","fact","statement"]);
+      check(kinds.includes(c.kind), "请区分事实、观点、预测、估算或创业者自报数据");
+      text(c.fact,1000,true);
+      text(c.statement,30000,true);
+    }
+    check(r.status !== "已核查" || (r.checked_on && r.claims.length), "已核查来源须记录核查日期及对应事实或说法");
+  });
+  check(typeof t.confirmed === "boolean" && (!t.confirmed || canConfirm(t)),
+    "整体确认需填写主要事实、完成各来源核查、记录事实类证据并处理待核实事项");
+  check(Array.isArray(t.publications) && t.publications.length <= 100, "每个选题最多 100 条发布记录");
+  for (const pub of t.publications) {
+    shape(pub,Object.keys(blankPublication()));
+    text(pub.platform,100,true);
+    text(pub.title,1000);
+    text(pub.notes);
+    check(stages.includes(pub.status), "发布状态无效");
+    day(pub.completed_on);
+    day(pub.measured_on);
+    for (const field of ["scheduled_at","published_at"]) {
+      if (pub[field] !== "") date(pub[field]);
+    }
+    if (pub.link !== "") url(pub.link);
+    for (const field in metrics) {
+      const n = pub[field];
+      check(n === null || (Number.isSafeInteger(n) && n >= 0), "统计数据应为非负整数或留空");
+    }
+  }
+}
+function topic(t,version) {
+  shape(t, ["topic_id","title","category","tags","source_links",...Object.keys(fields),"score","status","created_at","updated_at",...(version === 2 ? extraFields : [])]);
   text(t.topic_id,100,true);
   check(/^[a-z0-9][a-z0-9._-]*$/i.test(t.topic_id),"选题编号无效");
   text(t.title,1000,true);
@@ -62,16 +113,17 @@ function topic(t) {
       check(Number.isInteger(n) && n >= 0 && n <= max,"请完整填写五项整数评分，或全部留空");
     }
   }
+  if (version === 2) research(t);
   date(t.created_at);
   date(t.updated_at);
   check(Date.parse(t.updated_at) >= Date.parse(t.created_at),"修改时间早于创建时间");
 }
-function validate(data) {
+function validate(data,version = 2) {
   object(data);
-  check(data.version === 1,"不支持此版本");
+  check(data.version === version,"不支持此版本");
   shape(data,["version","topics","articles","notes","reading"]);
   check(Array.isArray(data.topics) && Array.isArray(data.articles) && Array.isArray(data.notes));
-  data.topics.forEach(topic);
+  data.topics.forEach(t => topic(t,version));
   for (const a of data.articles) {
     shape(a,["link","title","source","published","category","notes"]);
     url(a.link);
@@ -96,14 +148,18 @@ function validate(data) {
   check(new Blob([JSON.stringify(data)]).size <= limit,"本地资料超过 4 MiB 上限");
   return data;
 }
-const empty = () => ({version:1, topics:[], articles:[], notes:[], reading:{}});
+const empty = () => ({version:2, topics:[], articles:[], notes:[], reading:{}});
 export function parseBackup(raw) {
   check(new Blob([raw]).size <= limit,"文件超过 4 MiB");
-  const incoming = JSON.parse(raw);
+  let incoming = JSON.parse(raw);
   object(incoming);
   if (Object.keys(incoming).length === 2) {
     shape(incoming,["version","topics"]);
-    return validate({...empty(),...incoming});
+    incoming = {...empty(),...incoming};
+  }
+  if (incoming.version === 1) {
+    validate(incoming,1);
+    incoming = {...incoming,version:2,topics:incoming.topics.map(upgrade)};
   }
   return validate(incoming);
 }
@@ -151,11 +207,15 @@ export function merge(current, incoming, publicLinks) {
   return {next:validate(next), added, skipped};
 }
 
-let snapshot, oldReading, ready = false;
+let snapshot, previous, oldReading, ready = false;
 export function load() {
+  ready = false;
+  previous = localStorage.getItem(previousKey);
   snapshot = localStorage.getItem(key);
   oldReading = localStorage.getItem(legacy);
-  const data = snapshot === null ? empty() : validate(JSON.parse(snapshot));
+  // Upgrade in memory first. Save to a separate key only after a successful user write.
+  const data = snapshot !== null ? validate(JSON.parse(snapshot))
+    : previous === null ? empty() : parseBackup(previous);
   if (oldReading !== null) {
     const records = JSON.parse(oldReading);
     object(records);
@@ -167,7 +227,7 @@ export function load() {
 }
 
 export function save(next) {
-  check(ready && localStorage.getItem(key) === snapshot && localStorage.getItem(legacy) === oldReading,
+  check(ready && localStorage.getItem(previousKey) === previous && localStorage.getItem(key) === snapshot && localStorage.getItem(legacy) === oldReading,
     "存储不可用或其他页面已修改资料，请刷新后重试");
   const serialized = JSON.stringify(validate(next));
   const reading = JSON.stringify(next.reading);

@@ -1,3 +1,5 @@
+import {detailEditor, summary} from "./detail.js";
+import {matchesRelease, stages} from "./research.js";
 import {
   categories, statuses, fields, weights, total, load, save, url, identity,
   sameTitle, overlap, merge, parseBackup, limit
@@ -74,6 +76,9 @@ function show(view) {
 }
 
 export function setup(filter) {
+  $("#edit-form").addEventListener("invalid", event => {
+    for (let d = event.target.closest("details"); d; d = d.parentElement.closest("details")) d.open = true;
+  },true);
   let data;
   try { data = load(); }
   catch {
@@ -201,6 +206,7 @@ export function setup(filter) {
         score, status:v.status, created_at:existing?.created_at || now, updated_at:now
       };
       for (const k in fields) candidate[k] = v[k];
+      if (!readDetails(candidate)) return false;
       const others = data.topics.filter(x => x !== existing && overlap(x,candidate));
       requireValue(!others.some(x => sameTitle(x,candidate)), "该来源已有同名选题，请编辑原选题");
       if (others.length && (!existing || !sameTitle(existing,candidate) ||
@@ -209,7 +215,7 @@ export function setup(filter) {
       if (candidate.status === "已发布" && existing?.status !== "已发布" &&
           !confirm("确认将本选题标为已发布？")) return false;
       commit({topics:existing ? data.topics.map(x => x === existing ? candidate : x) : [...data.topics,candidate]});
-      for (const id of ["#topic-search","#topic-status","#topic-category"]) $(id).value = "";
+      for (const id of filters) $(id).value = "";
       render();
       show("desk");
       window.scrollTo(0,0);
@@ -218,8 +224,9 @@ export function setup(filter) {
     field("category","一级分类",t.category || categories[0],categories);
     field("status","选题状态",t.status || statuses[0],statuses);
     field("tags","细分标签（逗号分隔）",t.tags?.join("，"));
-    field("source_links","研究来源链接（每行一个）",t.source_links?.join("\n"),"area",true);
+    const links = field("source_links","研究来源链接（每行一个）",t.source_links?.join("\n"),"area",true);
     for (const [k,label] of Object.entries(fields)) field(k,label,t[k],"area");
+    const readDetails = detailEditor($("#inputs"),t,links);
     $("#inputs").append(el("h3","人工评分 · 100 分"),el("p","五项全部留空即为未评分。评分不代表发布建议。"));
     for (const [k,max] of Object.entries(weights)) {
       const input = field(k,k + "（0–" + max + "）",t.score?.[k],"number");
@@ -231,7 +238,9 @@ export function setup(filter) {
   $("#create-topic").onclick = () => openTopic(null);
   const status = $("#topic-status");
   options(status,statuses);
-  for (const id of ["#topic-search","#topic-status","#topic-category","#sort"]) $(id).oninput = render;
+  const filters = ["#topic-search","#topic-status","#topic-category","#production","#platform","#release-day"];
+  options($("#production"),stages);
+  for (const id of [...filters,"#sort","#time-field"]) $(id).oninput = render;
   function render() {
     $("#counts").replaceChildren();
     for (const s of statuses) {
@@ -242,10 +251,17 @@ export function setup(filter) {
       b.setAttribute("aria-pressed", String(status.value === s));
       $("#counts").append(b);
     }
+    const platform = $("#platform");
+    const selected = platform.value;
+    const names = new Set(data.topics.flatMap(t => t.publications.map(p => p.platform)));
+    platform.replaceChildren(new Option("全部平台",""));
+    options(platform,names);
+    if (names.has(selected)) platform.value = selected;
     const keyword = $("#topic-search").value.trim().toLowerCase();
     const category = $("#topic-category").value;
     const rows = data.topics.filter(t => (!status.value || status.value === t.status) &&
-      (!category || t.category === category) && Object.values(t).join(" ").toLowerCase().includes(keyword));
+      matchesRelease(t,$("#production").value,platform.value,$("#time-field").value,$("#release-day").value) &&
+      (!category || t.category === category) && (!keyword || Object.values(t).join(" ").toLowerCase().includes(keyword)));
     rows.sort((a,b) => ($("#sort").value === "score" && (total(b) ?? -1) - (total(a) ?? -1))
       || Date.parse(b.updated_at) - Date.parse(a.updated_at));
     const list = $("#topics");
@@ -257,6 +273,7 @@ export function setup(filter) {
       card.append(el("span",[t.topic_id,t.status,score].join(" · ")),el("h3",t.title),
         el("p",[t.category,...t.tags].join(" · ")), el("p",t.summary_zh || "摘要待整理"));
       if (t.risk_notes) card.append(el("p","风险 · " + t.risk_notes,"risk"));
+      summary(card,t);
       const actions = el("div","","tools");
       t.source_links.forEach((link,i) => {
         const a = el("a","来源 " + (i+1) + " ↗");

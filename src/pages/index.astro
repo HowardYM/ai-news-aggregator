@@ -455,7 +455,7 @@ function formatDate(value) {
         </div>
       </div>
 
-      <div class="version">V2.0-alpha.2</div>
+      <div class="version">V2.0-beta.1</div>
 
     </div>
   </header>
@@ -468,7 +468,7 @@ function formatDate(value) {
       <button data-view="sources" aria-pressed="false">信源管理</button>
     </nav>
     <div class="tools">
-      <span>私人研究资料仅保存在当前浏览器。清除浏览器数据可能导致资料丢失，请导出备份后再迁移设备。</span>
+      <span>私人研究资料仅保存在当前浏览器。清除浏览器数据可能导致资料丢失，请先导出备份。备份及研究资料未加密，请妥善保管。</span>
       <button id="export-data">导出备份</button>
       <button id="import-data">导入 JSON</button>
       <input type="file" id="backup" hidden accept=".json,application/json" />
@@ -697,6 +697,15 @@ function formatDate(value) {
         <select id="sort" aria-label="选题排序">
           <option value="time">最近修改</option><option value="score">评分从高到低</option>
         </select>
+      </div>
+      <div class="tools release-filter">
+        <select id="production" aria-label="按制作进度筛选"><option value="">全部制作进度</option></select>
+        <select id="platform" aria-label="按发布平台筛选"><option value="">全部平台</option></select>
+        <select id="time-field" aria-label="发布时间类型">
+          <option value="published_at">实际发表日</option>
+          <option value="scheduled_at">计划发布日</option>
+        </select>
+        <input type="date" id="release-day" aria-label="发布时间（本地日期）" />
       </div>
       <div id="topics"></div>
     </section>
