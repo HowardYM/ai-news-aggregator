@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14T13:59:12.689802+00:00",
-  "total": 296,
-  "new_count": 16,
+  "updated_at": "2026-12-15T12:00:23.581825+00:00",
+  "total": 335,
+  "new_count": 39,
   "active_sources": 8,
   "total_sources": 8,
   "source_status": [
@@ -48,6 +48,312 @@
   ],
   "items": [
     {
+      "title": "Sources: Sequoia is raising billions of dollars for a Stripe-focused continuation fund valuing Stripe at ~$159B to let investors increase or decrease exposure (Axios)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p16#a261215p16",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-15T11:55:01+00:00",
+      "collected_at": "2026-12-15T12:00:22.844968+00:00"
+    },
+    {
+      "title": "OpenAI warns that delegating decisions to increasingly capable AI models risks eroding human judgment and agency; preserving human comprehension is paramount (Kai Chen/OpenAI)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p15#a261215p15",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-15T11:40:01+00:00",
+      "collected_at": "2026-12-15T12:00:22.844995+00:00"
+    },
+    {
+      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "title_zh": "",
+      "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-15T11:30:59+00:00",
+      "collected_at": "2026-12-15T12:00:23.039462+00:00"
+    },
+    {
+      "title": "Filing: Shuwei \"Sam\" Shao, whom the DOJ accused last week of smuggling Nvidia chips into China on behalf of Megaspeed, resigns from Jiangsu Lettall Electronic (Mark Anderson/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p14#a261215p14",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-15T11:25:01+00:00",
+      "collected_at": "2026-12-15T12:00:22.845017+00:00"
+    },
+    {
+      "title": "The US' MATCH Act threatens to punish allies like the Netherlands and Japan if they don't match new chip export rules; if they do, Beijing will likely retaliate (Matthew Eitel/CEPA)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p13#a261215p13",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-15T11:15:02+00:00",
+      "collected_at": "2026-12-15T12:00:22.845036+00:00"
+    },
+    {
+      "title": "Atomico, EQT, and other VCs and founders launch Startups for Europe, a Brussels-based lobbying group to cut red tape and push for a single European tech market (Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p12#a261215p12",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-15T11:01:19+00:00",
+      "collected_at": "2026-12-15T12:00:22.845054+00:00"
+    },
+    {
+      "title": "Oracle says it completed a data center for OpenAI in Abilene, Texas, ahead of schedule; other OpenAI projects in New Mexico and Wisconsin are severely delayed (Rafe Rosner-Uddin/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p11#a261215p11",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-15T10:50:00+00:00",
+      "collected_at": "2026-12-15T12:00:22.845072+00:00"
+    },
+    {
+      "title": "French regulators fine Meta €275M for abusing its dominant position in the local social media ad market to impose unfair conditions, after a complaint in 2022 (Benoit Berthelot/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p10#a261215p10",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-15T10:40:02+00:00",
+      "collected_at": "2026-12-15T12:00:22.845097+00:00"
+    },
+    {
+      "title": "A comparison of Meta's Muse Ember 1.1 and Claude Haiku 5.5: Ember is not smarter than Haiku, but greater patience makes it more thorough at 20% of the cost (Jessica Wachtel/The New Stack)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p9#a261215p9",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-15T09:05:03+00:00",
+      "collected_at": "2026-12-15T12:00:22.845116+00:00"
+    },
+    {
+      "title": "Roblox begins testing skippable pre-roll video ads for a small percentage of its mobile users on some free-to-play games, offering creators a 70% revenue share (Alexander Lee/GamesBeat)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p8#a261215p8",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-15T08:50:01+00:00",
+      "collected_at": "2026-12-15T12:00:22.845133+00:00"
+    },
+    {
+      "title": "OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO (Newley Purnell/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p7#a261215p7",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-15T07:30:02+00:00",
+      "collected_at": "2026-12-15T12:00:22.845150+00:00"
+    },
+    {
+      "title": "OpenAI pledges to help Australia fight cyberattacks, offering its most advanced security models, and reviewing hackers' use of models from OpenAI and other labs (Gabrielle Ng/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p6#a261215p6",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-15T06:35:05+00:00",
+      "collected_at": "2026-12-15T12:00:22.845167+00:00"
+    },
+    {
+      "title": "Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules (Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p5#a261215p5",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-15T06:15:01+00:00",
+      "collected_at": "2026-12-15T12:00:22.845182+00:00"
+    },
+    {
+      "title": "Oracle confirms Microsoft wound down a large cloud contract, saying it resold the GPU cluster to a customer within hours at a 12% premium to Microsoft's rate (Julie Bort/TechCrunch)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p4#a261215p4",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-15T06:05:01+00:00",
+      "collected_at": "2026-12-15T12:00:22.845198+00:00"
+    },
+    {
+      "title": "NYC-based NetBox Labs, which provides open-source software for managing data center networks, raised an $85M Series C led by Lead Edge Capital (Maria Deutscher/SiliconANGLE)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p3#a261215p3",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-15T05:55:00+00:00",
+      "collected_at": "2026-12-15T12:00:22.845214+00:00"
+    },
+    {
+      "title": "Sources: Nvidia signed a contract earlier in 2026 that gave Amazon 364 days to pay for chip deliveries; Nvidia gave Meta 90 days, both well above standard terms (Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p2#a261215p2",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-15T05:50:14+00:00",
+      "collected_at": "2026-12-15T12:00:22.845229+00:00"
+    },
+    {
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-15T00:46:47+00:00",
+      "collected_at": "2026-12-15T12:00:22.936926+00:00"
+    },
+    {
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "title_zh": "",
+      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face",
+      "category": "模型更新",
+      "published": "2026-12-14T21:49:44+00:00",
+      "collected_at": "2026-12-15T12:00:22.269379+00:00"
+    },
+    {
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-14T20:41:52+00:00",
+      "collected_at": "2026-12-15T12:00:22.936953+00:00"
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "title_zh": "",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-14T20:00:00+00:00",
+      "collected_at": "2026-12-15T12:00:17.589571+00:00"
+    },
+    {
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch",
+      "category": "芯片算力",
+      "published": "2026-12-14T19:38:11+00:00",
+      "collected_at": "2026-12-15T12:00:22.936976+00:00"
+    },
+    {
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-14T19:32:28+00:00",
+      "collected_at": "2026-12-15T12:00:22.936998+00:00"
+    },
+    {
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge",
+      "category": "芯片算力",
+      "published": "2026-12-14T19:00:00+00:00",
+      "collected_at": "2026-12-15T12:00:23.039490+00:00"
+    },
+    {
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "title_zh": "",
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-14T18:32:19+00:00",
+      "collected_at": "2026-12-15T12:00:23.039514+00:00"
+    },
+    {
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "title_zh": "",
+      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-14T18:16:12+00:00",
+      "collected_at": "2026-12-15T12:00:23.039533+00:00"
+    },
+    {
+      "title": "Is insurance the answer?",
+      "title_zh": "",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-14T18:00:00+00:00",
+      "collected_at": "2026-12-15T12:00:17.589655+00:00"
+    },
+    {
+      "title": "Meet Skydive",
+      "title_zh": "",
+      "link": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-14T18:00:00+00:00",
+      "collected_at": "2026-12-15T12:00:17.589609+00:00"
+    },
+    {
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "title_zh": "",
+      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-14T17:37:01+00:00",
+      "collected_at": "2026-12-15T12:00:23.039555+00:00"
+    },
+    {
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "title_zh": "",
+      "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "source": "NVIDIA",
+      "category": "芯片算力",
+      "published": "2026-12-14T17:00:57+00:00",
+      "collected_at": "2026-12-15T12:00:22.447078+00:00"
+    },
+    {
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "title_zh": "",
+      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-14T17:00:00+00:00",
+      "collected_at": "2026-12-15T12:00:23.039573+00:00"
+    },
+    {
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-14T17:00:00+00:00",
+      "collected_at": "2026-12-15T12:00:22.937035+00:00"
+    },
+    {
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch",
+      "category": "芯片算力",
+      "published": "2026-12-14T17:00:00+00:00",
+      "collected_at": "2026-12-15T12:00:22.937016+00:00"
+    },
+    {
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "title_zh": "",
+      "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-14T15:27:04+00:00",
+      "collected_at": "2026-12-15T12:00:23.039592+00:00"
+    },
+    {
+      "title": "Stack Overflow’s boss insists it isn’t dying",
+      "title_zh": "",
+      "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-14T15:00:00+00:00",
+      "collected_at": "2026-12-15T12:00:23.039614+00:00"
+    },
+    {
       "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261214/p22#a261214p22",
@@ -91,6 +397,15 @@
       "category": "行业动态",
       "published": "2026-12-14T12:00:49+00:00",
       "collected_at": "2026-12-14T13:59:11.263165+00:00"
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "title_zh": "",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-14T12:00:00+00:00",
+      "collected_at": "2026-12-15T12:00:17.589634+00:00"
     },
     {
       "title": "UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers (Lawrence White/Reuters)",
@@ -183,6 +498,33 @@
       "collected_at": "2026-12-14T13:59:11.263534+00:00"
     },
     {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "title_zh": "",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-14T00:00:00+00:00",
+      "collected_at": "2026-12-15T12:00:17.589715+00:00"
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "title_zh": "",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-14T00:00:00+00:00",
+      "collected_at": "2026-12-15T12:00:17.589696+00:00"
+    },
+    {
+      "title": "How teams across MIXI build software with Codex",
+      "title_zh": "",
+      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-14T00:00:00+00:00",
+      "collected_at": "2026-12-15T12:00:17.589675+00:00"
+    },
+    {
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
       "title_zh": "",
       "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
@@ -235,6 +577,15 @@
       "category": "行业动态",
       "published": "2026-12-13T16:20:01+00:00",
       "collected_at": "2026-12-13T21:29:20.354709+00:00"
+    },
+    {
+      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-13T16:00:00+00:00",
+      "collected_at": "2026-12-15T12:00:22.937092+00:00"
     },
     {
       "title": "There’s more to the AI viking slop that’s circulating the internet",
