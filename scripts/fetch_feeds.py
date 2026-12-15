@@ -274,7 +274,7 @@ def download_feed(url):
         url,
         headers={
             "User-Agent":
-                "GlobalTechIntelligence/2.0-alpha.1 RSS Reader",
+                "GlobalTechIntelligence/2.0-alpha.2 RSS Reader",
             "Accept":
                 "application/rss+xml, application/atom+xml, "
                 "application/xml, text/xml, */*",

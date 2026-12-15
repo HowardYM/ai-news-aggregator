@@ -1,5 +1,6 @@
 
 ---
+import "../workspace.css";
 import { readFileSync } from "node:fs";
 import config from "../../sources.json";
 import { resolve } from "node:path";
@@ -454,13 +455,26 @@ function formatDate(value) {
         </div>
       </div>
 
-      <div class="version">V2.0-alpha.1</div>
+      <div class="version">V2.0-alpha.2</div>
 
     </div>
   </header>
 
   <main>
 
+    <nav id="views" aria-label="主导航">
+      <button data-view="hall" aria-pressed="true">资讯大厅</button>
+      <button data-view="desk" aria-pressed="false">选题工作台</button>
+      <button data-view="sources" aria-pressed="false">信源管理</button>
+    </nav>
+    <div class="tools">
+      <span>私人研究资料仅保存在当前浏览器。清除浏览器数据可能导致资料丢失，请导出备份后再迁移设备。</span>
+      <button id="export-data">导出备份</button>
+      <button id="import-data">导入 JSON</button>
+      <input type="file" id="backup" hidden accept=".json,application/json" />
+    </div>
+    <div id="notice" role="status"></div>
+    <div id="hall">
     <section class="hero">
       <h1>看见世界，发现机会。</h1>
 
@@ -525,6 +539,17 @@ function formatDate(value) {
         ))}
       </ul>
     </details>
+
+    <div class="tools">
+      <button id="manual" class="gold">＋ 手动录入资讯</button>
+      <label>中文整理
+        <select id="organized">
+          <option value="all">全部进度</option>
+          <option value="pending">待整理</option>
+          <option value="done">已整理</option>
+        </select>
+      </label>
+    </div>
 
     <input
       id="search-input"
@@ -610,6 +635,8 @@ function formatDate(value) {
           data-category={item.topic}
           data-tag={item.category}
           data-source={item.source}
+          data-title={item.title}
+          data-zh={item.title_zh || ""}
         >
 
           <div class="news-meta">
@@ -633,19 +660,9 @@ function formatDate(value) {
             {item.title_zh || item.title}
           </h3>
 
-          {item.title_zh ? (
-
-            <p class="news-english">
-              {item.title}
-            </p>
-
-          ) : (
-
-            <p class="translation-status">
-              原文标题 · 中文翻译待接入
-            </p>
-
-          )}
+          <p class="news-english" hidden={!item.title_zh}>{item.title}</p>
+          <p class="translation-status">待整理</p>
+          <p class="manual-note" hidden></p>
 
           <a
             class="news-link"
@@ -666,6 +683,52 @@ function formatDate(value) {
 
     </section>
 
+    </div>
+    <section id="desk" hidden>
+      <div class="tools"><h2>选题工作台</h2><button id="create-topic" class="gold">＋ 新建选题</button></div>
+      <div class="tools" id="counts"></div>
+      <input type="search" class="search" id="topic-search" aria-label="搜索选题" placeholder="搜索编号、标题、标签、来源或研究资料" />
+      <div class="tools">
+        <select id="topic-status" aria-label="按状态筛选"><option value="">全部状态</option></select>
+        <select id="topic-category" aria-label="按主线筛选">
+          <option value="">全部主线</option>
+          {categories.slice(1).map(c => <option>{c}</option>)}
+        </select>
+        <select id="sort" aria-label="选题排序">
+          <option value="time">最近修改</option><option value="score">评分从高到低</option>
+        </select>
+      </div>
+      <div id="topics"></div>
+    </section>
+    <section id="sources" hidden>
+      <h2>信源管理</h2>
+      <p>自动订阅 {feeds.length} · 人工研究 {config.filter(s => s.method === "manual").length} · 只读配置</p>
+      <div class="source-grid">
+        {config.map(s => {
+          const result = sourceRows.find(row => row.name === s.name)?.result;
+          return <article>
+            <a href={s.website} target="_blank" rel="noopener noreferrer">{s.name} ↗</a>
+            <p>{s.topic} · {s.type}</p>
+            {s.method === "manual" ? "人工研究" : !s.enabled ? "已停用" :
+              <span>RSS · 优先级 {s.priority} · {result ? result.status === "success" ? "成功 " + result.count + " 条" : "失败" : "待首次采集"}</span>}
+          </article>
+        })}
+      </div>
+    </section>
+    <dialog id="editor" aria-labelledby="editor-title">
+      <form id="edit-form" autocomplete="off">
+        <h2 id="editor-title"></h2>
+        <div id="inputs"></div>
+        <div class="bottom">
+          <p role="alert" id="form-error"></p>
+          <div class="tools">
+            <button type="submit" class="gold">保存</button>
+            <button type="button" id="cancel">取消</button>
+            <button type="button" id="clear" hidden>清除人工整理</button>
+          </div>
+        </div>
+      </form>
+    </dialog>
   </main>
 
   <footer>
@@ -687,6 +750,8 @@ function formatDate(value) {
 
   
 <script>
+  import { setup } from "../workspace.js";
+  const workspace = setup(() => filterNews());
   const search =
     document.querySelector<HTMLInputElement>("#search-input");
 
@@ -703,27 +768,7 @@ function formatDate(value) {
   const count = document.getElementById("news-count");
   const empty = document.getElementById("empty-message");
 
-  const STORAGE_KEY = "global-tech-reading-v1";
-
-  type ReadingState = {
-    read?: boolean;
-    saved?: boolean;
-    posted?: boolean;
-  };
-
-  let records: Record<string, ReadingState> = {};
-
-  try {
-    const stored = JSON.parse(
-      localStorage.getItem(STORAGE_KEY) || "{}"
-    );
-
-    if (stored && typeof stored === "object") {
-      records = stored;
-    }
-  } catch {
-    records = {};
-  }
+  const records: Record<string, {read?: boolean; saved?: boolean; posted?: boolean}> = workspace.reading;
 
   let currentCategory = "全部资讯";
 
@@ -774,20 +819,6 @@ function formatDate(value) {
   filterRow.append(label, statusSelect, storageNotice);
 
   document.querySelector(".section-title")?.before(filterRow);
-
-  function saveRecords() {
-    try {
-      localStorage.setItem(
-        STORAGE_KEY,
-        JSON.stringify(records)
-      );
-
-      storageNotice.textContent = "阅读记录已保存";
-    } catch {
-      storageNotice.textContent =
-        "浏览器存储不可用，记录可能无法保留";
-    }
-  }
 
   function getKey(card: HTMLElement) {
     return card.querySelector<HTMLAnchorElement>(
@@ -869,9 +900,9 @@ function formatDate(value) {
             next.read = true;
           }
 
+          if (!workspace.setReading(key, next)) return;
           records[key] = next;
-
-          saveRecords();
+          storageNotice.textContent = "阅读记录已保存";
           renderActions();
           filterNews();
 
@@ -893,6 +924,7 @@ function formatDate(value) {
     card.appendChild(row);
 
     renderActions();
+    workspace.decorate(card);
 
   });
 
@@ -928,6 +960,7 @@ function formatDate(value) {
       const searchable = [
         card.dataset.category,
         card.dataset.tag,
+        card.querySelector(".translation-status")?.textContent,
         card.dataset.source,
         card.querySelector(".news-title")?.textContent,
         card.querySelector(".news-english")?.textContent
@@ -944,6 +977,7 @@ function formatDate(value) {
         (currentStatus === "posted" && !!state.posted);
 
       card.hidden = !(
+        workspace.matches(card) &&
         matchCategory &&
         matchTag &&
         matchSource &&
