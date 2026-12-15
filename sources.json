@@ -1,0 +1,201 @@
+[
+  {
+    "name": "OpenAI",
+    "website": "https://openai.com/news/",
+    "url": "https://openai.com/news/rss.xml",
+    "topic": "AI科技",
+    "type": "官方博客",
+    "category": "模型更新",
+    "method": "rss",
+    "enabled": true,
+    "priority": 1
+  },
+  {
+    "name": "Google DeepMind",
+    "website": "https://deepmind.google/blog/",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "topic": "AI科技",
+    "type": "官方博客",
+    "category": "模型更新",
+    "method": "rss",
+    "enabled": true,
+    "priority": 2
+  },
+  {
+    "name": "Hugging Face",
+    "website": "https://huggingface.co/blog",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "topic": "AI科技",
+    "type": "官方博客",
+    "category": "模型更新",
+    "method": "rss",
+    "enabled": true,
+    "priority": 3
+  },
+  {
+    "name": "NVIDIA",
+    "website": "https://blogs.nvidia.com/",
+    "url": "https://blogs.nvidia.com/feed/",
+    "topic": "AI科技",
+    "type": "官方博客",
+    "category": "芯片算力",
+    "method": "rss",
+    "enabled": true,
+    "priority": 4
+  },
+  {
+    "name": "Techmeme",
+    "website": "https://www.techmeme.com/",
+    "url": "https://www.techmeme.com/feed.xml",
+    "topic": "AI科技",
+    "type": "科技媒体",
+    "category": "行业动态",
+    "method": "rss",
+    "enabled": true,
+    "priority": 5
+  },
+  {
+    "name": "TechCrunch",
+    "website": "https://techcrunch.com/category/artificial-intelligence/",
+    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "topic": "AI科技",
+    "type": "科技媒体",
+    "category": "产品应用",
+    "method": "rss",
+    "enabled": true,
+    "priority": 6
+  },
+  {
+    "name": "The Verge",
+    "website": "https://www.theverge.com/ai-artificial-intelligence",
+    "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    "topic": "AI科技",
+    "type": "科技媒体",
+    "category": "产品应用",
+    "method": "rss",
+    "enabled": true,
+    "priority": 7
+  },
+  {
+    "name": "SemiAnalysis",
+    "website": "https://newsletter.semianalysis.com/",
+    "url": "https://newsletter.semianalysis.com/feed",
+    "topic": "AI科技",
+    "type": "科技媒体",
+    "category": "芯片算力",
+    "method": "rss",
+    "enabled": true,
+    "priority": 8,
+    "fallback": "https://semianalysis.com/feed/"
+  },
+  {
+    "name": "TechCrunch Startups",
+    "website": "https://techcrunch.com/category/startups/",
+    "url": "https://techcrunch.com/category/startups/feed/",
+    "topic": "全球商业",
+    "type": "创业媒体",
+    "category": "创业公司",
+    "method": "rss",
+    "enabled": true,
+    "priority": 9
+  },
+  {
+    "name": "Product Hunt",
+    "website": "https://www.producthunt.com/",
+    "url": "https://www.producthunt.com/feed",
+    "topic": "消费创新",
+    "type": "产品社区",
+    "category": "新品发布",
+    "method": "rss",
+    "enabled": true,
+    "priority": 10
+  },
+  {
+    "name": "Designboom",
+    "website": "https://www.designboom.com/",
+    "url": "https://www.designboom.com/feed/",
+    "topic": "消费创新",
+    "type": "设计媒体",
+    "category": "产品设计",
+    "method": "rss",
+    "enabled": true,
+    "priority": 11
+  },
+  {
+    "name": "TrendWatching",
+    "website": "https://www.trendwatching.com/",
+    "url": "https://www.trendwatching.com/innovations/rss.xml",
+    "topic": "消费创新",
+    "type": "趋势研究",
+    "category": "消费趋势",
+    "method": "rss",
+    "enabled": true,
+    "priority": 12
+  },
+  {
+    "name": "Starter Story",
+    "website": "https://www.starterstory.com/",
+    "url": null,
+    "topic": "个人创业",
+    "type": "创业案例",
+    "category": "",
+    "method": "manual",
+    "enabled": false,
+    "priority": 100
+  },
+  {
+    "name": "Indie Hackers",
+    "website": "https://www.indiehackers.com/",
+    "url": null,
+    "topic": "个人创业",
+    "type": "创业社区",
+    "category": "",
+    "method": "manual",
+    "enabled": false,
+    "priority": 100
+  },
+  {
+    "name": "Shopify Founder Stories",
+    "website": "https://www.shopify.com/blog/topics/founder-stories",
+    "url": null,
+    "topic": "全球商业",
+    "type": "创始人访谈",
+    "category": "",
+    "method": "manual",
+    "enabled": false,
+    "priority": 100
+  },
+  {
+    "name": "Anthropic News",
+    "website": "https://www.anthropic.com/news",
+    "url": null,
+    "topic": "AI科技",
+    "type": "企业新闻",
+    "category": "",
+    "method": "manual",
+    "enabled": false,
+    "priority": 100
+  },
+  {
+    "name": "Crafts Council",
+    "website": "https://www.craftscouncil.org.uk/",
+    "url": null,
+    "topic": "世界见闻",
+    "type": "工艺机构",
+    "category": "",
+    "method": "manual",
+    "enabled": false,
+    "priority": 100
+  },
+  {
+    "name": "UNESCO 非遗名录",
+    "website": "https://ich.unesco.org/en/lists",
+    "url": null,
+    "topic": "世界见闻",
+    "type": "文化名录",
+    "category": "",
+    "method": "manual",
+    "enabled": false,
+    "priority": 100
+  }
+]

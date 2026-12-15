@@ -1,6 +1,7 @@
 
 ---
 import { readFileSync } from "node:fs";
+import config from "../../sources.json";
 import { resolve } from "node:path";
 
 const dataPath = resolve(
@@ -12,16 +13,38 @@ const newsData = JSON.parse(
   readFileSync(dataPath, "utf-8")
 );
 
-const news = newsData.items || [];
-
 const categories = [
-  "全部资讯",
-  "模型更新",
-  "产品应用",
-  "芯片算力",
-  "政策监管",
-  "行业动态"
+  "全部资讯", "全球商业", "AI科技", "个人创业", "消费创新", "世界见闻", "其他资讯"
 ];
+
+type Article = {
+  title: string; title_zh: string; source: string;
+  category: string; link: string; published: string;
+};
+
+const topics = new Map(config.map(source => [source.name, source.topic]));
+const rules: [string, RegExp][] = [
+  ["个人创业", /\b(solo founders?|solopreneurs?|indie (hackers?|developers?)|side hustles?|one[- ]person (business|company)|bootstrapped|independent developers?)\b/i],
+  ["世界见闻", /\b(cultural heritage|artisans?|handicrafts?|traditional crafts?|folklore|traditional culture)\b/i],
+  ["AI科技", /\b(ai|llms?|gpus?|chatgpt|machine learning|semiconductors?)\b/i],
+  ["消费创新", /\b(consumer trends?|innovative products?|wearables?|smartphones?|smart glasses|retail brands?)\b/i],
+  ["全球商业", /\b(business models?|niche (industries|businesses)|acqui(?:res?|sition)|merger|e-commerce|ipo|raises? \$|revenue)\b/i],
+];
+
+function topicFor(item: Article) {
+  const match = rules.find(([, pattern]) => pattern.test(item.title));
+  const topic = match?.[0] ?? topics.get(item.source);
+  return topic && categories.slice(1).includes(topic) ? topic : "其他资讯";
+}
+
+const news = (newsData.items as Article[]).map(item => ({ ...item, topic: topicFor(item) }));
+const tags = [...new Set(["模型更新", "产品应用", "芯片算力", "政策监管", "行业动态",
+  ...news.map(item => item.category)])];
+const feeds = config.filter(source => source.enabled && source.method === "rss");
+const statuses = newsData.source_status as {name: string; status: string; count: number}[];
+const sourceRows = feeds.map(source => ({
+  ...source, result: statuses.find(row => row.name === source.name)
+}));
 
 const sources = [
   ...new Set(news.map(item => item.source))
@@ -61,11 +84,11 @@ function formatDate(value) {
 
   <meta
     name="description"
-    content="聚合全球人工智能、科技创新、芯片算力及行业动态。"
+    content="公子乾全球观察项目的资讯采集、研究与内容生产后台。"
   />
 
   <title>
-    海外信息鲜刊 | Global Tech Intelligence
+    海外信息鲜刊 | 公子乾
   </title>
 
   <style>
@@ -76,7 +99,7 @@ function formatDate(value) {
 
     body {
       margin: 0;
-      background: #0b1018;
+      background: #071525;
       color: #f1f5f9;
       font-family: -apple-system, BlinkMacSystemFont,
         "Segoe UI", "Microsoft YaHei", sans-serif;
@@ -84,7 +107,7 @@ function formatDate(value) {
     }
 
     header {
-      background: #101722;
+      background: #0b2036;
       border-bottom: 1px solid #263244;
     }
 
@@ -103,8 +126,31 @@ function formatDate(value) {
       gap: 12px;
     }
 
+    details {
+      margin: -10px 0 24px;
+      color: #cbd5e1;
+      font-size: 14px;
+    }
+    summary { cursor: pointer; color: #e7ca91; }
+    .feed-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 265px), 1fr));
+      gap: 8px 24px;
+      padding: 0;
+      list-style: none;
+    }
+    .feed-list li {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid #263244;
+      padding: 6px 0;
+    }
+    .failed { color: #fda4af; }
+    .filter-row { flex-wrap: wrap; }
+    .version { white-space: nowrap; }
     .logo {
-      background: #2563eb;
+      color: #071525;
+      background: #e7ca91;
       padding: 10px 14px;
       border-radius: 10px;
       font-size: 20px;
@@ -155,14 +201,14 @@ function formatDate(value) {
     }
 
     .stat {
-      background: #151e2d;
+      background: #10243b;
       border: 1px solid #263244;
       padding: 20px;
       border-radius: 10px;
     }
 
     .stat-number {
-      color: #60a5fa;
+      color: #e7ca91;
       font-size: 28px;
       font-weight: bold;
     }
@@ -191,10 +237,10 @@ function formatDate(value) {
       padding: 15px 18px;
       border-radius: 8px;
       border: 1px solid #334155;
-      background: #101722;
+      background: #0b2036;
       color: #ffffff;
       font-size: 15px;
-      outline-color: #60a5fa;
+      outline-color: #e7ca91;
     }
 
     .categories {
@@ -219,8 +265,8 @@ function formatDate(value) {
     }
 
     .category-button.active {
-      background: #2563eb;
-      color: #ffffff;
+      background: #e7ca91;
+      color: #071525;
     }
 
     .filter-row {
@@ -231,7 +277,7 @@ function formatDate(value) {
     }
 
     .source-select {
-      background: #151e2d;
+      background: #10243b;
       border: 1px solid #334155;
       border-radius: 6px;
       color: #cbd5e1;
@@ -263,7 +309,7 @@ function formatDate(value) {
     }
 
     .news-card {
-      background: #151e2d;
+      background: #10243b;
       border: 1px solid #263244;
       border-radius: 10px;
       padding: 22px;
@@ -285,7 +331,7 @@ function formatDate(value) {
     }
 
     .source {
-      color: #60a5fa;
+      color: #e7ca91;
       font-weight: 600;
     }
 
@@ -321,7 +367,7 @@ function formatDate(value) {
 
     .news-link {
       display: inline-block;
-      color: #60a5fa;
+      color: #e7ca91;
       font-size: 13px;
       text-decoration: none;
       margin-top: 6px;
@@ -359,6 +405,9 @@ function formatDate(value) {
         padding: 15px 16px;
       }
 
+      .brand-en { letter-spacing: 0; }
+      .brand { gap: 6px; }
+      .stats { gap: 6px; }
       .brand-name {
         font-size: 17px;
       }
@@ -400,12 +449,12 @@ function formatDate(value) {
           <div class="brand-name">海外信息鲜刊</div>
 
           <div class="brand-en">
-            GLOBAL TECH INTELLIGENCE
+            GZQ ｜ 公子乾全球观察
           </div>
         </div>
       </div>
 
-      <div class="version">V1.2</div>
+      <div class="version">V2.0-alpha.1</div>
 
     </div>
   </header>
@@ -413,11 +462,10 @@ function formatDate(value) {
   <main>
 
     <section class="hero">
-      <h1>掌握全球科技前沿</h1>
+      <h1>看见世界，发现机会。</h1>
 
       <p>
-        汇聚全球 AI、科技与商业创新资讯，
-        让有价值的信息触手可及。
+        从全球商业、AI科技与个人创业，到消费创新与世界见闻，为公众号「公子乾」采集资讯、研究选题、积累创作素材。
       </p>
     </section>
 
@@ -453,7 +501,7 @@ function formatDate(value) {
     <div class="update-status">
 
       <span class="status-success">
-        ● RSS 数据已接入
+        ● 最近采集快照
       </span>
 
       <span>
@@ -463,6 +511,20 @@ function formatDate(value) {
       </span>
 
     </div>
+
+    <details>
+      <summary>信源采集状态 · 已启用 {feeds.length} 个订阅</summary>
+      <ul class="feed-list">
+        {sourceRows.map(({name, result}) => (
+          <li>
+            <span>{name}</span>
+            {!result ? <span>待首次采集</span> : result.status === "success"
+              ? <span class="status-success">成功 · {result.count} 条</span>
+              : <span class="failed">失败</span>}
+          </li>
+        ))}
+      </ul>
+    </details>
 
     <input
       id="search-input"
@@ -493,6 +555,12 @@ function formatDate(value) {
     </nav>
 
     <div class="filter-row">
+
+      <label class="filter-label" for="tag-select">细分标签</label>
+      <select id="tag-select" class="source-select">
+        <option value="all">全部标签</option>
+        {tags.map(tag => <option value={tag}>{tag}</option>)}
+      </select>
 
       <label
         for="source-select"
@@ -539,7 +607,8 @@ function formatDate(value) {
 
         <article
           class="news-card"
-          data-category={item.category}
+          data-category={item.topic}
+          data-tag={item.category}
           data-source={item.source}
         >
 
@@ -549,6 +618,7 @@ function formatDate(value) {
               {item.source}
             </span>
 
+            <span>{item.topic}</span>
             <span class="tag">
               {item.category}
             </span>
@@ -601,11 +671,11 @@ function formatDate(value) {
   <footer>
 
     <p>
-      海外信息鲜刊 · GLOBAL TECH INTELLIGENCE
+      海外信息鲜刊 · GZQ ｜ 公子乾全球观察
     </p>
 
     <p>
-      连接全球信息，发现科技价值。
+      看见世界，发现机会。
     </p>
 
     <p>
@@ -620,6 +690,7 @@ function formatDate(value) {
   const search =
     document.querySelector<HTMLInputElement>("#search-input");
 
+  const tagSelect = document.querySelector<HTMLSelectElement>("#tag-select");
   const sourceSelect =
     document.querySelector<HTMLSelectElement>("#source-select");
 
@@ -674,7 +745,7 @@ function formatDate(value) {
 
   statusSelect.id = "reading-filter";
   statusSelect.style.cssText =
-    "background:#151e2d;color:#cbd5e1;" +
+    "background:#10243b;color:#cbd5e1;" +
     "border:1px solid #334155;border-radius:6px;" +
     "padding:10px 14px;font-size:13px;";
 
@@ -848,12 +919,15 @@ function formatDate(value) {
         currentCategory === "全部资讯" ||
         card.dataset.category === currentCategory;
 
+      const matchTag = !tagSelect || tagSelect.value === "all" || card.dataset.tag === tagSelect.value;
+
       const matchSource =
         currentSource === "all" ||
         card.dataset.source === currentSource;
 
       const searchable = [
         card.dataset.category,
+        card.dataset.tag,
         card.dataset.source,
         card.querySelector(".news-title")?.textContent,
         card.querySelector(".news-english")?.textContent
@@ -871,6 +945,7 @@ function formatDate(value) {
 
       card.hidden = !(
         matchCategory &&
+        matchTag &&
         matchSource &&
         matchKeyword &&
         matchStatus
@@ -894,6 +969,7 @@ function formatDate(value) {
 
   search?.addEventListener("input", filterNews);
 
+  tagSelect?.addEventListener("change", filterNews);
   sourceSelect?.addEventListener("change", filterNews);
 
   statusSelect.addEventListener("change", filterNews);

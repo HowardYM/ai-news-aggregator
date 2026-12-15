@@ -13,49 +13,6 @@ from html import unescape
 # 01. RSS information sources
 # ====================================
 
-FEEDS = [
-    {
-        "name": "OpenAI",
-        "url": "https://openai.com/news/rss.xml",
-        "category": "模型更新"
-    },
-    {
-        "name": "Google DeepMind",
-        "url": "https://deepmind.google/blog/rss.xml",
-        "category": "模型更新"
-    },
-    {
-        "name": "Hugging Face",
-        "url": "https://huggingface.co/blog/feed.xml",
-        "category": "模型更新"
-    },
-    {
-        "name": "NVIDIA",
-        "url": "https://blogs.nvidia.com/feed/",
-        "category": "芯片算力"
-    },
-    {
-        "name": "Techmeme",
-        "url": "https://www.techmeme.com/feed.xml",
-        "category": "行业动态"
-    },
-    {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "category": "产品应用"
-    },
-    {
-        "name": "The Verge",
-        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-        "category": "产品应用"
-    },
-    {
-        "name": "SemiAnalysis",
-        "url": "https://newsletter.semianalysis.com/feed",
-        "category": "芯片算力"
-    }
-]
-
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "public" / "data" / "news.json"
 
@@ -125,11 +82,10 @@ def load_history():
     with DATA_FILE.open("r", encoding="utf-8") as file:
         data = json.load(file)
 
-    return {
-        item["link"]: item
-        for item in data.get("items", [])
-        if item.get("link")
-    }
+    history = {item["link"]: item for item in data["items"]}
+    if len(history) != len(data["items"]) or len(history) != data["total"]:
+        raise ValueError("Refusing to overwrite inconsistent history")
+    return history
 
 
 # ====================================
@@ -156,6 +112,9 @@ MAX_LINK_LENGTH = 4096
 REQUEST_TIMEOUT = 45
 
 ALLOWED_FEED_HOSTS = {
+    "www.producthunt.com",
+    "www.designboom.com",
+    "www.trendwatching.com",
     "openai.com",
     "www.openai.com",
     "deepmind.google",
@@ -193,6 +152,26 @@ def valid_feed_url(url):
 
     except ValueError:
         return False
+
+
+def enabled_feeds(sources):
+    feeds = []
+    names = set()
+    for source in sources:
+        if source["enabled"] is not True or source["method"] != "rss":
+            continue
+        if source["name"] in names or not valid_feed_url(source["url"]):
+            raise ValueError(f"Invalid or duplicate feed: {source['name']}")
+        if "fallback" in source and not valid_feed_url(source["fallback"]):
+            raise ValueError("Invalid fallback URL")
+        names.add(source["name"])
+        feeds.append(source)
+    if not feeds:
+        raise ValueError("No enabled RSS sources")
+    return sorted(feeds, key=lambda source: source["priority"])
+
+
+FEEDS = enabled_feeds(json.loads((ROOT / "sources.json").read_text(encoding="utf-8")))
 
 
 class SafeRedirectHandler(HTTPRedirectHandler):
@@ -295,7 +274,7 @@ def download_feed(url):
         url,
         headers={
             "User-Agent":
-                "GlobalTechIntelligence/1.3 RSS Reader",
+                "GlobalTechIntelligence/2.0-alpha.1 RSS Reader",
             "Accept":
                 "application/rss+xml, application/atom+xml, "
                 "application/xml, text/xml, */*",
@@ -356,8 +335,8 @@ def fetch_source(source):
 
     urls = [source["url"]]
 
-    if source["name"] == "SemiAnalysis":
-        urls.append("https://semianalysis.com/feed/")
+    if source.get("fallback"):
+        urls.append(source["fallback"])
 
     feed = None
     last_error = None
@@ -457,6 +436,26 @@ def fetch_source(source):
 # 06. Fetch all sources
 # ====================================
 
+def validate_snapshot(data, previous):
+    items = data["items"]
+    links = [item["link"] for item in items]
+    if not items or data["total"] != len(items) or len(set(links)) != len(items):
+        raise ValueError("Empty, miscounted or duplicate articles")
+    if not all(map(valid_article_link, links)):
+        raise ValueError("Invalid article link")
+    current = {item["link"]: item for item in items}
+    if any(current.get(key) != value for key, value in previous.items()):
+        raise ValueError("Historical article changed or missing")
+    statuses = data["source_status"]
+    if (data["total_sources"] != len(FEEDS)
+            or sorted(row["name"] for row in statuses) != sorted(f["name"] for f in FEEDS)
+            or any(row["status"] not in ("success", "failed") for row in statuses)
+            or not 1 <= data["active_sources"] == sum(
+                row["status"] == "success" for row in statuses
+            ) <= len(FEEDS)):
+        raise ValueError("Source status does not match enabled RSS configuration")
+
+
 def main():
 
     print("=" * 50)
@@ -466,6 +465,7 @@ def main():
 
     history = load_history()
 
+    previous = history.copy()
     old_count = len(history)
     success_count = 0
     source_status = []
@@ -532,6 +532,7 @@ def main():
         "items": items
     }
 
+    validate_snapshot(result, previous)
     DATA_FILE.parent.mkdir(
         parents=True,
         exist_ok=True
