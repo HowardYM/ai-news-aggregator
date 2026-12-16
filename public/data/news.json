@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T12:00:23.581825+00:00",
-  "total": 335,
-  "new_count": 39,
+  "updated_at": "2026-12-16T05:55:42.555655+00:00",
+  "total": 383,
+  "new_count": 48,
   "active_sources": 8,
   "total_sources": 8,
   "source_status": [
@@ -47,6 +47,393 @@
     }
   ],
   "items": [
+    {
+      "title": "US trade data: Malaysia led US exports of \"digital processing units\", including Nvidia AI servers, with 16.2% of the global total in the first 10 months of 2026 (Matthew Boesler/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p3#a261216p3",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T05:45:01+00:00",
+      "collected_at": "2026-12-16T05:55:41.923858+00:00"
+    },
+    {
+      "title": "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India (TechCrunch)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p2#a261216p2",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T05:20:35+00:00",
+      "collected_at": "2026-12-16T05:55:41.923884+00:00"
+    },
+    {
+      "title": "Sources: Fireworks AI, which helps developers run and train open-source models, has been in talks to raise funding at a ~$32B valuation, up from $17.5B in July (The Information)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p1#a261216p1",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T05:10:01+00:00",
+      "collected_at": "2026-12-16T05:55:41.923906+00:00"
+    },
+    {
+      "title": "Sources: NY AG Letitia James is investigating what Nvidia's board and executives knew about CEO Jensen Huang's extramarital affairs and dealings with Megaspeed (Wall Street Journal)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p58#a261215p58",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T04:35:16+00:00",
+      "collected_at": "2026-12-16T05:55:41.923925+00:00"
+    },
+    {
+      "title": "Shipping records: companies linked to Inspur, a China-owned firm, shipped at least $4B of servers to ByteDance since Washington's 2023 blacklisting of Inspur (Francesco Guarascio/Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p57#a261215p57",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T04:25:00+00:00",
+      "collected_at": "2026-12-16T05:55:41.923943+00:00"
+    },
+    {
+      "title": "Report: China's PLA tried to acquire Nvidia chips for 304 projects between June 2023 and September 2026; 64 requests involved hardware under US restrictions (Josh Boswell/CBS News)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p56#a261215p56",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-16T04:00:14+00:00",
+      "collected_at": "2026-12-16T05:55:41.923960+00:00"
+    },
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-16T03:42:00+00:00",
+      "collected_at": "2026-12-16T05:55:41.981947+00:00"
+    },
+    {
+      "title": "The Trump administration asked Congress to provide $50B in AI-related DOD funding; Emil Michael says it's a \"fraction\" of AI spending in the private sector (Washington Post)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p55#a261215p55",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T03:20:13+00:00",
+      "collected_at": "2026-12-16T05:55:41.923978+00:00"
+    },
+    {
+      "title": "OpenAI details \"dynamic weird machine programming\" where a model adapts the exploits for a live target, and says GPT-6 Cyber got code execution in every trial (Dave Aitel/OpenAI)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p54#a261215p54",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T02:55:01+00:00",
+      "collected_at": "2026-12-16T05:55:41.923995+00:00"
+    },
+    {
+      "title": "An interview with new Boston Dynamics CEO Rohit Prasad, as the company faces US and Chinese competition and seeks to commercialize its Atlas humanoid robot (Samantha Kelly/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p53#a261215p53",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T02:25:00+00:00",
+      "collected_at": "2026-12-16T05:55:41.924010+00:00"
+    },
+    {
+      "title": "Study: AI has added an estimated 0.3-1 percentage points to annual US labor productivity growth since 2025 but has not visibly affected unemployment or pay (Anthropic)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p52#a261215p52",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T01:25:01+00:00",
+      "collected_at": "2026-12-16T05:55:41.924035+00:00"
+    },
+    {
+      "title": "Sources: Mercor was hit by a major cyberattack late last month, causing Google to suspend its work with the startup (Forbes)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p51#a261215p51",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T01:10:01+00:00",
+      "collected_at": "2026-12-16T05:55:41.924051+00:00"
+    },
+    {
+      "title": "Texas Gov. Greg Abbott says TSMC has picked Brazos County for a $22.6B semiconductor manufacturing campus; the state will provide grants of more than $260M (Debby Wu/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p50#a261215p50",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-16T01:00:57+00:00",
+      "collected_at": "2026-12-16T05:55:41.924066+00:00"
+    },
+    {
+      "title": "Sources: Jensen Huang told a House panel he had sex with more foreign nationals than he'd acknowledged, raising questions on possible discrepancies under oath (New York Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p49#a261215p49",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T00:45:01+00:00",
+      "collected_at": "2026-12-16T05:55:41.924082+00:00"
+    },
+    {
+      "title": "Doppel, which makes an AI social engineering detection service, raised a $150M Series D led by 9Yards at a $1.25B valuation, up from $600M+ in November 2025 (Duncan Riley/SiliconANGLE)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p48#a261215p48",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T00:25:01+00:00",
+      "collected_at": "2026-12-16T05:55:41.924099+00:00"
+    },
+    {
+      "title": "The Wikimedia Foundation says its annual hardware costs have hit $13M, up from $4M-$5M in previous years, driven by component and RAM shortages and AI traffic (Stevie Bonifield/The Verge)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261215/p47#a261215p47",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-15T23:55:02+00:00",
+      "collected_at": "2026-12-16T05:55:41.924116+00:00"
+    },
+    {
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-15T23:48:41+00:00",
+      "collected_at": "2026-12-16T05:55:41.981972+00:00"
+    },
+    {
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-15T23:35:00+00:00",
+      "collected_at": "2026-12-16T05:55:41.981995+00:00"
+    },
+    {
+      "title": "Gemini’s computer use is now free on Mac",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge",
+      "category": "芯片算力",
+      "published": "2026-12-15T21:45:14+00:00",
+      "collected_at": "2026-12-16T05:55:42.048233+00:00"
+    },
+    {
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-15T21:34:10+00:00",
+      "collected_at": "2026-12-16T05:55:41.982029+00:00"
+    },
+    {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "title_zh": "",
+      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-15T21:09:49+00:00",
+      "collected_at": "2026-12-16T05:55:42.048258+00:00"
+    },
+    {
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-15T20:49:47+00:00",
+      "collected_at": "2026-12-16T05:55:41.982050+00:00"
+    },
+    {
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-15T20:28:45+00:00",
+      "collected_at": "2026-12-16T05:55:41.982067+00:00"
+    },
+    {
+      "title": "AI agents are running into a busywork problem",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-15T19:48:51+00:00",
+      "collected_at": "2026-12-16T05:55:41.982083+00:00"
+    },
+    {
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-15T19:00:00+00:00",
+      "collected_at": "2026-12-16T05:55:42.048279+00:00"
+    },
+    {
+      "title": "Muse AI now has a Windows app",
+      "title_zh": "",
+      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-15T18:46:25+00:00",
+      "collected_at": "2026-12-16T05:55:42.048296+00:00"
+    },
+    {
+      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-15T18:12:17+00:00",
+      "collected_at": "2026-12-16T05:55:42.048314+00:00"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "title_zh": "",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "category": "模型更新",
+      "published": "2026-12-15T18:01:30+00:00",
+      "collected_at": "2026-12-16T05:55:40.858037+00:00"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "title_zh": "",
+      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face",
+      "category": "模型更新",
+      "published": "2026-12-15T18:00:53+00:00",
+      "collected_at": "2026-12-16T05:55:41.129269+00:00"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "title_zh": "",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-15T18:00:00+00:00",
+      "collected_at": "2026-12-16T05:55:40.613133+00:00"
+    },
+    {
+      "title": "The judgement bubble",
+      "title_zh": "",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-15T18:00:00+00:00",
+      "collected_at": "2026-12-16T05:55:40.613099+00:00"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "title_zh": "",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
+      "category": "模型更新",
+      "published": "2026-12-15T17:53:30+00:00",
+      "collected_at": "2026-12-16T05:55:40.858063+00:00"
+    },
+    {
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-15T16:46:04+00:00",
+      "collected_at": "2026-12-16T05:55:42.048333+00:00"
+    },
+    {
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-15T16:30:00+00:00",
+      "collected_at": "2026-12-16T05:55:42.048350+00:00"
+    },
+    {
+      "title": "Public’s new trading platform is built around AI",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-15T16:03:16+00:00",
+      "collected_at": "2026-12-16T05:55:42.048368+00:00"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "title_zh": "",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face",
+      "category": "模型更新",
+      "published": "2026-12-15T15:47:52+00:00",
+      "collected_at": "2026-12-16T05:55:41.129294+00:00"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "title_zh": "",
+      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face",
+      "category": "模型更新",
+      "published": "2026-12-15T15:13:08+00:00",
+      "collected_at": "2026-12-16T05:55:41.129314+00:00"
+    },
+    {
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch",
+      "category": "芯片算力",
+      "published": "2026-12-15T15:11:14+00:00",
+      "collected_at": "2026-12-16T05:55:41.982099+00:00"
+    },
+    {
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-15T14:00:00+00:00",
+      "collected_at": "2026-12-16T05:55:41.982116+00:00"
+    },
+    {
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-15T12:41:58+00:00",
+      "collected_at": "2026-12-16T05:55:41.982136+00:00"
+    },
+    {
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-15T12:24:20+00:00",
+      "collected_at": "2026-12-16T05:55:41.982152+00:00"
+    },
+    {
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-15T12:00:00+00:00",
+      "collected_at": "2026-12-16T05:55:42.048388+00:00"
+    },
+    {
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-15T12:00:00+00:00",
+      "collected_at": "2026-12-16T05:55:41.982172+00:00"
+    },
     {
       "title": "Sources: Sequoia is raising billions of dollars for a Stripe-focused continuation fund valuing Stripe at ~$159B to let investors increase or decrease exposure (Axios)",
       "title_zh": "",
@@ -120,6 +507,15 @@
       "collected_at": "2026-12-15T12:00:22.845097+00:00"
     },
     {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "title_zh": "",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind",
+      "category": "模型更新",
+      "published": "2026-12-15T09:55:26+00:00",
+      "collected_at": "2026-12-16T05:55:40.858082+00:00"
+    },
+    {
       "title": "A comparison of Meta's Muse Ember 1.1 and Claude Haiku 5.5: Ember is not smarter than Haiku, but greater patience makes it more thorough at 20% of the cost (Jessica Wachtel/The New Stack)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261215/p9#a261215p9",
@@ -136,6 +532,15 @@
       "category": "行业动态",
       "published": "2026-12-15T08:50:01+00:00",
       "collected_at": "2026-12-15T12:00:22.845133+00:00"
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "title_zh": "",
+      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-15T08:00:00+00:00",
+      "collected_at": "2026-12-16T05:55:40.613173+00:00"
     },
     {
       "title": "OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO (Newley Purnell/Bloomberg)",
@@ -174,6 +579,15 @@
       "collected_at": "2026-12-15T12:00:22.845198+00:00"
     },
     {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "title_zh": "",
+      "link": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-15T06:00:00+00:00",
+      "collected_at": "2026-12-16T05:55:40.613155+00:00"
+    },
+    {
       "title": "NYC-based NetBox Labs, which provides open-source software for managing data center networks, raised an $85M Series C led by Lead Edge Capital (Maria Deutscher/SiliconANGLE)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261215/p3#a261215p3",
@@ -199,6 +613,24 @@
       "category": "产品应用",
       "published": "2026-12-15T00:46:47+00:00",
       "collected_at": "2026-12-15T12:00:22.936926+00:00"
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "title_zh": "",
+      "link": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face",
+      "category": "模型更新",
+      "published": "2026-12-15T00:00:00+00:00",
+      "collected_at": "2026-12-16T05:55:41.129347+00:00"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "title_zh": "",
+      "link": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face",
+      "category": "模型更新",
+      "published": "2026-12-15T00:00:00+00:00",
+      "collected_at": "2026-12-16T05:55:41.129331+00:00"
     },
     {
       "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
