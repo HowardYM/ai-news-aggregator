@@ -45,6 +45,13 @@ class FeedTests(unittest.TestCase):
                             dict(data, items=[item, item], total=2)]:
                     with self.assertRaises(ValueError):
                         rss.validate_snapshot(bad, original)
+                # An immediate run respects the interval. Simulate the next due run separately.
+                with patch.object(rss,"fetch_source") as skipped:
+                    rss.main()
+                    skipped.assert_not_called()
+                for row in data["source_status"]:
+                    row["last_success"] = "2020-01-01T00:00:00+00:00"
+                target.write_text(json.dumps(data))
                 before = target.read_bytes()
                 with patch.object(rss, "fetch_source", side_effect=ValueError("offline")):
                     with self.assertRaises(SystemExit):

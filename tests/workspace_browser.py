@@ -70,7 +70,7 @@ def check(browser, width):
 
     fits()
     click("信源管理")
-    assert page.locator(".source-grid article").count() == 18
+    assert page.locator(".source-grid article").count() == len(json.loads(Path("sources.json").read_text()))
     fits()
     click("资讯大厅")
     click("＋ 手动录入资讯")
@@ -78,7 +78,7 @@ def check(browser, width):
     fill(title="Test Original", source="Test source", notes=PAYLOAD, link="javascript:alert(1)")
     click("保存")
     assert page.inner_text("#form-error")
-    fill(link=page.locator(".news-link").first.evaluate("a=>a.href") + "#again")
+    fill(link=page.locator(".news-link").first.evaluate("a=>a.href"))
     click("保存")
     assert "已存在" in page.inner_text("#form-error")
     fill(link=LINK)

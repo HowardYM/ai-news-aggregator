@@ -43,8 +43,13 @@ export function url(value) {
     !/\.(\d+|local|localhost|internal|lan|home\.arpa)$/i.test(host),message);
   return u.href;
 }
-// Only deduplication ignores fragments. Reading keys retain the exact browser href.
-export const identity = link => url(link).split("#")[0];
+// Preserve article IDs and hash routes. Reading keys always retain the complete href.
+export function identity(link) {
+  const u = new URL(url(link));
+  if (!((u.hostname === "techmeme.com" || u.hostname === "www.techmeme.com")
+        && /^#a\d+p\d+/i.test(u.hash)) && !/^#(!?\/|article[-=:])/.test(u.hash)) u.hash = "";
+  return u.href;
+}
 function date(value) {
   check(typeof value === "string" && value.slice(11,13) < "24" && /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(\.\d{1,3})?(Z|[+-]\d\d:\d\d)$/.test(value)
     && Number.isFinite(Date.parse(value)) && new Date(value.slice(0,10)).toISOString().slice(0,10) === value.slice(0,10), "日期格式无效");

@@ -41,8 +41,8 @@ function topicFor(item: Article) {
 const news = (newsData.items as Article[]).map(item => ({ ...item, topic: topicFor(item) }));
 const tags = [...new Set(["模型更新", "产品应用", "芯片算力", "政策监管", "行业动态",
   ...news.map(item => item.category)])];
-const feeds = config.filter(source => source.enabled && source.method === "rss");
-const statuses = newsData.source_status as {name: string; status: string; count: number}[];
+const feeds = config.filter(source => source.enabled && source.method !== "manual");
+const statuses = newsData.source_status as {name: string; status: string; count: number; checked_at?:string; last_success?:string}[];
 const sourceRows = feeds.map(source => ({
   ...source, result: statuses.find(row => row.name === source.name)
 }));
@@ -455,7 +455,7 @@ function formatDate(value) {
         </div>
       </div>
 
-      <div class="version">V2.0-beta.1</div>
+      <div class="version">V2.1-alpha.1</div>
 
     </div>
   </header>
@@ -534,7 +534,7 @@ function formatDate(value) {
             <span>{name}</span>
             {!result ? <span>待首次采集</span> : result.status === "success"
               ? <span class="status-success">成功 · {result.count} 条</span>
-              : <span class="failed">失败</span>}
+              : result.status === "skipped" ? <span>未到周期</span> : <span class="failed">失败</span>}
           </li>
         ))}
       </ul>
@@ -711,15 +711,19 @@ function formatDate(value) {
     </section>
     <section id="sources" hidden>
       <h2>信源管理</h2>
-      <p>自动订阅 {feeds.length} · 人工研究 {config.filter(s => s.method === "manual").length} · 只读配置</p>
+      <p>候选 {config.length} · 技术核验 {config.filter(s => s.audit.verified).length} · 已启用 {feeds.length} · 最近快照成功 {newsData.active_sources}/{newsData.total_sources}</p>
       <div class="source-grid">
         {config.map(s => {
           const result = sourceRows.find(row => row.name === s.name)?.result;
           return <article>
             <a href={s.website} target="_blank" rel="noopener noreferrer">{s.name} ↗</a>
-            <p>{s.topic} · {s.type}</p>
+            <p>{s.topic} · {s.type} · {s.country} / {s.language} · {s.tier} 级</p>
+            <p>{s.method} · {s.interval_minutes} 分钟 · {s.audit.verified ? "入口已核验" : "待核验"}</p>
+            <p>{s.license}</p>
+            <p>核验 {s.audit.date} · 入口 {s.audit.entry} · 样本 {s.audit.parsed} 条 {s.audit.note}</p>
+            {result && <p>上次检查 {formatDate(result.checked_at || result.last_success || newsData.updated_at)}</p>}
             {s.method === "manual" ? "人工研究" : !s.enabled ? "已停用" :
-              <span>RSS · 优先级 {s.priority} · {result ? result.status === "success" ? "成功 " + result.count + " 条" : "失败" : "待首次采集"}</span>}
+              <span>优先级 {s.priority} · {result ? result.status === "success" ? "成功 " + result.count + " 条" : result.status === "skipped" ? "未到周期" : "失败" : "待首次采集"}</span>}
           </article>
         })}
       </div>

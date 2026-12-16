@@ -5,7 +5,13 @@ import calendar
 
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.request import Request, urlopen
+from io import BytesIO
+import hashlib
+import gzip
+if __package__:
+    from . import transport, listings
+else:
+    import transport, listings
 from urllib.parse import urlsplit
 from html import unescape
 
@@ -101,10 +107,7 @@ def load_history():
 import time
 import ipaddress
 
-from urllib.request import (
-    HTTPRedirectHandler,
-    build_opener
-)
+from urllib.request import HTTPRedirectHandler
 
 MAX_FEED_BYTES = 10 * 1024 * 1024
 MAX_TITLE_LENGTH = 1000
@@ -112,6 +115,9 @@ MAX_LINK_LENGTH = 4096
 REQUEST_TIMEOUT = 45
 
 ALLOWED_FEED_HOSTS = {
+    "www.metmuseum.org",
+    "hn.algolia.com",
+    "dev.to",
     "www.producthunt.com",
     "www.designboom.com",
     "www.trendwatching.com",
@@ -140,6 +146,9 @@ ALLOWED_FEED_HOSTS = {
 
 def valid_feed_url(url):
     try:
+        if not isinstance(url, str) or len(url) > 4096 or "\\" in url or any(
+                c.isspace() or ord(c) < 32 or ord(c) == 127 for c in url):
+            return False
         parsed = urlsplit(url)
 
         return (
@@ -157,9 +166,20 @@ def valid_feed_url(url):
 def enabled_feeds(sources):
     feeds = []
     names = set()
+    ids = set()
     for source in sources:
-        if source["enabled"] is not True or source["method"] != "rss":
+        if source["enabled"] is not True or source["method"] == "manual":
             continue
+        sid = source["source_id"]
+        if (not sid or sid in ids or source.get("approved") is not True
+                or not isinstance(source["interval_minutes"], int) or source["interval_minutes"] < 1):
+            raise ValueError("Duplicate ID, invalid interval or missing permission")
+        if not source.get("legacy") and (not source["audit"]["verified"]
+                or source["audit"].get("verified_url") != source["url"]
+                or not source.get("license_reference")):
+            raise ValueError("Verify the exact endpoint and document permission before enabling")
+        ids.add(sid)
+        listings.validate_mapping(source["method"], source.get("mapping"))
         if source["name"] in names or not valid_feed_url(source["url"]):
             raise ValueError(f"Invalid or duplicate feed: {source['name']}")
         if "fallback" in source and not valid_feed_url(source["fallback"]):
@@ -167,7 +187,7 @@ def enabled_feeds(sources):
         names.add(source["name"])
         feeds.append(source)
     if not feeds:
-        raise ValueError("No enabled RSS sources")
+        raise ValueError("No enabled sources")
     return sorted(feeds, key=lambda source: source["priority"])
 
 
@@ -223,7 +243,7 @@ def valid_article_link(link):
         if not host or "%" in host:
             return False
 
-        if parsed.port not in (None, 80, 443):
+        if parsed.port not in (None, 443 if parsed.scheme == "https" else 80):
             return False
 
         if host == "localhost":
@@ -264,172 +284,61 @@ def valid_article_link(link):
 # ====================================
 
 def download_feed(url):
+    return transport.download(url, valid_feed_url, REQUEST_TIMEOUT)
 
-    if not valid_feed_url(url):
-        raise ValueError("RSS URL is not allowed")
 
-    opener = build_opener(SafeRedirectHandler())
-
-    request = Request(
-        url,
-        headers={
-            "User-Agent":
-                "GlobalTechIntelligence/2.0-beta.1 RSS Reader",
-            "Accept":
-                "application/rss+xml, application/atom+xml, "
-                "application/xml, text/xml, */*",
-            "Accept-Encoding": "identity"
-        }
-    )
-
-    with opener.open(
-        request,
-        timeout=REQUEST_TIMEOUT
-    ) as response:
-
-        final_url = response.geturl()
-
-        if not valid_feed_url(final_url):
-            raise ValueError("Unsafe final RSS URL")
-
-        encoding = response.headers.get(
-            "Content-Encoding", "identity"
-        ).lower().strip()
-
-        if encoding not in ("", "identity"):
-            raise ValueError("Unexpected content encoding")
-
-        declared_size = response.headers.get(
-            "Content-Length"
+def parse_items(source, content, final_url):
+    if content.startswith(b"\x1f\x8b"):
+        with gzip.GzipFile(fileobj=BytesIO(content)) as stream:
+            content = stream.read(transport.LIMIT + 1)
+    if len(content) > transport.LIMIT:
+        raise ValueError("Listing too large")
+    method = source["method"]
+    if method == "rss":
+        feed = feedparser.parse(BytesIO(content), response_headers={"content-location": final_url})
+        entries = feed.entries
+    else:
+        entries = listings.extract(method, source["mapping"], content, final_url)
+    items = {}
+    collected = datetime.now(timezone.utc)
+    for entry in entries:
+        title = " ".join(unescape(str(entry.get("title") or "")).split())[:MAX_TITLE_LENGTH]
+        link = str(entry.get("link") or "").strip()
+        if not title or not valid_article_link(link) or link in items:
+            continue
+        raw = entry.get("published_raw", entry.get("published") or entry.get("updated") or "")
+        try:
+            published = get_published(entry) if method == "rss" else entry["published"]
+            timeline = "unknown"
+            if published:
+                age = (collected - datetime.fromisoformat(published).replace(tzinfo=timezone.utc)).total_seconds()
+                timeline = "backfill" if age > 48 * 3600 else "future" if age < 0 else "recent"
+        except (ValueError, OverflowError, OSError):
+            published, timeline = "", "unknown"
+        items[link] = dict(
+            title=title, title_zh="", link=link, source=source["name"], source_id=source["source_id"],
+            category=classify(title, source["category"]), published=published,
+            published_raw=str(raw)[:100], collected_at=collected.isoformat(), timeline=timeline,
+            title_hash=hashlib.sha256(title.casefold().encode()).hexdigest()
         )
+        if len(items) == MAX_ITEMS_PER_SOURCE:
+            break
+    if not items:
+        raise ValueError("No valid articles")
+    return list(items.values())
 
-        if declared_size is not None:
-            declared_size = int(declared_size)
-
-            if declared_size < 0:
-                raise ValueError("Invalid content length")
-
-            if declared_size > MAX_FEED_BYTES:
-                raise ValueError("RSS file exceeds size limit")
-
-        content = response.read(MAX_FEED_BYTES + 1)
-
-        if len(content) > MAX_FEED_BYTES:
-            raise ValueError("RSS download exceeds 10 MiB")
-
-        if (
-            declared_size is not None
-            and not response.headers.get("Transfer-Encoding")
-            and len(content) != declared_size
-        ):
-            raise ValueError("Incomplete RSS download")
-
-    return content, final_url
-
-
-# ====================================
-# Fetch one RSS source
-# ====================================
 
 def fetch_source(source):
-
-    urls = [source["url"]]
-
-    if source.get("fallback"):
-        urls.append(source["fallback"])
-
-    feed = None
-    last_error = None
-
-    for url in urls:
-
+    for url in [source["url"]] + ([source["fallback"]] if source.get("fallback") else []):
         for attempt in range(3):
-
             try:
-
-                print(f"  Attempt {attempt + 1}/3: {url}")
-
-                content, final_url = download_feed(url)
-
-                candidate = feedparser.parse(
-                    content,
-                    response_headers={
-                        "content-location": final_url
-                    }
-                )
-
-                if not candidate.entries:
-                    raise RuntimeError("No RSS entries found")
-
-                feed = candidate
-                break
-
+                return parse_items(source, *download_feed(url))
             except Exception as error:
-
                 last_error = error
-
-                print(f"  [RETRY] {error}")
-
+                print(f"Attempt {attempt+1}: {type(error).__name__}")
                 if attempt < 2:
                     time.sleep(3 * (attempt + 1))
-
-        if feed is not None:
-            break
-
-    if feed is None:
-        raise RuntimeError(str(last_error))
-
-    items = []
-    skipped = 0
-
-    for entry in feed.entries[:MAX_ITEMS_PER_SOURCE]:
-
-        title = unescape(
-            str(entry.get("title", ""))
-        )
-
-        title = " ".join(title.split())
-
-        link = str(entry.get("link", "")).strip()
-
-        if not title:
-            skipped += 1
-            continue
-
-        if not valid_article_link(link):
-            skipped += 1
-            continue
-
-        title = title[:MAX_TITLE_LENGTH]
-
-        try:
-            published = get_published(entry)
-
-        except (ValueError, OverflowError, OSError):
-            published = ""
-
-        items.append({
-            "title": title,
-            "title_zh": "",
-            "link": link,
-            "source": source["name"],
-            "category": classify(
-                title,
-                source["category"]
-            ),
-            "published": published,
-            "collected_at": now_utc()
-        })
-
-    if skipped:
-        print(f"  [SECURITY] Skipped entries: {skipped}")
-
-    if not items:
-        raise RuntimeError("No valid articles found")
-
-    return items
-
-
+    raise RuntimeError("Collection failed") from last_error
 
 
 # ====================================
@@ -449,11 +358,11 @@ def validate_snapshot(data, previous):
     statuses = data["source_status"]
     if (data["total_sources"] != len(FEEDS)
             or sorted(row["name"] for row in statuses) != sorted(f["name"] for f in FEEDS)
-            or any(row["status"] not in ("success", "failed") for row in statuses)
+            or any(row["status"] not in ("success", "failed", "skipped") for row in statuses)
             or not 1 <= data["active_sources"] == sum(
                 row["status"] == "success" for row in statuses
             ) <= len(FEEDS)):
-        raise ValueError("Source status does not match enabled RSS configuration")
+        raise ValueError("Source status does not match enabled configuration")
 
 
 def main():
@@ -470,9 +379,18 @@ def main():
     success_count = 0
     source_status = []
 
-    for source in FEEDS:
+    old_status = {}
+    if DATA_FILE.exists():
+        snapshot = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+        old_status = {row.get("source_id"): row for row in snapshot.get("source_status", [])}
 
+    for source in FEEDS:
         name = source["name"]
+        sid = source["source_id"]
+        last = old_status.get(sid, {}).get("last_success")
+        if last and (datetime.now(timezone.utc) - datetime.fromisoformat(last)).total_seconds() < source["interval_minutes"] * 60:
+            source_status.append(dict(name=name, source_id=sid, status="skipped", count=0, last_success=last))
+            continue
 
         print(f"\nFetching: {name}")
 
@@ -489,6 +407,7 @@ def main():
 
             source_status.append({
                 "name": name,
+                "source_id": sid, "last_success": now_utc(), "checked_at": now_utc(),
                 "status": "success",
                 "count": len(items)
             })
@@ -502,12 +421,16 @@ def main():
 
             source_status.append({
                 "name": name,
+                "source_id": sid, "last_success": last, "checked_at": now_utc(),
                 "status": "failed",
                 "count": 0
             })
 
             print(f"[FAILED] {name}: {error}")
 
+    if all(r["status"] == "skipped" for r in source_status):
+        print("No sources due")
+        return
     if success_count == 0:
         print("\nAll sources failed.")
         print("Existing news data is unchanged.")

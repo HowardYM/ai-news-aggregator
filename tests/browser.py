@@ -31,7 +31,7 @@ with sync_playwright() as pw:
         page.locator("summary").click()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert page.locator(".feed-list li").count() == sum(
-            s["enabled"] and s["method"] == "rss"
+            s["enabled"] and s["method"] != "manual"
             for s in json.loads(Path("sources.json").read_text())
         )
         for button in page.locator(".category-button").all():
