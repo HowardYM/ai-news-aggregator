@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T05:55:42.555655+00:00",
-  "total": 383,
-  "new_count": 48,
+  "updated_at": "2026-12-16T17:12:11.879966+00:00",
+  "total": 411,
+  "new_count": 28,
   "active_sources": 8,
   "total_sources": 8,
   "source_status": [
@@ -47,6 +47,231 @@
     }
   ],
   "items": [
+    {
+      "title": "How the US Commerce Department's BIS became mired in dysfunction during the second Trump administration as it expedited Nvidia's requests while delaying others (Washington Post)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p54#a261216p54",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T17:10:16+00:00",
+      "collected_at": "2026-12-16T17:12:10.881893+00:00"
+    },
+    {
+      "title": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 (Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p53#a261216p53",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-16T16:45:01+00:00",
+      "collected_at": "2026-12-16T17:12:10.881933+00:00"
+    },
+    {
+      "title": "Anthropic and Arm announce they have been co-developing the Model Hardware Standard, which gives AI agents a way to operate physical equipment safely (Shirin Ghaffary/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p52#a261216p52",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T16:35:00+00:00",
+      "collected_at": "2026-12-16T17:12:10.881968+00:00"
+    },
+    {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-16T16:33:19+00:00",
+      "collected_at": "2026-12-16T17:12:11.058141+00:00"
+    },
+    {
+      "title": "The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date (Jody Godoy/Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p51#a261216p51",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T16:30:01+00:00",
+      "collected_at": "2026-12-16T17:12:10.882012+00:00"
+    },
+    {
+      "title": "Google says Titanium helped researchers discover 100+ zero-days in widely used software in 48 hours; Titanium is priced at $6/1M input and $30/1M output tokens (Carl Franzen/VentureBeat)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p50#a261216p50",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T16:15:02+00:00",
+      "collected_at": "2026-12-16T17:12:10.882044+00:00"
+    },
+    {
+      "title": "Google unveils Gemini Titanium, its new frontier cybersecurity model, available to approved partners through Fairwind Beacon, a new tier of its Fairwind Program (Raluca Ada Popa/Google)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p49#a261216p49",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T16:10:03+00:00",
+      "collected_at": "2026-12-16T17:12:10.882073+00:00"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "title_zh": "",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "category": "模型更新",
+      "published": "2026-12-16T16:00:35+00:00",
+      "collected_at": "2026-12-16T17:12:09.832149+00:00"
+    },
+    {
+      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-16T15:54:58+00:00",
+      "collected_at": "2026-12-16T17:12:10.952964+00:00"
+    },
+    {
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "title_zh": "",
+      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-16T15:45:27+00:00",
+      "collected_at": "2026-12-16T17:12:11.058179+00:00"
+    },
+    {
+      "title": "Despite Anthropic being potentially the best VC investment ever, Dario Amodei faces intense animosity from many VCs, who cite issues like regulatory capture (Dan Primack/Axios)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p48#a261216p48",
+      "source": "Techmeme",
+      "category": "政策监管",
+      "published": "2026-12-16T15:45:01+00:00",
+      "collected_at": "2026-12-16T17:12:10.882097+00:00"
+    },
+    {
+      "title": "Samsung is expanding its Texas chip investment from $37B to $133B to build three new 2nm+ fabs, adding to its two facilities in Taylor, where Fab 1 is online (Katie Tarasov/CNBC)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p47#a261216p47",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-16T15:35:01+00:00",
+      "collected_at": "2026-12-16T17:12:10.882123+00:00"
+    },
+    {
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-16T15:34:04+00:00",
+      "collected_at": "2026-12-16T17:12:10.953019+00:00"
+    },
+    {
+      "title": "Sources: OpenAI is facing resistance from some banks as it approaches lenders to expand its existing $5.2B revolving credit facility ahead of its planned IPO (Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p46#a261216p46",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T15:30:01+00:00",
+      "collected_at": "2026-12-16T17:12:10.882149+00:00"
+    },
+    {
+      "title": "US-listed companies raised a record $318B in 2026 via share sales alone, driven by tech's AI spending plans, passing the prior record of $285B set in 2020 (Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p45#a261216p45",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T15:20:01+00:00",
+      "collected_at": "2026-12-16T17:12:10.882174+00:00"
+    },
+    {
+      "title": "Replit acquires open-source coding startup Cline, a source says for \"not too far\" from its $110M valuation, or ~$6.5M in stock per employee to hire 17 staffers (Stephanie Palazzolo/The Information)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p44#a261216p44",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T15:10:05+00:00",
+      "collected_at": "2026-12-16T17:12:10.882201+00:00"
+    },
+    {
+      "title": "OpenAI says it cut bot-blocking rates \"more than in half\" across the top 1,000 websites over a two-week span in November and is building verification solutions (Natalie Lung/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p43#a261216p43",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T15:05:03+00:00",
+      "collected_at": "2026-12-16T17:12:10.882227+00:00"
+    },
+    {
+      "title": "Nvidia promotes Rory Kelleher to VP of healthcare, taking over from Kimberly Powell; source: Powell is on voluntary leave after her Huang affair revelations (Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p42#a261216p42",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T15:00:44+00:00",
+      "collected_at": "2026-12-16T17:12:10.882251+00:00"
+    },
+    {
+      "title": "Enterprise AI adoption is driving silent hiring freezes, unfilled roles, and attrition, not mass layoffs; nearly 2M Americans have been unemployed for 6+ months (Lindsay Ellis/Wall Street Journal)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p41#a261216p41",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T14:50:01+00:00",
+      "collected_at": "2026-12-16T17:12:10.882276+00:00"
+    },
+    {
+      "title": "AppLovin makes a binding offer to acquire Paris-based adtech company Criteo for $27.50/share, valuing Criteo at ~$1.5B, as AppLovin seeks to expand to the EU (Anhata Rooprai/Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p40#a261216p40",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T14:40:00+00:00",
+      "collected_at": "2026-12-16T17:12:10.882301+00:00"
+    },
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-16T14:00:00+00:00",
+      "collected_at": "2026-12-16T17:12:10.953055+00:00"
+    },
+    {
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-16T13:13:06+00:00",
+      "collected_at": "2026-12-16T17:12:11.058214+00:00"
+    },
+    {
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "source": "The Verge",
+      "category": "芯片算力",
+      "published": "2026-12-16T13:00:00+00:00",
+      "collected_at": "2026-12-16T17:12:11.058244+00:00"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "title_zh": "",
+      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "category": "模型更新",
+      "published": "2026-12-16T12:20:44+00:00",
+      "collected_at": "2026-12-16T17:12:10.278350+00:00"
+    },
+    {
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "title_zh": "",
+      "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-16T12:00:00+00:00",
+      "collected_at": "2026-12-16T17:12:11.058271+00:00"
+    },
     {
       "title": "US trade data: Malaysia led US exports of \"digital processing units\", including Nvidia AI servers, with 16.2% of the global total in the first 10 months of 2026 (Matthew Boesler/Bloomberg)",
       "title_zh": "",
@@ -181,6 +406,33 @@
       "category": "行业动态",
       "published": "2026-12-16T00:25:01+00:00",
       "collected_at": "2026-12-16T05:55:41.924099+00:00"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "title_zh": "",
+      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face",
+      "category": "模型更新",
+      "published": "2026-12-16T00:00:00+00:00",
+      "collected_at": "2026-12-16T17:12:10.278389+00:00"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "title_zh": "",
+      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-16T00:00:00+00:00",
+      "collected_at": "2026-12-16T17:12:09.644381+00:00"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "title_zh": "",
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "category": "模型更新",
+      "published": "2026-12-16T00:00:00+00:00",
+      "collected_at": "2026-12-16T17:12:09.644326+00:00"
     },
     {
       "title": "The Wikimedia Foundation says its annual hardware costs have hit $13M, up from $4M-$5M in previous years, driven by component and RAM shortages and AI traffic (Stevie Bonifield/The Verge)",
