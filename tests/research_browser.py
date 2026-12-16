@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright
 
 URL = "https://test.invalid/"
 OLD = "gzq-research-v1"
-KEY = "gzq-research-v2"
+KEY = "gzq-research-v3"
 READING = "global-tech-reading-v1"
 PAYLOAD = '<img src=x onerror="window.injected=1">'
 

@@ -20,7 +20,7 @@ const categories = [
 
 type Article = {
   title: string; title_zh: string; source: string;
-  category: string; link: string; published: string;
+  category: string; link: string; published: string; collected_at: string;
 };
 
 const topics = new Map(config.map(source => [source.name, source.topic]));
@@ -455,7 +455,7 @@ function formatDate(value) {
         </div>
       </div>
 
-      <div class="version">V2.1-alpha.1</div>
+      <div class="version">V2.1-alpha.2</div>
 
     </div>
   </header>
@@ -464,6 +464,7 @@ function formatDate(value) {
 
     <nav id="views" aria-label="主导航">
       <button data-view="hall" aria-pressed="true">资讯大厅</button>
+      <button data-view="opportunities" aria-pressed="false">商业机会</button>
       <button data-view="desk" aria-pressed="false">选题工作台</button>
       <button data-view="sources" aria-pressed="false">信源管理</button>
     </nav>
@@ -636,6 +637,8 @@ function formatDate(value) {
           data-tag={item.category}
           data-source={item.source}
           data-title={item.title}
+          data-published={item.published}
+          data-collected={item.collected_at}
           data-zh={item.title_zh || ""}
         >
 
@@ -684,6 +687,28 @@ function formatDate(value) {
     </section>
 
     </div>
+    <section id="opportunities" hidden>
+      <h2>商业机会</h2>
+      <p>按六维研究价值排序。公司、产品与主题仅供核对。未评分不等于零分。</p>
+      <div class="tools">
+        <select id="op-kind" aria-label="资料归属"><option value="">全部时间与案例</option>
+          {["最新资讯","长期商业案例","历史回采","往期资讯","时间待核"].map(x => <option>{x}</option>)}
+        </select>
+        <select id="op-category" aria-label="机会主线"><option value="">全部主线</option>
+          {categories.slice(1).map(x => <option>{x}</option>)}
+        </select>
+        <select id="op-source" aria-label="机会信源"><option value="">全部信源</option></select>
+        <select id="op-level" aria-label="评分档位"><option value="">全部评分</option>
+          {["优先研究","候选","观察","未评分"].map(x => <option>{x}</option>)}
+        </select>
+        <select id="op-state" aria-label="研究状态"><option value="">全部研究状态</option><option>未加入</option></select>
+        <select id="op-repeat" aria-label="重复提示"><option value="">全部重复提示</option>
+          {["公司","产品","主题","标题","内容相似","历史选题","无提示"].map(x => <option>{x}</option>)}
+        </select>
+      </div>
+      <p id="op-count" role="status"></p>
+      <div id="opportunity-results"></div>
+    </section>
     <section id="desk" hidden>
       <div class="tools"><h2>选题工作台</h2><button id="create-topic" class="gold">＋ 新建选题</button></div>
       <div class="tools" id="counts"></div>

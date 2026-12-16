@@ -11,10 +11,10 @@ const parse = topics => parseBackup(JSON.stringify({version:2,topics}));
 const blank = parseBackup(fixture("backup-template"));
 
 test("v1 topic and full backup upgrade without guessing publication or verification", () => {
-  const input = {...blank,...v1,reading:{"https://example.org/":{read:true}}};
+  const input = {articles:[],notes:[],...v1,reading:{"https://example.org/":{read:true}}};
   input.topics = [{...v1.topics[0],status:"已发布"}];
   const migrated = parseBackup(JSON.stringify(input));
-  assert.equal(migrated.version,2);
+  assert.equal(migrated.version,3);
   assert.deepEqual(migrated.reading,input.reading);
   const t = migrated.topics[0];
   for (const k of Object.keys(input.topics[0])) assert.deepEqual(t[k],input.topics[0][k]);
@@ -38,7 +38,7 @@ test("invalid migration, quota failure and concurrent old tab never overwrite or
   assert.throws(load);
   assert.throws(() => save(blank));
   assert.equal(storage.get(previousKey),"{");
-  storage.set(previousKey,JSON.stringify({...blank,...v1}));
+  storage.set(previousKey,JSON.stringify({articles:[],notes:[],reading:{},...v1}));
   const before = new Map(storage);
   const migrated = load();
   assert.throws(() => save({...migrated,reading:{"https://example.org/":{read:true}}}),/quota/);

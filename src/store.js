@@ -1,10 +1,12 @@
+import { names } from "./scoring.js";
 import {
   blankReview, blankPublication, canConfirm, checks, extraFields, kinds,
   metrics, sourceTypes, stages, upgrade
 } from "./research.js";
 
 export const previousKey = "gzq-research-v1";
-export const key = "gzq-research-v2";
+export const secondKey = "gzq-research-v2";
+export const key = "gzq-research-v3";
 export const legacy = "global-tech-reading-v1";
 export const limit = 4 * 1024 * 1024;
 export const statuses = ["待研究", "研究中", "待创作", "待发布", "已发布", "已归档"];
@@ -101,7 +103,7 @@ function research(t) {
   }
 }
 function topic(t,version) {
-  shape(t, ["topic_id","title","category","tags","source_links",...Object.keys(fields),"score","status","created_at","updated_at",...(version === 2 ? extraFields : [])]);
+  shape(t, ["topic_id","title","category","tags","source_links",...Object.keys(fields),"score","status","created_at","updated_at",...(version >= 2 ? extraFields : [])]);
   text(t.topic_id,100,true);
   check(/^[a-z0-9][a-z0-9._-]*$/i.test(t.topic_id),"选题编号无效");
   text(t.title,1000,true);
@@ -118,15 +120,63 @@ function topic(t,version) {
       check(Number.isInteger(n) && n >= 0 && n <= max,"请完整填写五项整数评分，或全部留空");
     }
   }
-  if (version === 2) research(t);
+  if (version >= 2) research(t);
   date(t.created_at);
   date(t.updated_at);
   check(Date.parse(t.updated_at) >= Date.parse(t.created_at),"修改时间早于创建时间");
 }
-function validate(data,version = 2) {
+function opportunity(record) {
+  shape(record,["link","ai","history"]);
+  url(record.link);
+  check(Array.isArray(record.history) && (record.ai || record.history.length > 0));
+  function analysis(a,ai) {
+    const common = ["title_zh","summary_zh","company","product","theme","reason","dimensions","score_version"];
+    const extra = ai ? ["content_hash","prompt_hash","prompt_version","model","facts"] :
+      ["at","kind","fact_notes"];
+    shape(a,[...common,...extra]);
+    for (const k of common.filter(k => k !== "dimensions")) text(a[k],2000,
+      k === "score_version" || (ai && ["title_zh","summary_zh","reason"].includes(k)));
+    if (ai) {
+      text(a.model,100,true);
+      text(a.prompt_version,100,true);
+      for (const k of ["content_hash","prompt_hash"]) {
+        text(a[k],64,true);
+        check(/^[a-f0-9]{64}$/.test(a[k]));
+      }
+      check(Array.isArray(a.facts) && a.facts.length >= 1 && a.facts.length <= 12);
+      for (const f of a.facts) {
+        shape(f,["link","kind","statement","quote","offset"]);
+        check(f.link === record.link && kinds.includes(f.kind) && Number.isSafeInteger(f.offset) && f.offset >= 0);
+        text(f.quote,500,true);
+        text(f.statement,1500,true);
+        check(f.quote.trim().length >= 8 && f.offset + [...f.quote].length <= 24000);
+      }
+    } else {
+      date(a.at);
+      text(a.fact_notes);
+      check(["最新资讯","长期商业案例","时间待核","往期资讯","历史回采"].includes(a.kind));
+      if (a.dimensions === null) return;
+    }
+    shape(a.dimensions,names);
+    for (const d of Object.values(a.dimensions)) {
+      shape(d,["score","basis","evidence"]);
+      check(Number.isInteger(d.score) && d.score >= 0 && d.score <= 100,"六项分数均须为 0–100 整数");
+      text(d.basis,2000,true);
+      text(d.evidence,2000,true);
+      if (ai) check(a.facts.some(f => f.quote === d.evidence));
+    }
+  }
+  if (record.ai !== null) analysis(record.ai,true);
+  for (const edit of record.history) analysis(edit,false);
+}
+function validate(data,version = 3) {
   object(data);
   check(data.version === version,"不支持此版本");
-  shape(data,["version","topics","articles","notes","reading"]);
+  shape(data,["version","topics","articles","notes","reading",...(version === 3 ? ["opportunities"] : [])]);
+  if (version === 3) {
+    check(Array.isArray(data.opportunities));
+    data.opportunities.forEach(opportunity);
+  }
   check(Array.isArray(data.topics) && Array.isArray(data.articles) && Array.isArray(data.notes));
   data.topics.forEach(t => topic(t,version));
   for (const a of data.articles) {
@@ -153,18 +203,23 @@ function validate(data,version = 2) {
   check(new Blob([JSON.stringify(data)]).size <= limit,"本地资料超过 4 MiB 上限");
   return data;
 }
-const empty = () => ({version:2, topics:[], articles:[], notes:[], reading:{}});
+const empty = () => ({version:3, topics:[], articles:[], notes:[], reading:{}, opportunities:[]});
 export function parseBackup(raw) {
   check(new Blob([raw]).size <= limit,"文件超过 4 MiB");
   let incoming = JSON.parse(raw);
   object(incoming);
   if (Object.keys(incoming).length === 2) {
     shape(incoming,["version","topics"]);
-    incoming = {...empty(),...incoming};
+    incoming = {articles:[],notes:[],reading:{},...incoming};
+    if (incoming.version === 3) incoming.opportunities = [];
   }
   if (incoming.version === 1) {
     validate(incoming,1);
     incoming = {...incoming,version:2,topics:incoming.topics.map(upgrade)};
+  }
+  if (incoming.version === 2) {
+    validate(incoming,2);
+    incoming = {...incoming,version:3,opportunities:[]};
   }
   return validate(incoming);
 }
@@ -192,12 +247,20 @@ export function merge(current, incoming, publicLinks) {
     next.topics.push(t);
     added++;
   }
-  for (const group of ["articles","notes"]) {
+  for (const group of ["articles","notes","opportunities"]) {
     const seen = new Set(next[group].map(x => identity(x.link)));
     if (group === "articles") publicLinks.forEach(l => seen.add(identity(l)));
     for (const x of incoming[group]) {
       const k = identity(x.link);
-      if (seen.has(k)) { skipped++; continue; }
+      if (seen.has(k)) {
+        // Fill a missing machine assessment only. Never replace existing corrections.
+        const existing = group === "opportunities" && next.opportunities.find(y => identity(y.link) === k);
+        if (existing && !existing.ai && x.ai && !x.history.length && x.link === existing.link) {
+          existing.ai = x.ai;
+          added++;
+        } else skipped++;
+        continue;
+      }
       next[group].push(x);
       seen.add(k);
       added++;
@@ -212,14 +275,16 @@ export function merge(current, incoming, publicLinks) {
   return {next:validate(next), added, skipped};
 }
 
-let snapshot, previous, oldReading, ready = false;
+let snapshot, second, previous, oldReading, ready = false;
 export function load() {
   ready = false;
+  second = localStorage.getItem(secondKey);
   previous = localStorage.getItem(previousKey);
   snapshot = localStorage.getItem(key);
   oldReading = localStorage.getItem(legacy);
   // Upgrade in memory first. Save to a separate key only after a successful user write.
   const data = snapshot !== null ? validate(JSON.parse(snapshot))
+    : second !== null ? parseBackup(second)
     : previous === null ? empty() : parseBackup(previous);
   if (oldReading !== null) {
     const records = JSON.parse(oldReading);
@@ -232,7 +297,7 @@ export function load() {
 }
 
 export function save(next) {
-  check(ready && localStorage.getItem(previousKey) === previous && localStorage.getItem(key) === snapshot && localStorage.getItem(legacy) === oldReading,
+  check(ready && localStorage.getItem(secondKey) === second && localStorage.getItem(previousKey) === previous && localStorage.getItem(key) === snapshot && localStorage.getItem(legacy) === oldReading,
     "存储不可用或其他页面已修改资料，请刷新后重试");
   const serialized = JSON.stringify(validate(next));
   const reading = JSON.stringify(next.reading);

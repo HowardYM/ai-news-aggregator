@@ -1,3 +1,5 @@
+import { opportunities } from "./opportunities.js";
+import { productionConflict } from "./signals.js";
 import {detailEditor, summary} from "./detail.js";
 import {matchesRelease, stages} from "./research.js";
 import {
@@ -84,14 +86,18 @@ export function setup(filter) {
   catch {
     notice("无法读取本地资料，已暂停保存。请检查存储权限或备份原数据后刷新。");
     $("#export-data").disabled = true;
-    data = {topics:[], articles:[], notes:[], reading:{}};
+    data = {opportunities:[],topics:[], articles:[], notes:[], reading:{}};
   }
   function commit(changes) {
     const next = {...data,...changes};
     save(next);
     data = next;
   }
-  for (const b of all("#views button")) b.onclick = () => show(b.dataset.view);
+  const prepare = opportunities({get:() => data,commit,edit,field,el,button,openTopic});
+  for (const b of all("#views button")) b.onclick = () => {
+    if (b.dataset.view === "opportunities") prepare();
+    show(b.dataset.view);
+  };
   const publicLinks = all(".news-link").map(a => a.href);
   const known = new Set(publicLinks.map(identity));
   const sample = $(".news-card");
@@ -99,7 +105,7 @@ export function setup(filter) {
     if (known.has(identity(item.link))) continue;
     known.add(identity(item.link));
     const card = sample.cloneNode(true);
-    Object.assign(card.dataset, {category:item.category, source:item.source, tag:"手动录入", title:item.title, zh:""});
+    Object.assign(card.dataset, {published:item.published,collected:"",category:item.category, source:item.source, tag:"手动录入", title:item.title, zh:""});
     card.querySelector(".source").textContent = item.source;
     card.querySelector(".news-meta span:nth-child(2)").textContent = item.category;
     card.querySelector(".tag").textContent = "手动录入";
@@ -207,6 +213,12 @@ export function setup(filter) {
       };
       for (const k in fields) candidate[k] = v[k];
       if (!readDetails(candidate)) return false;
+      const conflict = productionConflict(candidate,data.topics.filter(x => x !== existing));
+      if (conflict) {
+        const box = $("#form-error");
+        box.replaceChildren("正式选题已存在，请核对原选题或明确改题。", button("打开 "+conflict.topic_id, () => openTopic(conflict)));
+        return false;
+      }
       const others = data.topics.filter(x => x !== existing && overlap(x,candidate));
       requireValue(!others.some(x => sameTitle(x,candidate)), "该来源已有同名选题，请编辑原选题");
       if (others.length && (!existing || !sameTitle(existing,candidate) ||
