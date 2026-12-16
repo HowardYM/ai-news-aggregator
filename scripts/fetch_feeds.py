@@ -163,6 +163,23 @@ def valid_feed_url(url):
         return False
 
 
+# Only the unchanged V2 RSS endpoints inherit existing operational approval.
+V2_ENDPOINTS = {
+    "openai": ('https://openai.com/news/rss.xml', None),
+    "deepmind": ('https://deepmind.google/blog/rss.xml', None),
+    "huggingface": ('https://huggingface.co/blog/feed.xml', None),
+    "nvidia": ('https://blogs.nvidia.com/feed/', None),
+    "techmeme": ('https://www.techmeme.com/feed.xml', None),
+    "techcrunch-ai": ('https://techcrunch.com/category/artificial-intelligence/feed/', None),
+    "verge": ('https://www.theverge.com/rss/ai-artificial-intelligence/index.xml', None),
+    "semianalysis": ('https://newsletter.semianalysis.com/feed', 'https://semianalysis.com/feed/'),
+    "tc-startups": ('https://techcrunch.com/category/startups/feed/', None),
+    "producthunt": ('https://www.producthunt.com/feed', None),
+    "designboom": ('https://www.designboom.com/feed/', None),
+    "trendwatching": ('https://www.trendwatching.com/innovations/rss.xml', None),
+}
+
+
 def enabled_feeds(sources):
     feeds = []
     names = set()
@@ -174,9 +191,12 @@ def enabled_feeds(sources):
         if (not sid or sid in ids or source.get("approved") is not True
                 or not isinstance(source["interval_minutes"], int) or source["interval_minutes"] < 1):
             raise ValueError("Duplicate ID, invalid interval or missing permission")
-        if not source.get("legacy") and (not source["audit"]["verified"]
+        inherited = (source.get("legacy") is True and source["method"] == "rss"
+                     and V2_ENDPOINTS.get(sid) == (source["url"], source.get("fallback")))
+        if not inherited and (source["audit"]["verified"] is not True
+                or source.get("fallback") is not None
                 or source["audit"].get("verified_url") != source["url"]
-                or not source.get("license_reference")):
+                or not str(source.get("license_reference") or "").strip()):
             raise ValueError("Verify the exact endpoint and document permission before enabling")
         ids.add(sid)
         listings.validate_mapping(source["method"], source.get("mapping"))

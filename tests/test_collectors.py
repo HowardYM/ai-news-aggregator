@@ -32,6 +32,14 @@ class Collectors(unittest.TestCase):
         with self.assertRaises(ValueError):
             f.enabled_feeds([dict(SOURCES["devto"],enabled=True)])
 
+        candidate = dict(SOURCES["devto"],enabled=True,legacy=True,approved=True)
+        with self.assertRaises(ValueError):
+            f.enabled_feeds([candidate])
+        approved = dict(candidate,legacy=False,license_reference="fixture")
+        self.assertEqual(f.enabled_feeds([approved]),[approved])
+        with self.assertRaises(ValueError):
+            f.enabled_feeds([dict(approved,fallback="https://dev.to/")])
+
     def test_dns_pin(self):
         for ip in ["127.0.0.1","10.1.1.1","169.254.169.254","100.100.100.200","168.63.129.16","::1","::ffff:127.0.0.1","fe80::1","fd00::12","224.0.0.1"]:
             with self.assertRaises(ValueError):

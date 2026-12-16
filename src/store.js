@@ -134,7 +134,7 @@ function opportunity(record) {
     const extra = ai ? ["content_hash","prompt_hash","prompt_version","model","facts"] :
       ["at","kind","fact_notes"];
     shape(a,[...common,...extra]);
-    for (const k of common.filter(k => k !== "dimensions")) text(a[k],2000,
+    for (const k of common.filter(k => k !== "dimensions")) text(a[k],k === "summary_zh" ? 30000 : 2000,
       k === "score_version" || (ai && ["title_zh","summary_zh","reason"].includes(k)));
     if (ai) {
       text(a.model,100,true);

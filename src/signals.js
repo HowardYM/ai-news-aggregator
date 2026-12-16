@@ -36,7 +36,7 @@ export function flagRepeats(rows) {
     row.flags = [];
     const words = new Set(row.title.toLowerCase().match(/[\p{L}\p{N}]+/gu));
     row.words = words;
-    for (const [name,text] of Object.entries({公司:row.company,产品:row.product,主题:row.theme,标题:row.title})) {
+    for (const [name,text] of Object.entries({公司:row.company,产品:row.product,主题:row.theme,标题:row.title,内容相似:row.record?.ai?.content_hash})) {
       if (!normalize(text)) continue;
       const key = name + normalize(text);
       const group = groups.get(key) || [];

@@ -4,7 +4,6 @@ import hashlib
 import http.client
 import json
 import os
-import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from .fetch_feeds import valid_article_link
@@ -32,7 +31,7 @@ def unique(pairs):
 
 
 def decode(raw):
-    return json.loads(raw, object_pairs_hook=unique)
+    return json.loads(raw, object_pairs_hook=unique, parse_constant=lambda _: require(False))
 
 
 def digest(value):
@@ -79,12 +78,20 @@ def provider(model, prompt, item):
                      {"Content-Type":"application/json","Authorization":"Bearer "+os.environ["OPENAI_API_KEY"]})
         response = conn.getresponse()
         require(response.status == 200)
-        return decode(response.read(524289))["choices"][0]["message"]["content"]
+        raw = response.read(524289)
+        require(len(raw) <= 524288)
+        return decode(raw)["choices"][0]["message"]["content"]
     finally:
         conn.close()
 
 
 def process(item, config, directory=CACHE, call=provider):
+    obj(RULE["weights"], ["商业研究价值","海外信息差","事实与信源可靠性","中文读者传播潜力","实际借鉴价值","原创内容可开发性"])
+    weights = list(RULE["weights"].values())
+    require(all(type(w) is int and w >= 0 for w in weights) and sum(weights) == 100)
+    valid_text(RULE["version"],1,100)
+    require(type(RULE["candidate"]) is int and type(RULE["priority"]) is int
+            and 0 <= RULE["candidate"] < RULE["priority"] <= 100)
     obj(item, ["link","title","body"])
     require(isinstance(item["link"],str) and valid_article_link(item["link"]))
     valid_text(item["title"],1,1000)
@@ -104,10 +111,11 @@ def process(item, config, directory=CACHE, call=provider):
         return {**result,"status":"未配置密钥"}
     prompts = [(ROOT/"prompts"/(key+".md")).read_text() for key in ("prefilter","analysis")]
     prompts[1] += json.dumps(NAMES,ensure_ascii=False)
-    meta = dict(content_hash=digest(item),model=config["model"],prompt_version=config["prompt_version"],
+    meta = dict(content_hash=digest(item["body"]),model=config["model"],prompt_version=config["prompt_version"],
                 prompt_hash=digest(prompts),score_version=RULE["version"])
     directory.mkdir(parents=True,exist_ok=True,mode=0o700)
-    cache = directory/(digest(meta)+".json")
+    request_meta = dict(**meta, input_hash=digest(item))
+    cache = directory/(digest(request_meta)+".json")
     with (directory/"receipts.jsonl").open("a+") as log:
         fcntl.flock(log,fcntl.LOCK_EX)
         if cache.exists():
@@ -116,17 +124,17 @@ def process(item, config, directory=CACHE, call=provider):
         receipts = [decode(line) for line in log]
         spent = sum(r["reserved"] for r in receipts)
         def receipt(stage,status,reserved):
-            log.write(json.dumps(dict(**meta,stage=stage,status=status,reserved=reserved,
+            log.write(json.dumps(dict(**request_meta,stage=stage,status=status,reserved=reserved,
                       time=datetime.now(timezone.utc).isoformat()))+"\n")
             log.flush()
             os.fsync(log.fileno())
         def request(stage):
             nonlocal spent
-            token = digest([meta,stage])
+            token = digest([request_meta,stage])
             prior = directory/(token+".answer")
             if prior.exists():
                 return decode(prior.read_text())
-            if any(r["stage"]==stage and all(r[k]==v for k,v in meta.items()) for r in receipts):
+            if any(r["stage"]==stage and all(r[k]==v for k,v in request_meta.items()) for r in receipts):
                 raise RuntimeError("unsettled")
             if spent + cost > budget:
                 raise OverflowError
@@ -143,7 +151,7 @@ def process(item, config, directory=CACHE, call=provider):
             result.update(label=gate["label"])
             if result["label"] == "PASS":
                 raw = request(1)
-                if raw != {"insufficient":True}:
+                if not (isinstance(raw,dict) and set(raw) == {"insufficient"} and raw["insufficient"] is True):
                     result.update(status="待人工复核",ai={**meta,**validate(raw,item)})
             elif result["label"] == "BLOCK":
                 result["status"]="不相关"

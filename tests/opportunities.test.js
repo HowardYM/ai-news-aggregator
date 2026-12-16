@@ -41,9 +41,27 @@ test("repeat hints preserve distinct links and research angles", () => {
     ({title,company:"A",product:"B",theme:"C"}));
   flagRepeats(rows);
   assert.deepEqual(rows[0].flags,["公司","产品","主题","内容相似"]);
+  const copies=["original","retitled"].map(title=>({title,record:{ai:{content_hash:"a".repeat(64)}}}));
+  flagRepeats(copies);
+  assert.deepEqual(copies[1].flags,["内容相似"]);
   const existing={title:"正式案例",status:"已发布"};
   assert.equal(productionConflict({title:"正式 案例！"},[existing]),existing);
   assert.equal(productionConflict({title:"另一角度"},[existing]),undefined);
   assert.equal(timeline("2020-01-01","2025-01-01"),"历史回采");
   assert.equal(timeline("","2025-01-01"),"时间待核");
+});
+
+test("reject malformed manual revisions and fabricated backup fields", () => {
+  const data = JSON.parse(readFileSync("examples/backup-template.json"));
+  const revision = {at:"2026-01-01T00:00:00Z",score_version:"business-1",kind:"长期商业案例",
+    title_zh:"",summary_zh:"",reason:"",fact_notes:"",company:"",product:"",theme:"",
+    dimensions:Object.fromEntries(names.map(n=>[n,{score:0,basis:"测试",evidence:"测试"}]))};
+  data.opportunities.push({link:"https://example.org/source",history:[revision],ai:null});
+  const read=()=>parseBackup(JSON.stringify(data));
+  assert.equal(score(read().opportunities[0].history[0].dimensions),0);
+  revision.dimensions[names[0]].score=101;
+  assert.throws(read);
+  revision.dimensions=null;
+  revision.status="已发布";
+  assert.throws(read);
 });

@@ -64,3 +64,21 @@ class Analysis(unittest.TestCase):
         self.mock.side_effect=['{"label":"BLOCK"}']
         self.assertEqual(self.run_model()["label"],"BLOCK")
         self.assertEqual(self.mock.call_count,1)
+
+    def test_invalid_policy_and_json(self):
+        from unittest.mock import patch
+        with patch.dict(ai.RULE["weights"], {ai.NAMES[0]: 20}), self.assertRaises(ValueError):
+            self.run_model()
+        self.mock.assert_not_called()
+        with self.assertRaises(ValueError):
+            ai.decode('{"score": NaN}')
+        self.mock.side_effect=['{"label":"PASS"}','{"insufficient":1}']
+        self.assertEqual(self.run_model()["status"],"异常待复核")
+
+    def test_same_body_never_reuses_another_link_as_evidence(self):
+        first = self.run_model()["ai"]
+        self.item["link"] = self.answer["facts"][0]["link"] = "https://example.org/other"
+        self.mock.side_effect=['{"label":"PASS"}',json.dumps(self.answer)]
+        second = self.run_model(budget_microusd=40)["ai"]
+        self.assertEqual(first["content_hash"],second["content_hash"])
+        self.assertNotEqual(first["facts"][0]["link"],second["facts"][0]["link"])

@@ -1,6 +1,7 @@
 
 ---
 import "../workspace.css";
+import { policy } from "../scoring.js";
 import { readFileSync } from "node:fs";
 import config from "../../sources.json";
 import { resolve } from "node:path";
@@ -455,7 +456,7 @@ function formatDate(value) {
         </div>
       </div>
 
-      <div class="version">V2.1-alpha.2</div>
+      <div class="version">V2.1-beta.1</div>
 
     </div>
   </header>
@@ -689,7 +690,7 @@ function formatDate(value) {
     </div>
     <section id="opportunities" hidden>
       <h2>商业机会</h2>
-      <p>按六维研究价值排序。公司、产品与主题仅供核对。未评分不等于零分。</p>
+      <p>按六维研究价值排序（{policy.version}）。公司、产品与主题仅供核对。未评分不等于零分。</p>
       <div class="tools">
         <select id="op-kind" aria-label="资料归属"><option value="">全部时间与案例</option>
           {["最新资讯","长期商业案例","历史回采","往期资讯","时间待核"].map(x => <option>{x}</option>)}

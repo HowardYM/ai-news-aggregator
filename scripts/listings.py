@@ -80,6 +80,10 @@ def extract(method, mapping, content, base):
                     fields[k] = (node.get("href") if k == "link" else
                                  node.get("datetime") or node.get_text(" ", strip=True))
         link, title = fields.get("link"), fields.get("title")
-        if isinstance(title, str) and isinstance(link, str) and link.strip() and not link.startswith("#"):
-            yield {"title": title, "link": urljoin(base, link), "published": parse_date(fields.get("date")),
+        if isinstance(title, str) and isinstance(link, str) and link.strip() and not link.strip().startswith("#"):
+            try:
+                absolute = urljoin(base, link.strip())
+            except ValueError:
+                continue
+            yield {"title": title, "link": absolute, "published": parse_date(fields.get("date")),
                    "published_raw": str(fields.get("date") or "")[:100]}
