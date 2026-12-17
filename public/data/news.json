@@ -1,52 +1,290 @@
 {
-  "updated_at": "2026-12-17T00:02:00.667267+00:00",
-  "total": 435,
-  "new_count": 24,
-  "active_sources": 8,
-  "total_sources": 8,
+  "updated_at": "2026-12-17T05:40:02.221926+00:00",
+  "total": 500,
+  "new_count": 65,
+  "active_sources": 12,
+  "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
+      "source_id": "openai",
+      "last_success": "2026-12-17T05:39:58.995807+00:00",
+      "checked_at": "2026-12-17T05:39:58.995815+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
+      "source_id": "deepmind",
+      "last_success": "2026-12-17T05:39:59.176073+00:00",
+      "checked_at": "2026-12-17T05:39:59.176074+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Hugging Face",
+      "source_id": "huggingface",
+      "last_success": "2026-12-17T05:39:59.518842+00:00",
+      "checked_at": "2026-12-17T05:39:59.518845+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
+      "source_id": "nvidia",
+      "last_success": "2026-12-17T05:39:59.674547+00:00",
+      "checked_at": "2026-12-17T05:39:59.674549+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
+      "source_id": "techmeme",
+      "last_success": "2026-12-17T05:39:59.977521+00:00",
+      "checked_at": "2026-12-17T05:39:59.977522+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "last_success": "2026-12-17T05:40:00.070352+00:00",
+      "checked_at": "2026-12-17T05:40:00.070353+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
+      "source_id": "verge",
+      "last_success": "2026-12-17T05:40:00.121464+00:00",
+      "checked_at": "2026-12-17T05:40:00.121465+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
+      "source_id": "semianalysis",
+      "last_success": "2026-12-17T05:40:00.773845+00:00",
+      "checked_at": "2026-12-17T05:40:00.773847+00:00",
       "status": "success",
       "count": 20
+    },
+    {
+      "name": "TechCrunch Startups",
+      "source_id": "tc-startups",
+      "last_success": "2026-12-17T05:40:00.864702+00:00",
+      "checked_at": "2026-12-17T05:40:00.864703+00:00",
+      "status": "success",
+      "count": 20
+    },
+    {
+      "name": "Product Hunt",
+      "source_id": "producthunt",
+      "last_success": "2026-12-17T05:40:00.992293+00:00",
+      "checked_at": "2026-12-17T05:40:00.992295+00:00",
+      "status": "success",
+      "count": 20
+    },
+    {
+      "name": "Designboom",
+      "source_id": "designboom",
+      "last_success": "2026-12-17T05:40:01.972184+00:00",
+      "checked_at": "2026-12-17T05:40:01.972185+00:00",
+      "status": "success",
+      "count": 10
+    },
+    {
+      "name": "TrendWatching",
+      "source_id": "trendwatching",
+      "last_success": "2026-12-17T05:40:02.221805+00:00",
+      "checked_at": "2026-12-17T05:40:02.221806+00:00",
+      "status": "success",
+      "count": 10
     }
   ],
   "items": [
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "category": "产品应用",
+      "published": "2026-12-17T04:53:24+00:00",
+      "published_raw": "Thu, 17 Dec 2026 04:53:24 +0000",
+      "collected_at": "2026-12-17T05:40:00.069802+00:00",
+      "timeline": "recent",
+      "title_hash": "78df5cd39d50dfaf1b9a946fe568177997df35797b0e6fa65951424a71261b15"
+    },
+    {
+      "title": "Docs: Google executives said it was too much of a \"boy scout\" in its strategy promoting Gemini to kids, telling workers to \"stop playing nice\" and go \"hardcore\" (Julia Love/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p79#a261216p79",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-17T04:40:03+00:00",
+      "published_raw": "Wed, 16 Dec 2026 23:40:03 -0500",
+      "collected_at": "2026-12-17T05:39:59.977090+00:00",
+      "timeline": "recent",
+      "title_hash": "c8718ad1cd03c4a788ad2a6819d3b9eb2814682b833ab5c5b5749df5908e72e0"
+    },
+    {
+      "title": "X announces that X Money is now available to all US users, after launching it in July to US Premium and Premium+ subscribers (Zac Hall/9to5Mac)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p78#a261216p78",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-17T04:20:01+00:00",
+      "published_raw": "Wed, 16 Dec 2026 23:20:01 -0500",
+      "collected_at": "2026-12-17T05:39:59.977090+00:00",
+      "timeline": "recent",
+      "title_hash": "bf171b03bdc2dda41ff0498c5165b01ffce3d1ed2999d75da39d28687ceca42c"
+    },
+    {
+      "title": "Filing: Allstate says it believes AI-driven cyberattacks starting on November 18 led it to take applications offline (Sarah Perez/TechCrunch)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p77#a261216p77",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-17T04:15:01+00:00",
+      "published_raw": "Wed, 16 Dec 2026 23:15:01 -0500",
+      "collected_at": "2026-12-17T05:39:59.977090+00:00",
+      "timeline": "recent",
+      "title_hash": "116007bd949835118fa13289c8aa895222d648edf213f1a8e7e9ca72d9f2c57f"
+    },
+    {
+      "title": "Sources: Anthropic suspended its work with Mercor after a late November cyberattack on the AI data company that also prompted Google to pause its partnership (Richard Nieva/Forbes)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p76#a261216p76",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-17T04:00:13+00:00",
+      "published_raw": "Wed, 16 Dec 2026 23:00:13 -0500",
+      "collected_at": "2026-12-17T05:39:59.977090+00:00",
+      "timeline": "recent",
+      "title_hash": "6550ded870cc69ddcea7093cc04ba4f80b8a7d4da53a3aa0b8b7f3756890236f"
+    },
+    {
+      "title": "The literary industry may hurt its credibility and help cheaters by rejecting AI detectors like Pangram as unreliable or biased, despite their accuracy (Gilad Edelman/The Atlantic)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p75#a261216p75",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-17T03:40:01+00:00",
+      "published_raw": "Wed, 16 Dec 2026 22:40:01 -0500",
+      "collected_at": "2026-12-17T05:39:59.977090+00:00",
+      "timeline": "recent",
+      "title_hash": "7d5b092efaa8628024b364d58868fb0650fb832810370227d87661f7ee32f5db"
+    },
+    {
+      "title": "Chicago-based Coinflow, which lets merchants accept traditional payments and settle them via stablecoins, raised $42M led by HSG in July at a $500M+ valuation (Camila Grigera Naón/Fortune)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p74#a261216p74",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-17T03:15:01+00:00",
+      "published_raw": "Wed, 16 Dec 2026 22:15:01 -0500",
+      "collected_at": "2026-12-17T05:39:59.977090+00:00",
+      "timeline": "recent",
+      "title_hash": "375f3fb432775cd5740e5ff26628cc64ea5350ec0d7d4edf79ef21099080ff7c"
+    },
+    {
+      "title": "Resy, a restaurant reservation platform, has experienced service disruptions since early Wednesday after detecting \"suspicious activity\", affecting 20K+ clients (New York Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p73#a261216p73",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-17T02:55:01+00:00",
+      "published_raw": "Wed, 16 Dec 2026 21:55:01 -0500",
+      "collected_at": "2026-12-17T05:39:59.977090+00:00",
+      "timeline": "recent",
+      "title_hash": "bff243d2549e67293223191c76fdede6bf29f3ed685fd04013fa749a9624149e"
+    },
+    {
+      "title": "Sources: Howard Lutnick did little in response to a March warning from staff that billions of dollars of Nvidia chips were being illegally diverted to China (Wall Street Journal)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p72#a261216p72",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-17T02:20:00+00:00",
+      "published_raw": "Wed, 16 Dec 2026 21:20:00 -0500",
+      "collected_at": "2026-12-17T05:39:59.977090+00:00",
+      "timeline": "recent",
+      "title_hash": "e84beebaa4d049e5354ccef5f1ff3ecb39a5741f2e48f0695b89c86e0b99d563"
+    },
+    {
+      "title": "A State Department memo in June warned of \"industrial-scale\" AI chip diversion to China worth $1.2B+; source: Commerce \"took no action\" on 12 flagged companies (Josh Boswell/CBS News)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p71#a261216p71",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-17T01:55:14+00:00",
+      "published_raw": "Wed, 16 Dec 2026 20:55:14 -0500",
+      "collected_at": "2026-12-17T05:39:59.977090+00:00",
+      "timeline": "recent",
+      "title_hash": "0e1867249a4dc9eef4691a60c1cdb9c7a1ef69502e00bcccdb6a78e3d0e104b2"
+    },
+    {
+      "title": "Trump says Amazon and Microsoft will be allowed to sign the White House's voluntary AI safety accord, signed by Nvidia, OpenAI, Meta, and others in September (Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p70#a261216p70",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-17T01:15:02+00:00",
+      "published_raw": "Wed, 16 Dec 2026 20:15:02 -0500",
+      "collected_at": "2026-12-17T05:39:59.977090+00:00",
+      "timeline": "recent",
+      "title_hash": "5a42203c7d9ceb75530c43a84c5be2d9f14bc5ad5c86bb59f6207e719a24510c"
+    },
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "category": "产品应用",
+      "published": "2026-12-17T01:09:22+00:00",
+      "published_raw": "Thu, 17 Dec 2026 01:09:22 +0000",
+      "collected_at": "2026-12-17T05:40:00.069802+00:00",
+      "timeline": "recent",
+      "title_hash": "2e1a80bf9b7e8cabfe3ee333ffe64953766e09cefa4d6af088327c118ded1379"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "category": "产品应用",
+      "published": "2026-12-17T00:21:58+00:00",
+      "published_raw": "Thu, 17 Dec 2026 00:21:58 +0000",
+      "collected_at": "2026-12-17T05:40:00.069802+00:00",
+      "timeline": "recent",
+      "title_hash": "5bab85652125756d2f5bf04373f31bf43c86e69dc0fd8f2a51917f311f6fdd44"
+    },
+    {
+      "title": "A US judge approves Character.AI's $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p69#a261216p69",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-17T00:15:00+00:00",
+      "published_raw": "Wed, 16 Dec 2026 19:15:00 -0500",
+      "collected_at": "2026-12-17T05:39:59.977090+00:00",
+      "timeline": "recent",
+      "title_hash": "4d67807ca5402293c91d569b5107bb0bf0c3b8c0267379e04a7b8e45f25ab71d"
+    },
     {
       "title": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)",
       "title_zh": "",
@@ -75,6 +313,19 @@
       "collected_at": "2026-12-17T00:01:59.594270+00:00"
     },
     {
+      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+      "source": "TechCrunch Startups",
+      "source_id": "tc-startups",
+      "category": "创业公司",
+      "published": "2026-12-16T21:51:20+00:00",
+      "published_raw": "Wed, 16 Dec 2026 21:51:20 +0000",
+      "collected_at": "2026-12-17T05:40:00.864128+00:00",
+      "timeline": "recent",
+      "title_hash": "11446c4a9e71d0b6921c1613d0c1502de3396560332ee6f5b4438b0c73275813"
+    },
+    {
       "title": "Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 (Reuters)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261216/p66#a261216p66",
@@ -82,6 +333,32 @@
       "category": "芯片算力",
       "published": "2026-12-16T21:45:02+00:00",
       "collected_at": "2026-12-17T00:01:59.507334+00:00"
+    },
+    {
+      "title": "TOP 10 exhibitions of 2026",
+      "title_zh": "",
+      "link": "https://www.designboom.com/art/top-10-exhibitions-2026/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-16T21:35:34+00:00",
+      "published_raw": "Wed, 16 Dec 2026 21:35:34 +0000",
+      "collected_at": "2026-12-17T05:40:01.971850+00:00",
+      "timeline": "recent",
+      "title_hash": "96584512bbc2f4a7b1260ba359ca92543e6f0395494fdaa20e573b344e8983bc"
+    },
+    {
+      "title": "inside shigeru ban’s self-designed retrospective at his own museum in france",
+      "title_zh": "",
+      "link": "https://www.designboom.com/architecture/shigeru-ban-retrospective-france-centre-pompidou-metz-building-better-world/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-16T21:35:20+00:00",
+      "published_raw": "Wed, 16 Dec 2026 21:35:20 +0000",
+      "collected_at": "2026-12-17T05:40:01.971850+00:00",
+      "timeline": "recent",
+      "title_hash": "08e148b5d9a696396b45a16893942d13b13f28b4bb5dc9779337aed57464cfc1"
     },
     {
       "title": "Pirate library Anna's Archive says it is ceasing operations after losing access to its servers, data, and most donations in a suspected enforcement action (Alex Lekander/CyberInsider)",
@@ -111,6 +388,19 @@
       "collected_at": "2026-12-17T00:01:59.507447+00:00"
     },
     {
+      "title": "the perfect prefab house? this 102-year-old greek architect takes on the challenge",
+      "title_zh": "",
+      "link": "https://www.designboom.com/architecture/nicos-valsamakis-prefabricated-modular-house-architect-show-athens-greece/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-16T20:58:10+00:00",
+      "published_raw": "Wed, 16 Dec 2026 20:58:10 +0000",
+      "collected_at": "2026-12-17T05:40:01.971850+00:00",
+      "timeline": "recent",
+      "title_hash": "7ce1e29fb51d86f8b42d5e2741ffa0944929b93bf9ee81270d97e2c2f6fff3eb"
+    },
+    {
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
       "title_zh": "",
       "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
@@ -118,6 +408,19 @@
       "category": "产品应用",
       "published": "2026-12-16T20:48:54+00:00",
       "collected_at": "2026-12-17T00:01:59.594321+00:00"
+    },
+    {
+      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+      "source": "TechCrunch Startups",
+      "source_id": "tc-startups",
+      "category": "创业公司",
+      "published": "2026-12-16T20:40:08+00:00",
+      "published_raw": "Wed, 16 Dec 2026 20:40:08 +0000",
+      "collected_at": "2026-12-17T05:40:00.864128+00:00",
+      "timeline": "recent",
+      "title_hash": "1686f316abe0fd4cb4f4b4b569116ec898288d6ac26c6b952fd457a4f690eb5a"
     },
     {
       "title": "The unfolding Jensen Huang scandal: a timeline",
@@ -181,6 +484,19 @@
       "category": "产品应用",
       "published": "2026-12-16T19:13:34+00:00",
       "collected_at": "2026-12-17T00:01:59.594435+00:00"
+    },
+    {
+      "title": "lamp and stool disguise pill dispenser and body monitor for people on daily medication",
+      "title_zh": "",
+      "link": "https://www.designboom.com/design/lamp-stool-pill-dispenser-body-monitor-people-daily-medication-argon-jaehong-jeon/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-16T19:10:14+00:00",
+      "published_raw": "Wed, 16 Dec 2026 19:10:14 +0000",
+      "collected_at": "2026-12-17T05:40:01.971850+00:00",
+      "timeline": "recent",
+      "title_hash": "8501d01e735c299bf2c1df3cf84eb1fb95beadf5d9eac0026361ae716e2119a1"
     },
     {
       "title": "Apple is scaling back Vision Pro sales, with online pickup unavailable at 99% of US stores; retail staff: Apple seems set to sell it only until supplies run out (Mark Gurman/Bloomberg)",
@@ -489,6 +805,110 @@
       "collected_at": "2026-12-16T17:12:11.058271+00:00"
     },
     {
+      "title": "banksy’s latest mural sends giant yellow smiley balloon floating above a city in ruins",
+      "title_zh": "",
+      "link": "https://www.designboom.com/art/banksy-latest-mural-giant-yellow-smiley-balloon-city-ruins-newport/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-16T11:57:48+00:00",
+      "published_raw": "Wed, 16 Dec 2026 11:57:48 +0000",
+      "collected_at": "2026-12-17T05:40:01.971850+00:00",
+      "timeline": "recent",
+      "title_hash": "ce855cc62273db10846350797e5ef2772bee3d77ef74cab47bca72035429ddb8"
+    },
+    {
+      "title": "bipod’s kelvin thermal bottle turns space-grade science into aesthetic rebellion",
+      "title_zh": "",
+      "link": "https://www.designboom.com/design/bipod-kelvin-thermal-bottle/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-16T11:00:40+00:00",
+      "published_raw": "Wed, 16 Dec 2026 11:00:40 +0000",
+      "collected_at": "2026-12-17T05:40:01.971850+00:00",
+      "timeline": "recent",
+      "title_hash": "f3f09bb0c34d289110d7bd4258d13cfab02f29cd3a3191001e758e147adc85f3"
+    },
+    {
+      "title": "designboom unpacked 2026: the stories, objects and ideas you loved most",
+      "title_zh": "",
+      "link": "https://www.designboom.com/design/designboom-unpacked-2026-stories-objects-ideas/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-16T09:37:41+00:00",
+      "published_raw": "Wed, 16 Dec 2026 09:37:41 +0000",
+      "collected_at": "2026-12-17T05:40:01.971850+00:00",
+      "timeline": "recent",
+      "title_hash": "3583d7b21b36ec534f2d9dceec2ca9b7b21647437c20fc2ab22435964a9ee438"
+    },
+    {
+      "title": "the MAAK builds library in cape town where young learners can see their ideas take shape",
+      "title_zh": "",
+      "link": "https://www.designboom.com/architecture/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-16T09:35:56+00:00",
+      "published_raw": "Wed, 16 Dec 2026 09:35:56 +0000",
+      "collected_at": "2026-12-17T05:40:01.971850+00:00",
+      "timeline": "recent",
+      "title_hash": "73cc0da7a2b96348307e7897c6fe5ef418a0b39b4e9bf95131e79afe5389fdd1"
+    },
+    {
+      "title": "stone, steel, wood how italian design is turning the kitchen island into monolithic sculpture",
+      "title_zh": "",
+      "link": "https://www.designboom.com/design/arclinea-kora-kitchen-italian-design/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-16T09:05:26+00:00",
+      "published_raw": "Wed, 16 Dec 2026 09:05:26 +0000",
+      "collected_at": "2026-12-17T05:40:01.971850+00:00",
+      "timeline": "recent",
+      "title_hash": "b432fd0c43e9da613699e73eacdf5096915844800f9387a1402d4c43c4dfc7eb"
+    },
+    {
+      "title": "designboom listens: daily tous les jours finds rhythm in connection",
+      "title_zh": "",
+      "link": "https://www.designboom.com/design/designboom-listens-daily-tous-les-jours-rhythm-connection-interview/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-16T08:45:26+00:00",
+      "published_raw": "Wed, 16 Dec 2026 08:45:26 +0000",
+      "collected_at": "2026-12-17T05:40:01.971850+00:00",
+      "timeline": "recent",
+      "title_hash": "d17f5f8ab1178f250318c3022723687acc3992916eebaebd871049cbb2b8f942"
+    },
+    {
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+      "source": "TechCrunch Startups",
+      "source_id": "tc-startups",
+      "category": "创业公司",
+      "published": "2026-12-16T06:45:18+00:00",
+      "published_raw": "Wed, 16 Dec 2026 06:45:18 +0000",
+      "collected_at": "2026-12-17T05:40:00.864128+00:00",
+      "timeline": "recent",
+      "title_hash": "80381442395e976b34113cdddfba4404ab0d11ed62f36ae6238b996951ad4e43"
+    },
+    {
+      "title": "Clypy Teams",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/clypy",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-16T06:20:19+00:00",
+      "published_raw": "2026-12-15T22:20:19-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "recent",
+      "title_hash": "c2c45abe817147a2a8b2ac4e10405f8dd55876abf5d70f26f671c7474632903e"
+    },
+    {
       "title": "US trade data: Malaysia led US exports of \"digital processing units\", including Nvidia AI servers, with 16.2% of the global total in the first 10 months of 2026 (Matthew Boesler/Bloomberg)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261216/p3#a261216p3",
@@ -559,6 +979,19 @@
       "category": "行业动态",
       "published": "2026-12-16T03:20:13+00:00",
       "collected_at": "2026-12-16T05:55:41.923978+00:00"
+    },
+    {
+      "title": "Willow Notetaker",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/willow-voice",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-16T03:12:05+00:00",
+      "published_raw": "2026-12-15T19:12:05-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "recent",
+      "title_hash": "d1b112efa733cb9dd0357e8bcacad055888570b4648266a35bdb89908f5e5b76"
     },
     {
       "title": "OpenAI details \"dynamic weird machine programming\" where a model adapts the exploits for a live target, and says GPT-6 Cyber got code execution in every trial (Dave Aitel/OpenAI)",
@@ -858,6 +1291,32 @@
       "collected_at": "2026-12-16T05:55:41.982099+00:00"
     },
     {
+      "title": "Validere",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/validere",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-15T15:01:27+00:00",
+      "published_raw": "2026-12-15T07:01:27-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "recent",
+      "title_hash": "b92356e2cb94187aa98b3e4bc42a54356d9988b52032f0f8682e70c5ea3321d5"
+    },
+    {
+      "title": "Cra",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/cra",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-15T14:52:58+00:00",
+      "published_raw": "2026-12-15T06:52:58-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "recent",
+      "title_hash": "ab874965c9dde7ac651ff56f3bb7a0106c119b3073e0648b1a5766869af8e492"
+    },
+    {
       "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
       "title_zh": "",
       "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
@@ -865,6 +1324,19 @@
       "category": "产品应用",
       "published": "2026-12-15T14:00:00+00:00",
       "collected_at": "2026-12-16T05:55:41.982116+00:00"
+    },
+    {
+      "title": "Geekflare Crawl API",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/geekflare-api",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-15T12:54:34+00:00",
+      "published_raw": "2026-12-15T04:54:34-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "recent",
+      "title_hash": "2f4ba366547037de2283f9dbd073736660d466791ea6b0b250a8edda2a8b8aee"
     },
     {
       "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
@@ -1029,6 +1501,19 @@
       "collected_at": "2026-12-15T12:00:22.845167+00:00"
     },
     {
+      "title": "Kea by Heard Labs",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-15T06:21:12+00:00",
+      "published_raw": "2026-12-14T22:21:12-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "recent",
+      "title_hash": "c7ac39ef202dee48c0a07c74b0260134cad8c4721e0ab5f7c39ff54e9346ddd1"
+    },
+    {
       "title": "Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules (Reuters)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261215/p5#a261215p5",
@@ -1072,6 +1557,19 @@
       "category": "芯片算力",
       "published": "2026-12-15T05:50:14+00:00",
       "collected_at": "2026-12-15T12:00:22.845229+00:00"
+    },
+    {
+      "title": "AWS Amplify",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/aws",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-15T04:33:11+00:00",
+      "published_raw": "2026-12-14T20:33:11-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "backfill",
+      "title_hash": "1e6525c749e95e6d7a5a198e6d52207a70a3c07c6b17fb539e5e484dce1aee93"
     },
     {
       "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
@@ -1146,6 +1644,19 @@
       "collected_at": "2026-12-15T12:00:22.936998+00:00"
     },
     {
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "source": "TechCrunch Startups",
+      "source_id": "tc-startups",
+      "category": "创业公司",
+      "published": "2026-12-14T19:20:57+00:00",
+      "published_raw": "Mon, 14 Dec 2026 19:20:57 +0000",
+      "collected_at": "2026-12-17T05:40:00.864128+00:00",
+      "timeline": "backfill",
+      "title_hash": "e6c6c0cf20fc8d275bd753ce5281acccf110fd2725dda3e9124f48d868acd768"
+    },
+    {
       "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
       "title_zh": "",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
@@ -1191,6 +1702,19 @@
       "collected_at": "2026-12-15T12:00:17.589609+00:00"
     },
     {
+      "title": "Tempo",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/tempo-labs",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-14T17:48:12+00:00",
+      "published_raw": "2026-12-14T09:48:12-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "backfill",
+      "title_hash": "8d6546721a1d106cf8d27f7326ebae7e83c1592aeb7479b8f7ec9d8d700d464f"
+    },
+    {
       "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
       "title_zh": "",
       "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
@@ -1234,6 +1758,32 @@
       "category": "芯片算力",
       "published": "2026-12-14T17:00:00+00:00",
       "collected_at": "2026-12-15T12:00:22.937016+00:00"
+    },
+    {
+      "title": "viewtower.ai",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/viewtower-ai",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-14T16:13:36+00:00",
+      "published_raw": "2026-12-14T08:13:36-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "backfill",
+      "title_hash": "3241f834ffc8dd6fcdaa055f1803fd805cddabf2f83119ef3f6b70f5052a428a"
+    },
+    {
+      "title": "Loosn",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/loosn",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-14T15:34:57+00:00",
+      "published_raw": "2026-12-14T07:34:57-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "backfill",
+      "title_hash": "cebf9765e46f664eac015e73d283ec77d243b4010345b51def1cbe16dd85382c"
     },
     {
       "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
@@ -1387,6 +1937,19 @@
       "category": "行业动态",
       "published": "2026-12-14T08:49:03+00:00",
       "collected_at": "2026-12-14T13:59:11.263501+00:00"
+    },
+    {
+      "title": "Zots",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/zots",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-14T08:23:57+00:00",
+      "published_raw": "2026-12-14T00:23:57-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "backfill",
+      "title_hash": "526ba67bb4f78632806ab151603cb15f1e100300bda5b2f8b9f1e7a72b1fa55b"
     },
     {
       "title": "SMIC co-founder Xie Zhifeng says China's chipmakers, once a year behind TSMC, are now five or six years behind, and the gap is widening amid US restrictions (Shane Downing/Tom's Hardware)",
@@ -1659,6 +2222,19 @@
       "collected_at": "2026-12-13T04:23:05.314086+00:00"
     },
     {
+      "title": "Cap Table by Lovie",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/captable-by-lovie",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-12T20:06:03+00:00",
+      "published_raw": "2026-12-12T12:06:03-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "backfill",
+      "title_hash": "7358a265642cdae025b1c73d5b545442feccbf96d4ad26cf824a812ae7e04a4d"
+    },
+    {
       "title": "Researchers derailed AI cyberattacks with video games",
       "title_zh": "",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
@@ -1765,6 +2341,19 @@
       "category": "产品应用",
       "published": "2026-12-12T12:00:00+00:00",
       "collected_at": "2026-12-13T04:23:05.482280+00:00"
+    },
+    {
+      "title": "Freesolo Gym",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/freesolo-gym",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-12T10:53:46+00:00",
+      "published_raw": "2026-12-12T02:53:46-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "backfill",
+      "title_hash": "1310da2404b276438c0d3110e47b9a5aa8a612f317a40b062c3f296d7ba1c637"
     },
     {
       "title": "Is the US Running Out of People to Build Datacenters?",
@@ -1936,6 +2525,19 @@
       "category": "芯片算力",
       "published": "2026-12-11T20:57:05+00:00",
       "collected_at": "2026-12-12T11:02:46.342614+00:00"
+    },
+    {
+      "title": "Motionmallow",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/motionmallow",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-11T19:33:04+00:00",
+      "published_raw": "2026-12-11T11:33:04-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "backfill",
+      "title_hash": "02ce546c1cd4c6e23987881b5dc23866169706a4ff314fd15577b847bc82318b"
     },
     {
       "title": "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day (Zac Hall/9to5Mac)",
@@ -2172,6 +2774,19 @@
       "collected_at": "2026-12-11T19:29:35.509027+00:00"
     },
     {
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "source": "TechCrunch Startups",
+      "source_id": "tc-startups",
+      "category": "创业公司",
+      "published": "2026-12-11T06:13:00+00:00",
+      "published_raw": "Fri, 11 Dec 2026 06:13:00 +0000",
+      "collected_at": "2026-12-17T05:40:00.864128+00:00",
+      "timeline": "backfill",
+      "title_hash": "e5879327eac7031d61549f3bedfafe8aca979a47f0a23e8016dbf532db5228a2"
+    },
+    {
       "title": "Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was \"alarmed about the reckless pace of AI development\" at the company (Rebecca Bellan/TechCrunch)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261210/p54#a261210p54",
@@ -2235,6 +2850,19 @@
       "collected_at": "2026-12-11T02:36:37.366403+00:00"
     },
     {
+      "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+      "source": "TechCrunch Startups",
+      "source_id": "tc-startups",
+      "category": "创业公司",
+      "published": "2026-12-10T22:56:36+00:00",
+      "published_raw": "Thu, 10 Dec 2026 22:56:36 +0000",
+      "collected_at": "2026-12-17T05:40:00.864128+00:00",
+      "timeline": "backfill",
+      "title_hash": "31beb4bb87032e94b8205c727b80eefb00d4f21b7c44b25e1a7da911e85d510b"
+    },
+    {
       "title": "At a hearing, Trump's cyber director nominee Kirsten Davies endorsed a reporting requirement for rogue AI incidents, refused to call January 6 an attack, more (Eric Geller/Cybersecurity Dive)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261210/p51#a261210p51",
@@ -2242,6 +2870,32 @@
       "category": "行业动态",
       "published": "2026-12-10T22:40:02+00:00",
       "collected_at": "2026-12-11T02:36:37.366442+00:00"
+    },
+    {
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "source": "TechCrunch Startups",
+      "source_id": "tc-startups",
+      "category": "创业公司",
+      "published": "2026-12-10T22:26:15+00:00",
+      "published_raw": "Thu, 10 Dec 2026 22:26:15 +0000",
+      "collected_at": "2026-12-17T05:40:00.864128+00:00",
+      "timeline": "backfill",
+      "title_hash": "04e951f9e36126b6a5a2e098bf92b4a4736913a9f4ffd6f841ee5c60919bd91b"
+    },
+    {
+      "title": "RideMyPark",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/ridemypark",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-10T22:18:51+00:00",
+      "published_raw": "2026-12-10T14:18:51-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "backfill",
+      "title_hash": "89cb1086649966703df31026555095fc6bb15005a0277085d9aea75090b18db0"
     },
     {
       "title": "Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+ (Julie Bort/TechCrunch)",
@@ -2280,6 +2934,19 @@
       "collected_at": "2026-12-11T02:36:37.446713+00:00"
     },
     {
+      "title": "Blip AI for Linux",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/blip-ai-for-linux",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-10T21:19:35+00:00",
+      "published_raw": "2026-12-10T13:19:35-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "backfill",
+      "title_hash": "bd1494a04eb87ba7eff93704add7470f5ac3b9de61730730a172a2fc1b2afc1f"
+    },
+    {
       "title": "Google engineer resigns over ‘reckless pace of AI development’",
       "title_zh": "",
       "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
@@ -2287,6 +2954,19 @@
       "category": "产品应用",
       "published": "2026-12-10T21:14:59+00:00",
       "collected_at": "2026-12-11T02:36:37.446757+00:00"
+    },
+    {
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "source": "TechCrunch Startups",
+      "source_id": "tc-startups",
+      "category": "创业公司",
+      "published": "2026-12-10T21:09:57+00:00",
+      "published_raw": "Thu, 10 Dec 2026 21:09:57 +0000",
+      "collected_at": "2026-12-17T05:40:00.864128+00:00",
+      "timeline": "backfill",
+      "title_hash": "0ea2eba9581c1b1e568705efbba3567f001bd26f4b1e417acd9b1a6e25eeb02d"
     },
     {
       "title": "AI agent Instinct launches its own app and expands to Android; CEO says it will stay free as costs fall, and its deals could take up to 20%-30% per transaction (Bloomberg)",
@@ -2739,6 +3419,19 @@
       "collected_at": "2026-12-10T05:03:16.007577+00:00"
     },
     {
+      "title": "AIDesigner Desktop",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/aidesigner",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-10T02:28:01+00:00",
+      "published_raw": "2026-12-09T18:28:01-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "backfill",
+      "title_hash": "adfc10facde8d7179b795933e47b466ebdbe8213e1b6dae8123fc250277dac3a"
+    },
+    {
       "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
       "title_zh": "",
       "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
@@ -2910,6 +3603,19 @@
       "collected_at": "2026-12-10T04:48:36.271394+00:00"
     },
     {
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "source": "TechCrunch Startups",
+      "source_id": "tc-startups",
+      "category": "创业公司",
+      "published": "2026-12-09T19:11:23+00:00",
+      "published_raw": "Wed, 09 Dec 2026 19:11:23 +0000",
+      "collected_at": "2026-12-17T05:40:00.864128+00:00",
+      "timeline": "backfill",
+      "title_hash": "a327e136ebc5f0affb1684d754cee4eb20ddfe74c1f9ef3450b4014b9275465f"
+    },
+    {
       "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
       "title_zh": "",
       "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
@@ -2980,6 +3686,19 @@
       "category": "产品应用",
       "published": "2026-12-09T17:00:00+00:00",
       "collected_at": "2026-12-10T04:48:42.810744+00:00"
+    },
+    {
+      "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+      "source": "TechCrunch Startups",
+      "source_id": "tc-startups",
+      "category": "创业公司",
+      "published": "2026-12-09T16:44:28+00:00",
+      "published_raw": "Wed, 09 Dec 2026 16:44:28 +0000",
+      "collected_at": "2026-12-17T05:40:00.864128+00:00",
+      "timeline": "backfill",
+      "title_hash": "a2dcc8ec1eb440043fb7e8beb795c3f513d93d917a5080fd4a5c7ac0874b128e"
     },
     {
       "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
@@ -3063,6 +3782,32 @@
       "collected_at": "2026-12-10T04:48:33.970750+00:00"
     },
     {
+      "title": "Sunflower",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/sunflower-3",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-09T03:01:02+00:00",
+      "published_raw": "2026-12-08T19:01:02-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "backfill",
+      "title_hash": "8f398886c326b5f8f07b20ac250c87de6723e062474465273fe1524f2b9092fa"
+    },
+    {
+      "title": "Paradev Cloud",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/superset-5",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-09T00:08:54+00:00",
+      "published_raw": "2026-12-08T16:08:54-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "backfill",
+      "title_hash": "472190fced12645118c06c3aa6bb72a33c1f79394a03b42e810ea2a08107c1b9"
+    },
+    {
       "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
       "title_zh": "",
       "link": "https://huggingface.co/blog/recall-eval",
@@ -3088,6 +3833,19 @@
       "category": "产品应用",
       "published": "2026-12-08T23:06:51+00:00",
       "collected_at": "2026-12-10T04:48:42.810835+00:00"
+    },
+    {
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "source": "TechCrunch Startups",
+      "source_id": "tc-startups",
+      "category": "创业公司",
+      "published": "2026-12-08T22:54:27+00:00",
+      "published_raw": "Tue, 08 Dec 2026 22:54:27 +0000",
+      "collected_at": "2026-12-17T05:40:00.864128+00:00",
+      "timeline": "backfill",
+      "title_hash": "e3737245dee0ee5d4d2b5b86c28b18f8d4b17b4eb54d23c41853d7209ee9b7f4"
     },
     {
       "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
@@ -3223,6 +3981,19 @@
       "category": "芯片算力",
       "published": "2026-12-07T22:09:17+00:00",
       "collected_at": "2026-12-10T04:48:39.063145+00:00"
+    },
+    {
+      "title": "Solid Labs",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/solid-labs",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-07T17:01:44+00:00",
+      "published_raw": "2026-12-07T09:01:44-08:00",
+      "collected_at": "2026-12-17T05:40:00.991801+00:00",
+      "timeline": "backfill",
+      "title_hash": "0fe060b2a2f96aeaa20d45c4a9e0eb89115abe91535a3aa707d83a38d2f15e74"
     },
     {
       "title": "Harness Adapters for All, Now!",
@@ -3961,6 +4732,136 @@
       "category": "芯片算力",
       "published": "2026-09-26T13:36:32+00:00",
       "collected_at": "2026-12-10T05:03:16.007859+00:00"
+    },
+    {
+      "title": "Utrecht’s newest bus stop exists solely to bring young people to the forest",
+      "title_zh": "",
+      "link": "https://www.trendwatching.com/innovations/utrechts-newest-bus-stop-exists-solely-to-take-young-people-into-the-forest",
+      "source": "TrendWatching",
+      "source_id": "trendwatching",
+      "category": "消费趋势",
+      "published": "2026-06-10T05:15:02+00:00",
+      "published_raw": "Wed, 10 Jun 2026 05:15:02 GMT",
+      "collected_at": "2026-12-17T05:40:02.221469+00:00",
+      "timeline": "backfill",
+      "title_hash": "5a5aceb546a8bf6e3a99adb7e909063dfcce18ac70ec7df1c6f410aebd75a6cf"
+    },
+    {
+      "title": "Noblex hands out free TVs to Argentinians whose World Cup visas were rejected",
+      "title_zh": "",
+      "link": "https://www.trendwatching.com/innovations/noblex-hands-out-free-tvs-to-argentinians-whose-world-cup-visas-were-rejected",
+      "source": "TrendWatching",
+      "source_id": "trendwatching",
+      "category": "消费趋势",
+      "published": "2026-06-09T12:37:47+00:00",
+      "published_raw": "Tue, 09 Jun 2026 12:37:47 GMT",
+      "collected_at": "2026-12-17T05:40:02.221469+00:00",
+      "timeline": "backfill",
+      "title_hash": "e3be0e9a5d9e40e0a2238c2ff73d95678e88c2c611093539c53177623f2d30de"
+    },
+    {
+      "title": "A moody French cube, La Machine pushes back against the cult of optimization",
+      "title_zh": "",
+      "link": "https://www.trendwatching.com/innovations/a-moody-french-cube-la-machine-pushes-back-on-techs-optimization-promises",
+      "source": "TrendWatching",
+      "source_id": "trendwatching",
+      "category": "消费趋势",
+      "published": "2026-06-08T17:26:07+00:00",
+      "published_raw": "Mon, 08 Jun 2026 17:26:07 GMT",
+      "collected_at": "2026-12-17T05:40:02.221469+00:00",
+      "timeline": "backfill",
+      "title_hash": "7dd5998a85d4cfed356a579a84571b986ec8d2b54876e2cd6cb2b6e2a0ea27b4"
+    },
+    {
+      "title": "Pints & Periods: Knix is bringing dads into a conversation long coded as maternal",
+      "title_zh": "",
+      "link": "https://www.trendwatching.com/innovations/pints-periods-knix-is-bringing-dads-into-a-conversation-long-coded-as-maternal",
+      "source": "TrendWatching",
+      "source_id": "trendwatching",
+      "category": "消费趋势",
+      "published": "2026-06-05T06:03:30+00:00",
+      "published_raw": "Fri, 05 Jun 2026 06:03:30 GMT",
+      "collected_at": "2026-12-17T05:40:02.221469+00:00",
+      "timeline": "backfill",
+      "title_hash": "b5d64dc04765650d466e8cc64834bd0bd6eaeb4ecb476f6c379a8aebe39e213a"
+    },
+    {
+      "title": "Marks & Spencer bets on flavor, not just sustainability, with new vertically farmed salads",
+      "title_zh": "",
+      "link": "https://www.trendwatching.com/innovations/marks-spencer-bets-on-flavor-not-just-sustainability-with-new-vertically-farmed-salads",
+      "source": "TrendWatching",
+      "source_id": "trendwatching",
+      "category": "消费趋势",
+      "published": "2026-06-04T06:14:29+00:00",
+      "published_raw": "Thu, 04 Jun 2026 06:14:29 GMT",
+      "collected_at": "2026-12-17T05:40:02.221469+00:00",
+      "timeline": "backfill",
+      "title_hash": "e60585a2261c3fd951e235db6c54b6236c2a09b2c50a203f053f6cf8d619636f"
+    },
+    {
+      "title": "Meadow is a half-size handset that keeps the useful apps and cuts the addictive ones",
+      "title_zh": "",
+      "link": "https://www.trendwatching.com/innovations/meadow-is-a-half-size-handset-that-keeps-the-useful-apps-and-cuts-the-addictive-ones",
+      "source": "TrendWatching",
+      "source_id": "trendwatching",
+      "category": "消费趋势",
+      "published": "2026-06-03T04:36:03+00:00",
+      "published_raw": "Wed, 03 Jun 2026 04:36:03 GMT",
+      "collected_at": "2026-12-17T05:40:02.221469+00:00",
+      "timeline": "backfill",
+      "title_hash": "fe06ee6571ecf8aed033676f8e7502df58e348e7cf7b8763f45bf2a5f8ec7b06"
+    },
+    {
+      "title": "Nestlé built an AI business coach trained on the market expertise of West African mammies",
+      "title_zh": "",
+      "link": "https://www.trendwatching.com/innovations/nestle-built-an-ai-business-coach-trained-on-the-market-expertise-of-west-african-mammies",
+      "source": "TrendWatching",
+      "source_id": "trendwatching",
+      "category": "消费趋势",
+      "published": "2026-06-02T05:45:02+00:00",
+      "published_raw": "Tue, 02 Jun 2026 05:45:02 GMT",
+      "collected_at": "2026-12-17T05:40:02.221469+00:00",
+      "timeline": "backfill",
+      "title_hash": "62ee1f939a1dd49053cd450ba5b5cdab2590c38886b945c863f94efaaa4977af"
+    },
+    {
+      "title": "FanDuel’s dual-sided soccer scarves celebrate Canadians’ split loyalties",
+      "title_zh": "",
+      "link": "https://www.trendwatching.com/innovations/fanduels-dual-sided-scarves-celebrate-canadas-split-soccer-loyalties",
+      "source": "TrendWatching",
+      "source_id": "trendwatching",
+      "category": "消费趋势",
+      "published": "2026-06-01T11:17:45+00:00",
+      "published_raw": "Mon, 01 Jun 2026 11:17:45 GMT",
+      "collected_at": "2026-12-17T05:40:02.221469+00:00",
+      "timeline": "backfill",
+      "title_hash": "bfbc6a33a5916ff683d8ede1048ac4853fa92c67fcec41066f363d670faa988a"
+    },
+    {
+      "title": "A focus cookie, a sleep cookie, a protein cookie — and a famous last name",
+      "title_zh": "",
+      "link": "https://www.trendwatching.com/innovations/a-focus-cookie-a-sleep-cookie-a-protein-cookie-and-a-famous-last-name",
+      "source": "TrendWatching",
+      "source_id": "trendwatching",
+      "category": "消费趋势",
+      "published": "2026-05-29T04:15:03+00:00",
+      "published_raw": "Fri, 29 May 2026 04:15:03 GMT",
+      "collected_at": "2026-12-17T05:40:02.221469+00:00",
+      "timeline": "backfill",
+      "title_hash": "c630e9d1c52ed1c313727fe205c4a7788919d1fca68354b3eb14a50673ca421f"
+    },
+    {
+      "title": "The soy brand trolling the trolls who turned “soy boy” into an insult",
+      "title_zh": "",
+      "link": "https://www.trendwatching.com/innovations/the-soy-brand-trolling-the-trolls-who-turned-soy-boy-into-an-insult",
+      "source": "TrendWatching",
+      "source_id": "trendwatching",
+      "category": "消费趋势",
+      "published": "2026-05-28T05:26:11+00:00",
+      "published_raw": "Thu, 28 May 2026 05:26:11 GMT",
+      "collected_at": "2026-12-17T05:40:02.221469+00:00",
+      "timeline": "backfill",
+      "title_hash": "1109172d6d4a7516fdf062ed69d70abfdfed1171d5f468b5b334b606ff2aa2b3"
     }
   ]
 }
