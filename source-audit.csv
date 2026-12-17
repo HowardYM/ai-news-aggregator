@@ -1,0 +1,51 @@
+﻿编号,名称,市场,语言,主线,级别,方式,官网,官网响应,核验入口,入口响应,入口robots,解析样本数,技术核验,启用,许可说明,同域条款线索,条款响应,备注,UTC日期
+openai,OpenAI,US,en,AI科技,A,rss,https://openai.com/news/,200,https://openai.com/news/rss.xml,200,200,20,True,True,原配置保留，限链接索引，转载权未确认,https://openai.com/policies/terms-of-use/,200,,2026-12-16
+deepmind,Google DeepMind,GB,en,AI科技,A,rss,https://deepmind.google/blog/,200,https://deepmind.google/blog/rss.xml,200,200,20,True,True,原配置保留，限链接索引，转载权未确认,,,,2026-12-16
+huggingface,Hugging Face,US,en,AI科技,A,rss,https://huggingface.co/blog,200,https://huggingface.co/blog/feed.xml,200,200,20,True,True,原配置保留，限链接索引，转载权未确认,,,,2026-12-16
+nvidia,NVIDIA,US,en,AI科技,A,rss,https://blogs.nvidia.com/,200,https://blogs.nvidia.com/feed/,200,200,18,True,True,原配置保留，限链接索引，转载权未确认,,,,2026-12-16
+techmeme,Techmeme,US,en,AI科技,B,rss,https://www.techmeme.com/,200,https://www.techmeme.com/feed.xml,200,200,15,True,True,原配置保留，限链接索引，转载权未确认,,,,2026-12-16
+techcrunch-ai,TechCrunch,US,en,AI科技,B,rss,https://techcrunch.com/category/artificial-intelligence/,200,https://techcrunch.com/category/artificial-intelligence/feed/,200,200,20,True,True,条款含自动提取限制线索，须复核适用范围；无转载授权记录,https://techcrunch.com/terms-of-service/,200,,2026-12-16
+verge,The Verge,US,en,AI科技,B,rss,https://www.theverge.com/ai-artificial-intelligence,200,https://www.theverge.com/rss/ai-artificial-intelligence/index.xml,200,200,10,True,True,原配置保留，限链接索引，转载权未确认,,,,2026-12-16
+semianalysis,SemiAnalysis,US,en,AI科技,B,rss,https://newsletter.semianalysis.com/,200,https://newsletter.semianalysis.com/feed,200,200,20,True,True,原配置保留，限链接索引，转载权未确认,,,,2026-12-16
+tc-startups,TechCrunch Startups,US,en,全球商业,B,rss,https://techcrunch.com/category/startups/,200,https://techcrunch.com/category/startups/feed/,200,200,20,True,True,条款含自动提取限制线索，须复核适用范围；无转载授权记录,https://techcrunch.com/terms-of-service/,200,,2026-12-16
+producthunt,Product Hunt,US,en,消费创新,B,rss,https://www.producthunt.com/,200,https://www.producthunt.com/feed,200,200,20,True,True,条款含自动提取限制线索，须复核适用范围；无转载授权记录,https://www.producthunt.com/legal#terms,200,,2026-12-16
+designboom,Designboom,IT,en,消费创新,B,rss,https://www.designboom.com/,200,https://www.designboom.com/feed/,200,200,10,True,True,原配置保留，限链接索引，转载权未确认,,,,2026-12-16
+trendwatching,TrendWatching,NL,en,消费创新,B,rss,https://www.trendwatching.com/,200,https://www.trendwatching.com/innovations/rss.xml,200,200,10,True,True,原配置保留，限链接索引，转载权未确认,,,,2026-12-16
+starterstory,Starter Story,US,en,个人创业,B,manual,https://www.starterstory.com/,200,https://www.starterstory.com/feed,404,200,0,False,False,待核权,,,,2026-12-16
+indiehackers,Indie Hackers,US,en,个人创业,B,manual,https://www.indiehackers.com/,200,https://www.indiehackers.com/feed.xml,404,200,0,False,False,条款含自动提取限制线索，须复核适用范围；无转载授权记录,https://www.indiehackers.com/terms,200,,2026-12-16
+shopify,Shopify Founder Stories,CA,en,全球商业,A,manual,https://www.shopify.com/blog/topics/founder-stories,200,https://www.shopify.com/blog/topics/founder-stories.atom,404,200,0,False,False,条款含自动提取限制线索，须复核适用范围；无转载授权记录,https://www.shopify.com/legal/terms,200,,2026-12-16
+anthropic,Anthropic News,US,en,AI科技,A,manual,https://www.anthropic.com/news,200,https://www.anthropic.com/news/rss.xml,404,200,0,False,False,待核权,,,,2026-12-16
+crafts-council,Crafts Council,GB,en,世界见闻,A,manual,https://www.craftscouncil.org.uk/,403,https://www.craftscouncil.org.uk/rss.xml,403,200,0,False,False,访问受限，待核权,,,,2026-12-16
+unesco,UNESCO 非遗名录,FR,en,世界见闻,A,manual,https://ich.unesco.org/en/lists,200,https://ich.unesco.org/cron_rss.php?flux-rss=news&lang=en,200,200,20,False,False,待核权,,,机构新闻，非名录专用,2026-12-16
+sba,美国小企业管理局,US,en,个人创业,A,web_list,https://www.sba.gov/,200,https://www.sba.gov/blog,301,200,0,False,False,待核权，禁用,,,重定向，未跟随,2026-12-16
+hbr,Harvard Business Review,US,en,全球商业,A,rss,https://hbr.org/,URLError,https://feeds.hbr.org/harvardbusiness,URLError,URLError,0,False,False,待核权，禁用,,,网络错误，待验证,2026-12-16
+mit,MIT Sloan Management Review,US,en,全球商业,A,rss,https://sloanreview.mit.edu/,200,https://sloanreview.mit.edu/feed/,200,200,20,True,False,待核权，禁用,,,,2026-12-16
+knowledge,Knowledge at Wharton,US,en,全球商业,A,rss,https://knowledge.wharton.upenn.edu/,200,https://knowledge.wharton.upenn.edu/feed/,200,200,10,True,False,待核权，禁用,,,,2026-12-16
+entrepreneur,Entrepreneur,US,en,个人创业,B,rss,https://www.entrepreneur.com/,200,https://www.entrepreneur.com/latest.rss,301,200,0,False,False,条款含自动提取限制线索，须复核适用范围；无转载授权记录,https://www.entrepreneur.com/terms-of-service,200,重定向，未跟随,2026-12-16
+smallbiz,Small Business Trends,US,en,个人创业,B,rss,https://smallbiztrends.com/,未请求,https://smallbiztrends.com/feed,未请求,403,0,False,False,robots 拒绝或无法访问，暂停核验,,,,2026-12-16
+sidehustle,Side Hustle Nation,US,en,个人创业,B,rss,https://www.sidehustlenation.com/,200,https://www.sidehustlenation.com/feed/,200,200,0,False,False,待核权，禁用,,,遇验证页，停止,2026-12-16
+microconf,MicroConf,US,en,个人创业,C,rss,https://microconf.com/,200,https://microconf.com/blog?format=rss,404,200,0,False,False,待核权，禁用,,,,2026-12-16
+buffer,Buffer,US,en,个人创业,A,rss,https://buffer.com/,200,https://buffer.com/resources/rss/,200,200,15,True,False,待核权，禁用,,,,2026-12-16
+stripe,Stripe,US,en,全球商业,A,rss,https://stripe.com/,307,https://stripe.com/blog/feed.rss,200,200,10,False,False,待核权，禁用,,,,2026-12-16
+yc,Y Combinator,US,en,个人创业,B,rss,https://www.ycombinator.com/,200,https://www.ycombinator.com/blog/rss,200,200,15,True,False,条款含自动提取限制线索，须复核适用范围；无转载授权记录,https://www.ycombinator.com/legal#tou,200,,2026-12-16
+avc,AVC,US,en,全球商业,B,rss,https://avc.com/,200,https://avc.com/feed/,500,200,0,False,False,待核权，禁用,,,,2026-12-16
+ecommerce,Practical Ecommerce,US,en,全球商业,B,rss,https://www.practicalecommerce.com/,200,https://www.practicalecommerce.com/feed,未请求,200 拒绝,0,False,False,robots 拒绝或无法访问，暂停核验,,,,2026-12-16
+retaildive,Retail Dive,US,en,消费创新,B,rss,https://www.retaildive.com/,200,https://www.retaildive.com/feeds/news/,200,200,10,True,False,待核权，禁用,,,,2026-12-16
+modernretail,Modern Retail,US,en,消费创新,B,rss,https://www.modernretail.co/,200,https://www.modernretail.co/feed/,200,200,10,True,False,待核权，禁用,https://www.modernretail.co/terms-conditions/,200,,2026-12-16
+springwise,Springwise,GB,en,消费创新,B,rss,https://springwise.com/,200,https://springwise.com/feed/,302,200,0,False,False,待核权，禁用,,,重定向，未跟随,2026-12-16
+trendhunter,Trend Hunter,CA,en,消费创新,B,rss,https://www.trendhunter.com/,200,https://www.trendhunter.com/rss,200,200,20,True,False,待核权，禁用,,,,2026-12-16
+dieline,The Dieline,US,en,消费创新,B,rss,https://thedieline.com/,200,https://thedieline.com/feed/,200,200,10,True,False,条款含自动提取限制线索，须复核适用范围；无转载授权记录,https://thedieline.com/terms/,200,,2026-12-16
+designmilk,Design Milk,US,en,消费创新,B,rss,https://design-milk.com/,200,https://design-milk.com/feed/,200,200,12,True,False,待核权，禁用,,,,2026-12-16
+dezeen,Dezeen,GB,en,消费创新,B,rss,https://www.dezeen.com/,URLError,https://www.dezeen.com/feed/,URLError,URLError,0,False,False,待核权，禁用,,,网络错误，待验证,2026-12-16
+yanko,Yanko Design,US,en,消费创新,B,rss,https://www.yankodesign.com/,200,https://www.yankodesign.com/feed/,200,200,16,True,False,待核权，禁用,,,,2026-12-16
+itsnice,It's Nice That,GB,en,消费创新,B,rss,https://www.itsnicethat.com/,200,https://www.itsnicethat.com/rss,404,200,0,False,False,待核权，禁用,https://www.itsnicethat.com/terms-conditions,200,,2026-12-16
+craft,American Craft Council,US,en,世界见闻,A,rss,https://craftcouncil.org/,200,https://craftcouncil.org/feed/,200,200,2,True,False,待核权，禁用,,,,2026-12-16
+colossal,Colossal,US,en,世界见闻,B,rss,https://www.thisiscolossal.com/,200,https://www.thisiscolossal.com/feed/,200,200,10,True,False,待核权，禁用,https://www.thisiscolossal.com/legal/terms-of-service/,200,,2026-12-16
+craftsmanship,Craftsmanship Magazine,US,en,世界见闻,B,rss,https://craftsmanship.net/,200,https://craftsmanship.net/feed/,200,200,5,True,False,待核权，禁用,,,,2026-12-16
+spoon,Spoon & Tamago,US,en,世界见闻,B,rss,https://www.spoon-tamago.com/,未请求,https://www.spoon-tamago.com/feed/,未请求,403,0,False,False,robots 拒绝或无法访问，暂停核验,,,,2026-12-16
+vam,Victoria and Albert Museum,GB,en,世界见闻,A,rss,https://www.vam.ac.uk/,200,https://www.vam.ac.uk/blog/feed,200,200,12,True,False,待核权，禁用,,,,2026-12-16
+met,The Met,US,en,世界见闻,A,web_list,https://www.metmuseum.org/,200,https://www.metmuseum.org/perspectives,200,200,20,True,False,待核权，禁用,https://www.metmuseum.org/information/terms-and-conditions,301,,2026-12-16
+smithsonian,Smithsonian Magazine,US,en,世界见闻,B,rss,https://www.smithsonianmag.com/,200,https://www.smithsonianmag.com/rss/arts-culture/,200,200,10,True,False,待核权，禁用,,,,2026-12-16
+artic,Art Institute of Chicago,US,en,世界见闻,A,json_list,https://www.artic.edu/,未请求,https://api.artic.edu/api/v1/articles?limit=10,未请求,403,0,False,False,robots 拒绝或无法访问，暂停核验,,,robots访问受限，字段未验证,2026-12-16
+hn,Hacker News,US,en,个人创业,C,json_list,https://news.ycombinator.com/,200,https://hn.algolia.com/api/v1/search_by_date?tags=story,200,404,20,True,False,待核权，禁用,,,Algolia 社区索引,2026-12-16
+devto,DEV Community,US,en,个人创业,C,json_list,https://dev.to/,200,https://dev.to/api/articles?tag=entrepreneurship,200,200,20,True,False,待核权，禁用,https://dev.to/terms,200,,2026-12-16

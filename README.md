@@ -1,43 +1,111 @@
-# Astro Starter Kit: Minimal
+# 海外信息鲜刊 · V2.1
+
+GZQ｜公子乾全球观察项目的信息采集、研究和内容生产后台。公众号「公子乾」的品牌口号是“看见世界，发现机会。”
+
+## 本地运行
+
+使用 Node.js ≥ 22.23.4、npm ≥ 9.6.5 和 Python 3.14。页面构建直接读取已提交的快照，无需访问订阅或提供 API 密钥。
 
 ```sh
-npm create astro@latest -- --template minimal
+npm ci
+npm run build
+npm run dev -- --background
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+构建输出在 `dist/`。用 `npm run astro -- dev stop` 停止后台服务。正式版在 npm 中采用语义版本 2.1.0。
 
-## 🚀 Project Structure
+## 数据与页面
 
-Inside of your Astro project, you'll see the following folders and files:
+- `sources.json` 统一维护自动与人工信源。source_id 为固定编号，name 关联历史数据，website 为官网，url 为订阅地址，fallback 为可选备用地址。topic 是默认主线，category 为默认细分标签，type 描述信源类型。自动类型为 rss、web_list、json_list，要求启用并通过入口与许可检查，按 priority 从小到大采集。人工来源使用 manual，未确认订阅时 url 为空值。
+- `scripts/fetch_feeds.py` 对订阅与列表 每源最多读取 20 条，按原文链接去重，保留旧记录。GitHub Actions 在 main 每三小时的第 17 分钟（UTC）计划执行，也支持手动触发。发布数据前检查链接、历史正文、启用信源名单及成功数。全部失败时保留原快照。
+- `public/data/news.json` 是历史快照。页面中的成功比例取自该次采集。配置新增但快照中没有的来源显示为待首次采集。
+- `src/pages/index.astro` 在构建时按英文标题关键词匹配个人创业、世界见闻、AI科技、消费创新和全球商业，未命中时采用信源默认主线，未知来源归其他资讯。主线与原有 category 标签、关键词、来源、阅读状态可以组合筛选。规则可能误分，未对历史记录回写。
+- 阅读、收藏和已发布标记以原文绝对链接为键，存于当前浏览器同源 localStorage 的 `global-tech-reading-v1`。已发布为人工标记，选中时同时设为已读。
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+## 检查
+
+```sh
+python3.14 -m venv .venv/app
+. .venv/app/bin/activate
+python -m pip install --no-deps --only-binary=:all: -r requirements.txt
+python -m pip check
+python -m py_compile scripts/fetch_feeds.py
+python -m unittest discover -s tests
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+已用 uv 创建的无 pip 环境可用 `uv pip check --python .venv/app/bin/python`。浏览器回归测试另需 Python Playwright 和系统 Chromium。构建后在安装了 Playwright 的环境运行 `python tests/browser.py`。测试在独立浏览器上下文中加载本地文件。
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+[候选入口、实测结果和复测方法](SOURCES.md)
 
-Any static assets, like images, can be placed in the `public/` directory.
+## V2.1 本地研究工作台
 
-## 🧞 Commands
+请使用 HTTPS 或 localhost。资讯大厅中可整理中文标题和摘要、手动录入新资讯，并在原筛选条件基础上筛选整理状态。填写非空摘要即为已整理。清除人工整理会恢复公开标题，保留原文、手动资讯备注和已建立的选题。手动发布时间按录入设备当地时区解释，未知时留空。
 
-All commands are run from the root of the project, from a terminal:
+在卡片上选择「加入选题」并填写拟定标题。工作台也支持直接新建。编辑时每行填写一个研究来源链接。再次加入已有来源可编辑原选题，另建角度需使用不同标题并确认。加入时复制摘要和手动研究备注，此后选题与原资讯分别编辑。选题的发布状态与资讯阅读标记独立，任何评分都不会自动发布。归档后筛选「已归档」，编辑即可改回其他状态。
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+「信源管理」展示当前 50 个候选来源的配置及最近快照状态，配置仍由 sources.json 管理。
 
-## 👀 Want to learn more?
+### 商业机会与人工复核
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+可按主线、来源、研究状态、评分档位及重复提示筛选。发布时间起 48 小时内为最新，延迟超过 48 小时采集归历史回采。日期未知单列。通过「评估与修正」标记长期商业案例。公司、产品、主题词表和标题词重合只做提示，允许人工修正。既有来源或同名选题提供打开入口，正式选题同名检查按规范化标题执行，不能识别全部改写或未导入的历史资料。
+
+[评分配置](opportunity.json) 中六维各填 0–100 的整数、依据和证据。权重为 25/20/20/15/10/10，合计 100。按当前配置加权，80 起优先研究，65 起候选。调整配置时升级 version 并重新构建。保留每次评估的维度原分和版本，展示按当前权重重算。空白不计分，原选题五维分数单独保存。人工评估优先，模型不能改变制作及发布状态。
+
+### 可选的本地模型批处理
+
+默认关闭，不在构建、Actions 或浏览时调用。Linux 下先创建权限为 700 的 private-research 目录（已忽略），将 model.example.json 复制为其中的 model.json。materials.json 放在同目录，内容为对象数组，每项仅有 link、title、body，分别为与资讯匹配的原链接、标题和获准处理的正文。不得输入私人研究稿或无权外发的材料。
+
+在项目根目录用安装了采集依赖的 Python 执行 `python -m scripts.analyze`。无密钥也能检查材料与关闭状态。只有另获付费及材料外发授权后才可同时开启 enabled 和 allow_paid、设置 model 和环境变量 OPENAI_API_KEY、设置正预算 budget_microusd 和单次保守预留 reserve_per_request_microusd（单位百万分之一美元）。固定使用 OpenAI Chat Completions。每条最多两次请求，先预筛再分析。请按输入上限、提示词、输出上限和供应商价格确定预留，另设服务商限额。这里控制累计预留，不能保证实际账单。保留 receipts.jsonl 与缓存，异常不自动重试，不删除回执重置额度。
+
+仅将通过严格校验的结果写入同目录 gzq-private-analysis.json，手动通过「导入 JSON」加载。缓存依据材料、模型、提示词及评分版本区分。核对每句引文、Unicode 字符偏移、原始出处和自报口径，匹配引文不保证结论正确。导入不会覆盖已有模型结果或人工修正。提示词见 prompts，技术取舍见 [AIHOT 对照](third_party/README.md) 与 [P1 草案](P1.md)。
+
+### 私人备份与导入
+
+资料仅存在当前浏览器、当前站点。不同设备、域名、端口、浏览器配置或无痕会话不共享资料。清理站点存储可能导致丢失。定期点击「导出备份」，在其他设备的相同版本页面通过「导入 JSON」恢复。备份为未加密的 UTF-8 JSON，含私人研究内容，请离线妥善保管，禁止提交到 GitHub 或放入 public 目录。切换设备前先在独立浏览器环境确认恢复结果。避免多窗口同时编辑。
+
+- `gzq-research-v3` 保存 version、opportunities（按原文关联的模型原始评估和人工修订历史）、topics（选题数组）、articles（手动资讯数组）、notes（按原文 URL 关联的中文资料数组）、reading（阅读记录对象）。沿用 `global-tech-reading-v1`，启动时以旧键已有阅读记录优先，保存时同步阅读变更。完整导出包含两者合并后的阅读记录。
+- 单份导入文件及合并后的序列化资料各限 4 MiB，实际可用空间还受浏览器限制。先校验整份文件，预览新增及跳过数量，确认后写入。遇到存储冲突或容量不足会中止。导入采用合并模式，不删除现有数据。重复记录保留本地版本，同批保留先出现的版本。
+- 手动资讯和中文资料分别按规范化原文链接去重（保留 Techmeme 文章标识和哈希路由），已有公开链接不再作为手动资讯导入。阅读记录延用浏览器完整 URL。选题按编号或相同标题且有共同来源去重。不同标题代表独立角度。原有进度以导入的 status 为准，重复编号不会更新本机旧进度。
+
+### GZQ-006 标准选题格式
+
+复制 [空模板](examples/topics-template.json) 到仓库外的私人目录。在 topics 数组中按 [独立测试样例](examples/topics-test.json) 的字段填入已有资料，一条选题一个对象。保留原编号和真实进度。测试样例不自动加载，切勿导入经营资料库。仅选题导入顶层只有 version（数字 3，兼容 2）和 topics，无需提供阅读记录。
+
+| 字段 | 规则 |
+|---|---|
+| topic_id | 唯一字符串，如 T001。首字符为英文字母或数字，允许点、下划线、连字符，最多 100 字符 |
+| title、category | 非空拟定标题，最多 1000 字符。主线为全球商业、AI科技、个人创业、消费创新、世界见闻或其他资讯 |
+| tags、source_links | 标签字符串数组可为空。研究来源为 1 到 100 个不同的公开 HTTP(S) 链接，无需下载网页 |
+| summary_zh、key_facts、business_model、china_insights、research_notes、risk_notes | 中文摘要、事实、商业模式、中国借鉴、笔记、风险。逐项填写字符串，每项最多 30000 字符，未知使用空字符串 |
+| score | 未评分填 null。已评分填对象，键名依次为「信息差与新鲜度」「商业价值」「传播潜力」「中国市场借鉴意义」「信息真实性及可验证性」，对应整数范围分别为 0–25、0–25、0–20、0–15、0–15。全部必填 |
+| status | 待研究、研究中、待创作、待发布、已发布、已归档之一 |
+| created_at、updated_at | 含时区的 ISO 8601 时间戳，精确到秒或毫秒，修改时间不能早于创建时间 |
+
+字段不可省略。无可靠来源或时间信息时先核实，不补造资料。已有其他格式应在私人目录完成字段转换，并先用隔离环境验证。
+
+### 信源核查及发布记录
+
+在「编辑选题」中，每行放一个来源链接，第一条对应原始信源。展开「信源核查」，对不同来源使用相同的指标名称，每条说法分别选择信息性质并记录原始口径。替换链接会解除旧核查资料的关联，保存前需确认。将来源设为已核查需要核查日期和对应说法。核查状态只表示人工记录的进展，访问成功不代表内容真实。
+
+整体显示优先级为存在疑问、无法验证、已核查、未核查。只有填写主要事实、所有来源已核查、至少有一条事实类证据、待核实事项已处理且本人逐项确认后才能显示已核查。更新核心事实、链接或核查资料时需要重新确认。请自行逐条对照证据，程序不判断真实性。
+
+保存后展开选题卡片的「研究详情与发布记录」复制或下载 Markdown。若剪贴板不可用，长按文本全选复制。仅导出已保存资料，提交给外部工具前先检查隐私、授权和署名要求。
+
+「内容生产进度」与六种研究状态、各平台发布状态分别维护。展开「发布记录」添加平台和时间，所有状态均需手动更新。平台与计划日或实际发表日的筛选作用于同一条记录，日期按设备本地时区计算。未填统计值显示未统计，填写零表示实际统计为零。
+
+详见[私人资料迁入指南](MIGRATION.md)和[上线前检查清单](RELEASE.md)。
+
+### 回归检查
+
+在项目根目录执行以下命令。浏览器测试使用安装了 Playwright 的 Python 和 Chromium，每次启动独立上下文，拦截请求并加载 dist，不操作实际站点。
+
+```sh
+npm run build
+node --test tests/*.test.js
+python tests/browser.py
+python tests/workspace_browser.py
+python tests/research_browser.py
+python tests/opportunities_browser.py
+```
+
+另按上文执行 Python 采集器依赖检查、语法检查及单元测试。

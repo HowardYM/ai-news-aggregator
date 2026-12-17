@@ -1,6 +1,9 @@
 
 ---
+import "../workspace.css";
+import { policy } from "../scoring.js";
 import { readFileSync } from "node:fs";
+import config from "../../sources.json";
 import { resolve } from "node:path";
 
 const dataPath = resolve(
@@ -12,16 +15,38 @@ const newsData = JSON.parse(
   readFileSync(dataPath, "utf-8")
 );
 
-const news = newsData.items || [];
-
 const categories = [
-  "全部资讯",
-  "模型更新",
-  "产品应用",
-  "芯片算力",
-  "政策监管",
-  "行业动态"
+  "全部资讯", "全球商业", "AI科技", "个人创业", "消费创新", "世界见闻", "其他资讯"
 ];
+
+type Article = {
+  title: string; title_zh: string; source: string;
+  category: string; link: string; published: string; collected_at: string;
+};
+
+const topics = new Map(config.map(source => [source.name, source.topic]));
+const rules: [string, RegExp][] = [
+  ["个人创业", /\b(solo founders?|solopreneurs?|indie (hackers?|developers?)|side hustles?|one[- ]person (business|company)|bootstrapped|independent developers?)\b/i],
+  ["世界见闻", /\b(cultural heritage|artisans?|handicrafts?|traditional crafts?|folklore|traditional culture)\b/i],
+  ["AI科技", /\b(ai|llms?|gpus?|chatgpt|machine learning|semiconductors?)\b/i],
+  ["消费创新", /\b(consumer trends?|innovative products?|wearables?|smartphones?|smart glasses|retail brands?)\b/i],
+  ["全球商业", /\b(business models?|niche (industries|businesses)|acqui(?:res?|sition)|merger|e-commerce|ipo|raises? \$|revenue)\b/i],
+];
+
+function topicFor(item: Article) {
+  const match = rules.find(([, pattern]) => pattern.test(item.title));
+  const topic = match?.[0] ?? topics.get(item.source);
+  return topic && categories.slice(1).includes(topic) ? topic : "其他资讯";
+}
+
+const news = (newsData.items as Article[]).map(item => ({ ...item, topic: topicFor(item) }));
+const tags = [...new Set(["模型更新", "产品应用", "芯片算力", "政策监管", "行业动态",
+  ...news.map(item => item.category)])];
+const feeds = config.filter(source => source.enabled && source.method !== "manual");
+const statuses = newsData.source_status as {name: string; status: string; count: number; checked_at?:string; last_success?:string}[];
+const sourceRows = feeds.map(source => ({
+  ...source, result: statuses.find(row => row.name === source.name)
+}));
 
 const sources = [
   ...new Set(news.map(item => item.source))
@@ -61,11 +86,11 @@ function formatDate(value) {
 
   <meta
     name="description"
-    content="聚合全球人工智能、科技创新、芯片算力及行业动态。"
+    content="公子乾全球观察项目的资讯采集、研究与内容生产后台。"
   />
 
   <title>
-    海外信息鲜刊 | Global Tech Intelligence
+    海外信息鲜刊 | 公子乾
   </title>
 
   <style>
@@ -76,7 +101,7 @@ function formatDate(value) {
 
     body {
       margin: 0;
-      background: #0b1018;
+      background: #071525;
       color: #f1f5f9;
       font-family: -apple-system, BlinkMacSystemFont,
         "Segoe UI", "Microsoft YaHei", sans-serif;
@@ -84,7 +109,7 @@ function formatDate(value) {
     }
 
     header {
-      background: #101722;
+      background: #0b2036;
       border-bottom: 1px solid #263244;
     }
 
@@ -103,8 +128,31 @@ function formatDate(value) {
       gap: 12px;
     }
 
+    details {
+      margin: -10px 0 24px;
+      color: #cbd5e1;
+      font-size: 14px;
+    }
+    summary { cursor: pointer; color: #e7ca91; }
+    .feed-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 265px), 1fr));
+      gap: 8px 24px;
+      padding: 0;
+      list-style: none;
+    }
+    .feed-list li {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid #263244;
+      padding: 6px 0;
+    }
+    .failed { color: #fda4af; }
+    .filter-row { flex-wrap: wrap; }
+    .version { white-space: nowrap; }
     .logo {
-      background: #2563eb;
+      color: #071525;
+      background: #e7ca91;
       padding: 10px 14px;
       border-radius: 10px;
       font-size: 20px;
@@ -155,14 +203,14 @@ function formatDate(value) {
     }
 
     .stat {
-      background: #151e2d;
+      background: #10243b;
       border: 1px solid #263244;
       padding: 20px;
       border-radius: 10px;
     }
 
     .stat-number {
-      color: #60a5fa;
+      color: #e7ca91;
       font-size: 28px;
       font-weight: bold;
     }
@@ -191,10 +239,10 @@ function formatDate(value) {
       padding: 15px 18px;
       border-radius: 8px;
       border: 1px solid #334155;
-      background: #101722;
+      background: #0b2036;
       color: #ffffff;
       font-size: 15px;
-      outline-color: #60a5fa;
+      outline-color: #e7ca91;
     }
 
     .categories {
@@ -219,8 +267,8 @@ function formatDate(value) {
     }
 
     .category-button.active {
-      background: #2563eb;
-      color: #ffffff;
+      background: #e7ca91;
+      color: #071525;
     }
 
     .filter-row {
@@ -231,7 +279,7 @@ function formatDate(value) {
     }
 
     .source-select {
-      background: #151e2d;
+      background: #10243b;
       border: 1px solid #334155;
       border-radius: 6px;
       color: #cbd5e1;
@@ -263,7 +311,7 @@ function formatDate(value) {
     }
 
     .news-card {
-      background: #151e2d;
+      background: #10243b;
       border: 1px solid #263244;
       border-radius: 10px;
       padding: 22px;
@@ -285,7 +333,7 @@ function formatDate(value) {
     }
 
     .source {
-      color: #60a5fa;
+      color: #e7ca91;
       font-weight: 600;
     }
 
@@ -321,7 +369,7 @@ function formatDate(value) {
 
     .news-link {
       display: inline-block;
-      color: #60a5fa;
+      color: #e7ca91;
       font-size: 13px;
       text-decoration: none;
       margin-top: 6px;
@@ -359,6 +407,9 @@ function formatDate(value) {
         padding: 15px 16px;
       }
 
+      .brand-en { letter-spacing: 0; }
+      .brand { gap: 6px; }
+      .stats { gap: 6px; }
       .brand-name {
         font-size: 17px;
       }
@@ -400,24 +451,37 @@ function formatDate(value) {
           <div class="brand-name">海外信息鲜刊</div>
 
           <div class="brand-en">
-            GLOBAL TECH INTELLIGENCE
+            GZQ ｜ 公子乾全球观察
           </div>
         </div>
       </div>
 
-      <div class="version">V1.2</div>
+      <div class="version">V2.1</div>
 
     </div>
   </header>
 
   <main>
 
+    <nav id="views" aria-label="主导航">
+      <button data-view="hall" aria-pressed="true">资讯大厅</button>
+      <button data-view="opportunities" aria-pressed="false">商业机会</button>
+      <button data-view="desk" aria-pressed="false">选题工作台</button>
+      <button data-view="sources" aria-pressed="false">信源管理</button>
+    </nav>
+    <div class="tools">
+      <span>私人研究资料仅保存在当前浏览器。清除浏览器数据可能导致资料丢失，请先导出备份。备份及研究资料未加密，请妥善保管。</span>
+      <button id="export-data">导出备份</button>
+      <button id="import-data">导入 JSON</button>
+      <input type="file" id="backup" hidden accept=".json,application/json" />
+    </div>
+    <div id="notice" role="status"></div>
+    <div id="hall">
     <section class="hero">
-      <h1>掌握全球科技前沿</h1>
+      <h1>看见世界，发现机会。</h1>
 
       <p>
-        汇聚全球 AI、科技与商业创新资讯，
-        让有价值的信息触手可及。
+        从全球商业、AI科技与个人创业，到消费创新与世界见闻，为公众号「公子乾」采集资讯、研究选题、积累创作素材。
       </p>
     </section>
 
@@ -453,7 +517,7 @@ function formatDate(value) {
     <div class="update-status">
 
       <span class="status-success">
-        ● RSS 数据已接入
+        ● 最近采集快照
       </span>
 
       <span>
@@ -462,6 +526,31 @@ function formatDate(value) {
         （北京时间）
       </span>
 
+    </div>
+
+    <details>
+      <summary>信源采集状态 · 已启用 {feeds.length} 个订阅</summary>
+      <ul class="feed-list">
+        {sourceRows.map(({name, result}) => (
+          <li>
+            <span>{name}</span>
+            {!result ? <span>待首次采集</span> : result.status === "success"
+              ? <span class="status-success">成功 · {result.count} 条</span>
+              : result.status === "skipped" ? <span>未到周期</span> : <span class="failed">失败</span>}
+          </li>
+        ))}
+      </ul>
+    </details>
+
+    <div class="tools">
+      <button id="manual" class="gold">＋ 手动录入资讯</button>
+      <label>中文整理
+        <select id="organized">
+          <option value="all">全部进度</option>
+          <option value="pending">待整理</option>
+          <option value="done">已整理</option>
+        </select>
+      </label>
     </div>
 
     <input
@@ -493,6 +582,12 @@ function formatDate(value) {
     </nav>
 
     <div class="filter-row">
+
+      <label class="filter-label" for="tag-select">细分标签</label>
+      <select id="tag-select" class="source-select">
+        <option value="all">全部标签</option>
+        {tags.map(tag => <option value={tag}>{tag}</option>)}
+      </select>
 
       <label
         for="source-select"
@@ -539,8 +634,13 @@ function formatDate(value) {
 
         <article
           class="news-card"
-          data-category={item.category}
+          data-category={item.topic}
+          data-tag={item.category}
           data-source={item.source}
+          data-title={item.title}
+          data-published={item.published}
+          data-collected={item.collected_at}
+          data-zh={item.title_zh || ""}
         >
 
           <div class="news-meta">
@@ -549,6 +649,7 @@ function formatDate(value) {
               {item.source}
             </span>
 
+            <span>{item.topic}</span>
             <span class="tag">
               {item.category}
             </span>
@@ -563,19 +664,9 @@ function formatDate(value) {
             {item.title_zh || item.title}
           </h3>
 
-          {item.title_zh ? (
-
-            <p class="news-english">
-              {item.title}
-            </p>
-
-          ) : (
-
-            <p class="translation-status">
-              原文标题 · 中文翻译待接入
-            </p>
-
-          )}
+          <p class="news-english" hidden={!item.title_zh}>{item.title}</p>
+          <p class="translation-status">待整理</p>
+          <p class="manual-note" hidden></p>
 
           <a
             class="news-link"
@@ -596,16 +687,97 @@ function formatDate(value) {
 
     </section>
 
+    </div>
+    <section id="opportunities" hidden>
+      <h2>商业机会</h2>
+      <p>按六维研究价值排序（{policy.version}）。公司、产品与主题仅供核对。未评分不等于零分。</p>
+      <div class="tools">
+        <select id="op-kind" aria-label="资料归属"><option value="">全部时间与案例</option>
+          {["最新资讯","长期商业案例","历史回采","往期资讯","时间待核"].map(x => <option>{x}</option>)}
+        </select>
+        <select id="op-category" aria-label="机会主线"><option value="">全部主线</option>
+          {categories.slice(1).map(x => <option>{x}</option>)}
+        </select>
+        <select id="op-source" aria-label="机会信源"><option value="">全部信源</option></select>
+        <select id="op-level" aria-label="评分档位"><option value="">全部评分</option>
+          {["优先研究","候选","观察","未评分"].map(x => <option>{x}</option>)}
+        </select>
+        <select id="op-state" aria-label="研究状态"><option value="">全部研究状态</option><option>未加入</option></select>
+        <select id="op-repeat" aria-label="重复提示"><option value="">全部重复提示</option>
+          {["公司","产品","主题","标题","内容相似","历史选题","无提示"].map(x => <option>{x}</option>)}
+        </select>
+      </div>
+      <p id="op-count" role="status"></p>
+      <div id="opportunity-results"></div>
+    </section>
+    <section id="desk" hidden>
+      <div class="tools"><h2>选题工作台</h2><button id="create-topic" class="gold">＋ 新建选题</button></div>
+      <div class="tools" id="counts"></div>
+      <input type="search" class="search" id="topic-search" aria-label="搜索选题" placeholder="搜索编号、标题、标签、来源或研究资料" />
+      <div class="tools">
+        <select id="topic-status" aria-label="按状态筛选"><option value="">全部状态</option></select>
+        <select id="topic-category" aria-label="按主线筛选">
+          <option value="">全部主线</option>
+          {categories.slice(1).map(c => <option>{c}</option>)}
+        </select>
+        <select id="sort" aria-label="选题排序">
+          <option value="time">最近修改</option><option value="score">评分从高到低</option>
+        </select>
+      </div>
+      <div class="tools release-filter">
+        <select id="production" aria-label="按制作进度筛选"><option value="">全部制作进度</option></select>
+        <select id="platform" aria-label="按发布平台筛选"><option value="">全部平台</option></select>
+        <select id="time-field" aria-label="发布时间类型">
+          <option value="published_at">实际发表日</option>
+          <option value="scheduled_at">计划发布日</option>
+        </select>
+        <input type="date" id="release-day" aria-label="发布时间（本地日期）" />
+      </div>
+      <div id="topics"></div>
+    </section>
+    <section id="sources" hidden>
+      <h2>信源管理</h2>
+      <p>候选 {config.length} · 技术核验 {config.filter(s => s.audit.verified).length} · 已启用 {feeds.length} · 最近快照成功 {newsData.active_sources}/{newsData.total_sources}</p>
+      <div class="source-grid">
+        {config.map(s => {
+          const result = sourceRows.find(row => row.name === s.name)?.result;
+          return <article>
+            <a href={s.website} target="_blank" rel="noopener noreferrer">{s.name} ↗</a>
+            <p>{s.topic} · {s.type} · {s.country} / {s.language} · {s.tier} 级</p>
+            <p>{s.method} · {s.interval_minutes} 分钟 · {s.audit.verified ? "入口已核验" : "待核验"}</p>
+            <p>{s.license}</p>
+            <p>核验 {s.audit.date} · 入口 {s.audit.entry} · 样本 {s.audit.parsed} 条 {s.audit.note}</p>
+            {result && <p>上次检查 {formatDate(result.checked_at || result.last_success || newsData.updated_at)}</p>}
+            {s.method === "manual" ? "人工研究" : !s.enabled ? "已停用" :
+              <span>优先级 {s.priority} · {result ? result.status === "success" ? "成功 " + result.count + " 条" : result.status === "skipped" ? "未到周期" : "失败" : "待首次采集"}</span>}
+          </article>
+        })}
+      </div>
+    </section>
+    <dialog id="editor" aria-labelledby="editor-title">
+      <form id="edit-form" autocomplete="off">
+        <h2 id="editor-title"></h2>
+        <div id="inputs"></div>
+        <div class="bottom">
+          <p role="alert" id="form-error"></p>
+          <div class="tools">
+            <button type="submit" class="gold">保存</button>
+            <button type="button" id="cancel">取消</button>
+            <button type="button" id="clear" hidden>清除人工整理</button>
+          </div>
+        </div>
+      </form>
+    </dialog>
   </main>
 
   <footer>
 
     <p>
-      海外信息鲜刊 · GLOBAL TECH INTELLIGENCE
+      海外信息鲜刊 · GZQ ｜ 公子乾全球观察
     </p>
 
     <p>
-      连接全球信息，发现科技价值。
+      看见世界，发现机会。
     </p>
 
     <p>
@@ -617,9 +789,12 @@ function formatDate(value) {
 
   
 <script>
+  import { setup } from "../workspace.js";
+  const workspace = setup(() => filterNews());
   const search =
     document.querySelector<HTMLInputElement>("#search-input");
 
+  const tagSelect = document.querySelector<HTMLSelectElement>("#tag-select");
   const sourceSelect =
     document.querySelector<HTMLSelectElement>("#source-select");
 
@@ -632,27 +807,7 @@ function formatDate(value) {
   const count = document.getElementById("news-count");
   const empty = document.getElementById("empty-message");
 
-  const STORAGE_KEY = "global-tech-reading-v1";
-
-  type ReadingState = {
-    read?: boolean;
-    saved?: boolean;
-    posted?: boolean;
-  };
-
-  let records: Record<string, ReadingState> = {};
-
-  try {
-    const stored = JSON.parse(
-      localStorage.getItem(STORAGE_KEY) || "{}"
-    );
-
-    if (stored && typeof stored === "object") {
-      records = stored;
-    }
-  } catch {
-    records = {};
-  }
+  const records: Record<string, {read?: boolean; saved?: boolean; posted?: boolean}> = workspace.reading;
 
   let currentCategory = "全部资讯";
 
@@ -674,7 +829,7 @@ function formatDate(value) {
 
   statusSelect.id = "reading-filter";
   statusSelect.style.cssText =
-    "background:#151e2d;color:#cbd5e1;" +
+    "background:#10243b;color:#cbd5e1;" +
     "border:1px solid #334155;border-radius:6px;" +
     "padding:10px 14px;font-size:13px;";
 
@@ -703,20 +858,6 @@ function formatDate(value) {
   filterRow.append(label, statusSelect, storageNotice);
 
   document.querySelector(".section-title")?.before(filterRow);
-
-  function saveRecords() {
-    try {
-      localStorage.setItem(
-        STORAGE_KEY,
-        JSON.stringify(records)
-      );
-
-      storageNotice.textContent = "阅读记录已保存";
-    } catch {
-      storageNotice.textContent =
-        "浏览器存储不可用，记录可能无法保留";
-    }
-  }
 
   function getKey(card: HTMLElement) {
     return card.querySelector<HTMLAnchorElement>(
@@ -798,9 +939,9 @@ function formatDate(value) {
             next.read = true;
           }
 
+          if (!workspace.setReading(key, next)) return;
           records[key] = next;
-
-          saveRecords();
+          storageNotice.textContent = "阅读记录已保存";
           renderActions();
           filterNews();
 
@@ -822,6 +963,7 @@ function formatDate(value) {
     card.appendChild(row);
 
     renderActions();
+    workspace.decorate(card);
 
   });
 
@@ -848,12 +990,16 @@ function formatDate(value) {
         currentCategory === "全部资讯" ||
         card.dataset.category === currentCategory;
 
+      const matchTag = !tagSelect || tagSelect.value === "all" || card.dataset.tag === tagSelect.value;
+
       const matchSource =
         currentSource === "all" ||
         card.dataset.source === currentSource;
 
       const searchable = [
         card.dataset.category,
+        card.dataset.tag,
+        card.querySelector(".translation-status")?.textContent,
         card.dataset.source,
         card.querySelector(".news-title")?.textContent,
         card.querySelector(".news-english")?.textContent
@@ -870,7 +1016,9 @@ function formatDate(value) {
         (currentStatus === "posted" && !!state.posted);
 
       card.hidden = !(
+        workspace.matches(card) &&
         matchCategory &&
+        matchTag &&
         matchSource &&
         matchKeyword &&
         matchStatus
@@ -894,6 +1042,7 @@ function formatDate(value) {
 
   search?.addEventListener("input", filterNews);
 
+  tagSelect?.addEventListener("change", filterNews);
   sourceSelect?.addEventListener("change", filterNews);
 
   statusSelect.addEventListener("change", filterNews);

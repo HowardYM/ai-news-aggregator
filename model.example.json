@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "allow_paid": false,
+  "budget_microusd": 0,
+  "reserve_per_request_microusd": 0,
+  "model": "",
+  "min_chars": 100,
+  "prompt_version": "research-1"
+}

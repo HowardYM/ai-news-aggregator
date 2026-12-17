@@ -61,7 +61,7 @@ jobs:
           import os
 
           from pathlib import Path
-          from scripts.fetch_feeds import valid_article_link
+          from scripts.fetch_feeds import validate_snapshot
 
           path = Path("public/data/news.json")
 
@@ -78,40 +78,10 @@ jobs:
               old_path.read_text(encoding="utf-8")
           )
 
-          items = data["items"]
-
-          assert items, "News data is empty"
-
-          assert data["total"] == len(items), \
-              "Incorrect total count"
-
-          assert 1 <= data["active_sources"] <= 8, \
-              "Invalid source count"
-
-          links = [
-              item["link"] for item in items
-          ]
-
-          assert len(links) == len(set(links)), \
-              "Duplicate article links"
-
-          assert all(
-              valid_article_link(link)
-              for link in links
-          ), "Invalid article link detected"
-
-          old_links = {
-              item["link"]
-              for item in old_data["items"]
-          }
-
-          assert old_links <= set(links), \
-              "Historical news data was lost"
-
-          print("News data validation passed")
-          print("Previous articles:", len(old_links))
-          print("Current articles:", len(items))
-          print("Active sources:", data["active_sources"])
+          previous = {item["link"]: item for item in old_data["items"]}
+          validate_snapshot(data, previous)
+          print("Validated articles:", data["total"])
+          print("Active sources:", data["active_sources"], "/", data["total_sources"])
           PY
 
       - name: Commit updated news

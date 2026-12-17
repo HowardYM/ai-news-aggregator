@@ -1,0 +1,73 @@
+#editor *, .tools *, .source-grid * { box-sizing:border-box; }
+:root { color-scheme: dark; --gold: #e7ca91; --panel: #10243b; }
+#views, .tools { display:flex; align-items:center; flex-wrap:wrap; gap:10px; margin:16px 0; }
+#views { display:grid; grid-template-columns:repeat(3,1fr); margin-top:0; gap:4px; }
+.tools, #sources, #topics, #editor { color:#bfd0df; font-size:14px; overflow-wrap:anywhere; }
+.tools > span { flex:1 1 320px; font-size:13px; }
+.tools button, .tools select, #views button, #editor :is(input, select, textarea) {
+  border:1px solid #34516a; background:#102942; color:#e3edf7; border-radius:8px;
+  padding:10px 12px; max-width:100%; min-height:42px; font:inherit;
+}
+#views button { padding:10px 2px; font-weight:600; }
+button, select { cursor:pointer; }
+.tools button:hover, #views button:hover { border-color:var(--gold); }
+#views [aria-pressed=true], .tools .gold, #counts [aria-pressed=true] {
+  color:#071525; background:var(--gold); border-color:var(--gold); font-weight:600;
+}
+#notice, #sources a, #topics h3, #topics a, #editor-title { color:var(--gold); }
+#topics article, .source-grid article {
+  background:var(--panel); border:1px solid #284259; padding:18px; border-radius:10px; margin-bottom:12px;
+}
+.source-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr)); gap:10px; }
+#topics h3 { margin:10px 0; font-size:19px; }
+#topics p, .manual-note, .translation-status { white-space:pre-wrap; }
+.manual-note { color:#a5bacf; font-size:14px; }
+#topics .risk, #form-error { color:#ffb6ac; }
+#editor { width:min(680px,96vw); max-height:92dvh; padding:0; border:1px solid #476179; border-radius:14px; background:#091d31; }
+#editor::backdrop { background:#020914cc; }
+#edit-form { padding:0 18px; }
+#editor label { display:block; margin-bottom:12px; }
+#editor :is(input,select,textarea) { display:block; width:100%; margin-top:5px; font-size:16px; }
+#editor textarea { min-height:86px; resize:vertical; }
+#editor .bottom { position:sticky; bottom:0; background:#091d31; border-top:1px solid #34516a; padding:8px 0; }
+.bottom .tools, #form-error { margin:4px 0; }
+@media (max-width:600px) {
+  #views button { font-size:14px; }
+  .tools { gap:6px; }
+  .tools button, .tools select { padding:8px; }
+  #edit-form { padding:0 12px; }
+  #editor .bottom button { font-size:13px; }
+}
+#editor details, #topics details {
+  margin:12px 0; padding:12px; border:1px solid #34516a; border-radius:10px; min-width:0;
+}
+#editor summary, #topics summary { color:var(--gold); cursor:pointer; padding:5px 0; }
+#editor details[open] > summary { margin-bottom:12px; }
+.record { border-top:1px solid #34516a; padding-top:12px; margin:10px 0; }
+#topics .progress { color:#9cd7d3; }
+#topics textarea, #release-day {
+  background:#091d31; color:#e3edf7; border:1px solid #34516a; border-radius:8px;
+  padding:10px; max-width:100%; min-width:0; font-size:16px; box-sizing:border-box;
+}
+#topics textarea { width:100%; height:14rem; }
+@media (max-width:600px) {
+  #editor details, #topics details { padding:8px; }
+  #editor input { min-width:0; }
+  .release-filter { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .release-filter :is(select,input) { min-width:0; width:100%; font-size:14px; }
+}
+#views { grid-template-columns:repeat(4,minmax(0,1fr)); }
+#opportunities { color:#bfd0df; overflow-wrap:anywhere; }
+#opportunities h2,#opportunities h3 { color:#f1f5f9; }
+#opportunities article { background:var(--panel); border:1px solid #284259; border-radius:12px; padding:18px; margin-bottom:14px; }
+#opportunities p { font-size:14px; white-space:pre-wrap; }
+#opportunities .op-label,#opportunities summary,#opportunities a { color:var(--gold); }
+#opportunities .op-repeat { color:#a0d6d4; }
+#opportunities details { margin:12px 0; }
+#opportunities .tools button { overflow-wrap:anywhere; }
+#opportunities summary { cursor:pointer; }
+@media(max-width:600px) {
+  #views,#opportunities > .tools { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #opportunities select { min-width:0; }
+  #opportunities article { padding:12px; }
+}

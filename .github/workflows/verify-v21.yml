@@ -1,0 +1,37 @@
+name: V2.1 collector verification
+on:
+  pull_request:
+    branches: [main]
+    types: [synchronize, reopened]
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: >-
+      github.repository == 'HowardYM/ai-news-aggregator' &&
+      github.event.number == 4 &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.head_ref == 'codex/v2.1-release-candidate'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.14'
+      - name: Install pinned collector dependencies
+        run: |
+          python -m pip install --disable-pip-version-check --no-deps --only-binary=:all: -r requirements.txt
+          python -m pip check
+      - name: Offline safety and history controls
+        run: |
+          python -m unittest tests.test_collectors tests.test_feeds
+          chmod a-w public/data/news.json public/data
+      - name: Verify real HTTPS collection in temporary storage
+        run: python -u -m scripts.verify_v21
+      - name: Confirm tracked snapshot unchanged
+        if: always()
+        run: git diff --exit-code HEAD -- public/data/news.json sources.json

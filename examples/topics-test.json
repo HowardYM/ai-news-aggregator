@@ -1,0 +1,82 @@
+{
+  "version": 2,
+  "topics": [
+    {
+      "topic_id": "TEST-001",
+      "title": "仅供导入测试的虚构选题",
+      "category": "其他资讯",
+      "tags": [
+        "测试"
+      ],
+      "source_links": [
+        "https://example.org/test"
+      ],
+      "summary_zh": "",
+      "key_facts": "",
+      "business_model": "",
+      "china_insights": "",
+      "research_notes": "仅限隔离测试",
+      "risk_notes": "",
+      "score": null,
+      "status": "待研究",
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z",
+      "background": "",
+      "opinion": "",
+      "pending": "",
+      "copyright": "",
+      "confirmed": false,
+      "reviews": [
+        {
+          "link": "https://example.org/test",
+          "name": "虚构示例",
+          "type": "其他资料",
+          "author": "",
+          "published_on": "",
+          "checked_on": "",
+          "claims": [
+            {
+              "kind": "估算",
+              "fact": "仅供测试的数量",
+              "statement": "测试估算，不可引用"
+            }
+          ],
+          "status": "未核查",
+          "rights": "",
+          "notes": ""
+        }
+      ],
+      "production": "已定时",
+      "publications": [
+        {
+          "platform": "微信公众号",
+          "title": "",
+          "completed_on": "",
+          "scheduled_at": "2026-01-10T12:00:00+08:00",
+          "published_at": "",
+          "link": "",
+          "status": "已定时",
+          "reads": null,
+          "shares": null,
+          "followers": null,
+          "measured_on": "",
+          "notes": ""
+        },
+        {
+          "platform": "测试平台",
+          "title": "",
+          "completed_on": "",
+          "scheduled_at": "",
+          "published_at": "2026-01-09T08:00:00Z",
+          "link": "https://example.org/test-post",
+          "status": "已发表",
+          "reads": 0,
+          "shares": null,
+          "followers": null,
+          "measured_on": "",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}

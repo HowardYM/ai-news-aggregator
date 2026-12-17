@@ -187,3 +187,8 @@ pnpm-debug.log*
 __pycache__/
 *.pyc
 .venv/
+
+# Local research exports must stay private
+gzq-private-*.json
+/private-research/
+gzq-private-*.md
