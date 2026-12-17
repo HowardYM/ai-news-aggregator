@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T17:12:11.879966+00:00",
-  "total": 411,
-  "new_count": 28,
+  "updated_at": "2026-12-17T00:02:00.667267+00:00",
+  "total": 435,
+  "new_count": 24,
   "active_sources": 8,
   "total_sources": 8,
   "source_status": [
@@ -47,6 +47,222 @@
     }
   ],
   "items": [
+    {
+      "title": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p68#a261216p68",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T23:05:01+00:00",
+      "collected_at": "2026-12-17T00:01:59.507245+00:00"
+    },
+    {
+      "title": "Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API (Meta Newsroom)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p67#a261216p67",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T22:50:02+00:00",
+      "collected_at": "2026-12-17T00:01:59.507293+00:00"
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-16T22:01:11+00:00",
+      "collected_at": "2026-12-17T00:01:59.594270+00:00"
+    },
+    {
+      "title": "Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 (Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p66#a261216p66",
+      "source": "Techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-16T21:45:02+00:00",
+      "collected_at": "2026-12-17T00:01:59.507334+00:00"
+    },
+    {
+      "title": "Pirate library Anna's Archive says it is ceasing operations after losing access to its servers, data, and most donations in a suspected enforcement action (Alex Lekander/CyberInsider)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p65#a261216p65",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T21:25:01+00:00",
+      "collected_at": "2026-12-17T00:01:59.507373+00:00"
+    },
+    {
+      "title": "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet (Karissa Bell/Engadget)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p64#a261216p64",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T21:15:03+00:00",
+      "collected_at": "2026-12-17T00:01:59.507411+00:00"
+    },
+    {
+      "title": "Google's Gemini Live Duplex 1 ranks #1 on Artificial Analysis' Speech to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 at under half Duplex 1's price (@artificialanlys)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p63#a261216p63",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T21:00:57+00:00",
+      "collected_at": "2026-12-17T00:01:59.507447+00:00"
+    },
+    {
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-16T20:48:54+00:00",
+      "collected_at": "2026-12-17T00:01:59.594321+00:00"
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-16T20:40:00+00:00",
+      "collected_at": "2026-12-17T00:01:59.594362+00:00"
+    },
+    {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-16T20:38:07+00:00",
+      "collected_at": "2026-12-17T00:01:59.594398+00:00"
+    },
+    {
+      "title": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p62#a261216p62",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T20:35:02+00:00",
+      "collected_at": "2026-12-17T00:01:59.507485+00:00"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "title_zh": "",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "category": "模型更新",
+      "published": "2026-12-16T20:03:38+00:00",
+      "collected_at": "2026-12-17T00:01:58.782837+00:00"
+    },
+    {
+      "title": "Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year (Anna Tong/Forbes)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p61#a261216p61",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T19:45:01+00:00",
+      "collected_at": "2026-12-17T00:01:59.507521+00:00"
+    },
+    {
+      "title": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it (Claude)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p60#a261216p60",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T19:35:00+00:00",
+      "collected_at": "2026-12-17T00:01:59.507557+00:00"
+    },
+    {
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-16T19:13:34+00:00",
+      "collected_at": "2026-12-17T00:01:59.594435+00:00"
+    },
+    {
+      "title": "Apple is scaling back Vision Pro sales, with online pickup unavailable at 99% of US stores; retail staff: Apple seems set to sell it only until supplies run out (Mark Gurman/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p59#a261216p59",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T18:35:01+00:00",
+      "collected_at": "2026-12-17T00:01:59.507593+00:00"
+    },
+    {
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-16T18:30:00+00:00",
+      "collected_at": "2026-12-17T00:01:59.668336+00:00"
+    },
+    {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "title_zh": "",
+      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source": "The Verge",
+      "category": "产品应用",
+      "published": "2026-12-16T18:20:59+00:00",
+      "collected_at": "2026-12-17T00:01:59.668383+00:00"
+    },
+    {
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-16T18:00:00+00:00",
+      "collected_at": "2026-12-17T00:01:59.594475+00:00"
+    },
+    {
+      "title": "Speaker-designee Hakeem Jeffries releases an \"AI Bill of Rights\", laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress (Justin Papp/CNBC)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p58#a261216p58",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T17:45:01+00:00",
+      "collected_at": "2026-12-17T00:01:59.507652+00:00"
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch",
+      "category": "产品应用",
+      "published": "2026-12-16T17:39:53+00:00",
+      "collected_at": "2026-12-17T00:01:59.594512+00:00"
+    },
+    {
+      "title": "Physical Intelligence introduces π1, a robot foundation model pre-trained with robotic actions as a first-class modality alongside images, videos, and language (Physical Intelligence)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p57#a261216p57",
+      "source": "Techmeme",
+      "category": "模型更新",
+      "published": "2026-12-16T17:35:01+00:00",
+      "collected_at": "2026-12-17T00:01:59.507697+00:00"
+    },
+    {
+      "title": "Sources: some OpenAI executives have discussed making its IPO filing public as early as late February, setting up an IPO possibly in the spring (Valida Pau/The Information)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p56#a261216p56",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T17:20:03+00:00",
+      "collected_at": "2026-12-17T00:01:59.507734+00:00"
+    },
+    {
+      "title": "Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement personnel (Thomas Brewster/Forbes)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261216/p55#a261216p55",
+      "source": "Techmeme",
+      "category": "行业动态",
+      "published": "2026-12-16T17:15:00+00:00",
+      "collected_at": "2026-12-17T00:01:59.507769+00:00"
+    },
     {
       "title": "How the US Commerce Department's BIS became mired in dysfunction during the second Trump administration as it expedited Nvidia's requests while delaying others (Washington Post)",
       "title_zh": "",
