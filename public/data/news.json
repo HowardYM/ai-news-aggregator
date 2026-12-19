@@ -1,108 +1,160 @@
 {
-  "updated_at": "2026-12-19T17:00:48.715822+00:00",
-  "total": 755,
-  "new_count": 6,
+  "updated_at": "2026-12-19T21:14:59.748315+00:00",
+  "total": 759,
+  "new_count": 4,
   "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-19T17:00:42.685788+00:00",
-      "checked_at": "2026-12-19T17:00:42.685798+00:00",
+      "last_success": "2026-12-19T21:14:55.679843+00:00",
+      "checked_at": "2026-12-19T21:14:55.679853+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2026-12-19T17:00:45.888683+00:00",
-      "checked_at": "2026-12-19T17:00:45.888685+00:00",
+      "last_success": "2026-12-19T21:14:56.010376+00:00",
+      "checked_at": "2026-12-19T21:14:56.010378+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-19T17:00:46.018791+00:00",
-      "checked_at": "2026-12-19T17:00:46.018792+00:00",
+      "last_success": "2026-12-19T21:14:56.187034+00:00",
+      "checked_at": "2026-12-19T21:14:56.187038+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-19T17:00:46.231486+00:00",
-      "checked_at": "2026-12-19T17:00:46.231488+00:00",
+      "last_success": "2026-12-19T21:14:56.709932+00:00",
+      "checked_at": "2026-12-19T21:14:56.709934+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-19T17:00:46.520562+00:00",
-      "checked_at": "2026-12-19T17:00:46.520564+00:00",
+      "last_success": "2026-12-19T21:14:57.155611+00:00",
+      "checked_at": "2026-12-19T21:14:57.155613+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-19T17:00:46.615894+00:00",
-      "checked_at": "2026-12-19T17:00:46.615896+00:00",
+      "last_success": "2026-12-19T21:14:57.332360+00:00",
+      "checked_at": "2026-12-19T21:14:57.332362+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-19T17:00:46.681164+00:00",
-      "checked_at": "2026-12-19T17:00:46.681166+00:00",
+      "last_success": "2026-12-19T21:14:57.480899+00:00",
+      "checked_at": "2026-12-19T21:14:57.480901+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-19T17:00:47.301854+00:00",
-      "checked_at": "2026-12-19T17:00:47.301856+00:00",
+      "last_success": "2026-12-19T21:14:58.359971+00:00",
+      "checked_at": "2026-12-19T21:14:58.359975+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-19T17:00:47.393626+00:00",
-      "checked_at": "2026-12-19T17:00:47.393628+00:00",
+      "last_success": "2026-12-19T21:14:58.476511+00:00",
+      "checked_at": "2026-12-19T21:14:58.476513+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-19T17:00:47.506413+00:00",
-      "checked_at": "2026-12-19T17:00:47.506414+00:00",
+      "last_success": "2026-12-19T21:14:58.653402+00:00",
+      "checked_at": "2026-12-19T21:14:58.653404+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-19T17:00:48.444538+00:00",
-      "checked_at": "2026-12-19T17:00:48.444539+00:00",
+      "last_success": "2026-12-19T21:14:59.447076+00:00",
+      "checked_at": "2026-12-19T21:14:59.447078+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-19T17:00:48.715642+00:00",
-      "checked_at": "2026-12-19T17:00:48.715644+00:00",
+      "last_success": "2026-12-19T21:14:59.748095+00:00",
+      "checked_at": "2026-12-19T21:14:59.748097+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p14#a261219p14",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-19T21:00:50+00:00",
+      "published_raw": "Sat, 19 Dec 2026 16:00:50 -0500",
+      "collected_at": "2026-12-19T21:14:57.155024+00:00",
+      "timeline": "recent",
+      "title_hash": "bd82a0e1809d2a56a814db0cc466b0359a9080a32b2f2df3f9cf5507d051b50b"
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "category": "产品应用",
+      "published": "2026-12-19T20:43:28+00:00",
+      "published_raw": "Sat, 19 Dec 2026 20:43:28 +0000",
+      "collected_at": "2026-12-19T21:14:57.331509+00:00",
+      "timeline": "recent",
+      "title_hash": "d98b028f17c8d90010c261e6353389596fc802fc82b48c89b859a4b6c8f83f14"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "category": "产品应用",
+      "published": "2026-12-19T20:05:57+00:00",
+      "published_raw": "Sat, 19 Dec 2026 20:05:57 +0000",
+      "collected_at": "2026-12-19T21:14:57.331509+00:00",
+      "timeline": "recent",
+      "title_hash": "046f7080caaba7c5cdcc0257b52eedda5584b935b877825b12f5a41d1ba0260d"
+    },
+    {
+      "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p13#a261219p13",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-19T17:55:00+00:00",
+      "published_raw": "Sat, 19 Dec 2026 12:55:00 -0500",
+      "collected_at": "2026-12-19T21:14:57.155024+00:00",
+      "timeline": "recent",
+      "title_hash": "910966cf56a8cd01cc7254d00933834a0d1b41fe24435879baed881a2603b6b8"
+    },
     {
       "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
       "title_zh": "",
