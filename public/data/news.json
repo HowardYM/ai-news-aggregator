@@ -1,108 +1,238 @@
 {
-  "updated_at": "2026-12-19T05:07:19.182531+00:00",
-  "total": 724,
-  "new_count": 22,
-  "active_sources": 11,
+  "updated_at": "2026-12-19T11:59:54.566175+00:00",
+  "total": 749,
+  "new_count": 25,
+  "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-19T05:07:06.728677+00:00",
-      "checked_at": "2026-12-19T05:07:06.728680+00:00",
+      "last_success": "2026-12-19T11:59:52.235943+00:00",
+      "checked_at": "2026-12-19T11:59:52.235951+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2026-12-18T21:57:10.153623+00:00",
-      "checked_at": "2026-12-19T05:07:16.021603+00:00",
-      "status": "failed",
-      "count": 0
+      "last_success": "2026-12-19T11:59:52.344214+00:00",
+      "checked_at": "2026-12-19T11:59:52.344216+00:00",
+      "status": "success",
+      "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-19T05:07:16.160913+00:00",
-      "checked_at": "2026-12-19T05:07:16.160915+00:00",
+      "last_success": "2026-12-19T11:59:52.387214+00:00",
+      "checked_at": "2026-12-19T11:59:52.387216+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-19T05:07:16.351442+00:00",
-      "checked_at": "2026-12-19T05:07:16.351443+00:00",
+      "last_success": "2026-12-19T11:59:52.517923+00:00",
+      "checked_at": "2026-12-19T11:59:52.517925+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-19T05:07:16.562900+00:00",
-      "checked_at": "2026-12-19T05:07:16.562901+00:00",
+      "last_success": "2026-12-19T11:59:52.960251+00:00",
+      "checked_at": "2026-12-19T11:59:52.960252+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-19T05:07:16.699876+00:00",
-      "checked_at": "2026-12-19T05:07:16.699877+00:00",
+      "last_success": "2026-12-19T11:59:53.034967+00:00",
+      "checked_at": "2026-12-19T11:59:53.034968+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-19T05:07:16.829722+00:00",
-      "checked_at": "2026-12-19T05:07:16.829723+00:00",
+      "last_success": "2026-12-19T11:59:53.075788+00:00",
+      "checked_at": "2026-12-19T11:59:53.075790+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-19T05:07:17.465313+00:00",
-      "checked_at": "2026-12-19T05:07:17.465315+00:00",
+      "last_success": "2026-12-19T11:59:53.650278+00:00",
+      "checked_at": "2026-12-19T11:59:53.650281+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-19T05:07:17.571153+00:00",
-      "checked_at": "2026-12-19T05:07:17.571155+00:00",
+      "last_success": "2026-12-19T11:59:53.726631+00:00",
+      "checked_at": "2026-12-19T11:59:53.726633+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-19T05:07:17.733145+00:00",
-      "checked_at": "2026-12-19T05:07:17.733146+00:00",
+      "last_success": "2026-12-19T11:59:53.814055+00:00",
+      "checked_at": "2026-12-19T11:59:53.814057+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-19T05:07:18.824565+00:00",
-      "checked_at": "2026-12-19T05:07:18.824566+00:00",
+      "last_success": "2026-12-19T11:59:54.448105+00:00",
+      "checked_at": "2026-12-19T11:59:54.448106+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-19T05:07:19.182330+00:00",
-      "checked_at": "2026-12-19T05:07:19.182332+00:00",
+      "last_success": "2026-12-19T11:59:54.566007+00:00",
+      "checked_at": "2026-12-19T11:59:54.566009+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p9#a261219p9",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-19T10:35:01+00:00",
+      "published_raw": "Sat, 19 Dec 2026 05:35:01 -0500",
+      "collected_at": "2026-12-19T11:59:52.959782+00:00",
+      "timeline": "recent",
+      "title_hash": "3102515a688c2197267d872d8e1198cee07cf377e332f16e8e4528feb218a0a4"
+    },
+    {
+      "title": "CAN reimagines london terraced home through brazilian modernism and industrial metalwork",
+      "title_zh": "",
+      "link": "https://www.designboom.com/architecture/can-london-terraced-home-brazilian-modernism-industrial-metalwork-house-tropicalia/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-19T08:45:15+00:00",
+      "published_raw": "Sat, 19 Dec 2026 08:45:15 +0000",
+      "collected_at": "2026-12-19T11:59:54.447697+00:00",
+      "timeline": "recent",
+      "title_hash": "89d655bfb412b7fbde415d3764963e15df64c7a71204322dd92faca75e2761e7"
+    },
+    {
+      "title": "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (Rob Copeland/New York Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p8#a261219p8",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-19T07:35:02+00:00",
+      "published_raw": "Sat, 19 Dec 2026 02:35:02 -0500",
+      "collected_at": "2026-12-19T11:59:52.959782+00:00",
+      "timeline": "recent",
+      "title_hash": "d1f81cefbd661025c3fa0f2513ed331debfe02649d30599df3e3d726e1f1c25e"
+    },
+    {
+      "title": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p7#a261219p7",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-19T07:20:00+00:00",
+      "published_raw": "Sat, 19 Dec 2026 02:20:00 -0500",
+      "collected_at": "2026-12-19T11:59:52.959782+00:00",
+      "timeline": "recent",
+      "title_hash": "a26a1697a8ecdbeec0baddb751699626206fb7fb59a10c0985b06f2a645c6eee"
+    },
+    {
+      "title": "PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M (Josh Scott/BetaKit)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p6#a261219p6",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-19T07:05:00+00:00",
+      "published_raw": "Sat, 19 Dec 2026 02:05:00 -0500",
+      "collected_at": "2026-12-19T11:59:52.959782+00:00",
+      "timeline": "recent",
+      "title_hash": "5a6704b7d1b1203a786f11dea01fcd494443b322dc4348d8601e64695d02357f"
+    },
+    {
+      "title": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p5#a261219p5",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-19T06:50:01+00:00",
+      "published_raw": "Sat, 19 Dec 2026 01:50:01 -0500",
+      "collected_at": "2026-12-19T11:59:52.959782+00:00",
+      "timeline": "recent",
+      "title_hash": "95f3663ff1903eb84f47809fb1c478af7ff0d07d8bf47f96ce323cf68fc7e69b"
+    },
+    {
+      "title": "Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p4#a261219p4",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-19T06:35:02+00:00",
+      "published_raw": "Sat, 19 Dec 2026 01:35:02 -0500",
+      "collected_at": "2026-12-19T11:59:52.959782+00:00",
+      "timeline": "recent",
+      "title_hash": "a2abb07c0f7aa4da18b2f99c918fbeabebf448e93d9405d055ae9fc1ca291d0a"
+    },
+    {
+      "title": "Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy (Harriet Clarfelt/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p3#a261219p3",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-19T06:05:02+00:00",
+      "published_raw": "Sat, 19 Dec 2026 01:05:02 -0500",
+      "collected_at": "2026-12-19T11:59:52.959782+00:00",
+      "timeline": "recent",
+      "title_hash": "06e6246dc3f5b61efcf921c964a070bdb6d32b88d0fdd3212b3f0557e3107a2e"
+    },
+    {
+      "title": "Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November (Wall Street Journal)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p2#a261219p2",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-19T05:55:14+00:00",
+      "published_raw": "Sat, 19 Dec 2026 00:55:14 -0500",
+      "collected_at": "2026-12-19T11:59:52.959782+00:00",
+      "timeline": "recent",
+      "title_hash": "9bf61fc27d3f62b7ecaa21ed5ececcd062c416ef4a858633bd9c17277fe15958"
+    },
+    {
+      "title": "World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks (Lee Harris/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p1#a261219p1",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-19T05:50:00+00:00",
+      "published_raw": "Sat, 19 Dec 2026 00:50:00 -0500",
+      "collected_at": "2026-12-19T11:59:52.959782+00:00",
+      "timeline": "recent",
+      "title_hash": "b5ec9a31b66ddf4b02baad666966cb8164649806bde5ad51ee115396578d27db"
+    },
     {
       "title": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
       "title_zh": "",
@@ -648,6 +778,19 @@
       "collected_at": "2026-12-18T17:42:52.884078+00:00",
       "timeline": "recent",
       "title_hash": "9471ef45a90acefc4d7e59efa1e5f1224c7dfbbdd8fb28db93e78c35110f8978"
+    },
+    {
+      "title": "HeyGen Identity Vault",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/heygen",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-18T14:53:02+00:00",
+      "published_raw": "2026-12-18T06:53:02-08:00",
+      "collected_at": "2026-12-19T11:59:53.813481+00:00",
+      "timeline": "recent",
+      "title_hash": "964f9134d4538ff37d716563229f308bfa44bf6e4f949370f3f1d13dedc973f8"
     },
     {
       "title": "Filing: Anthropic's UK workers earned ~£1.2M on average in 2025, over double the 2024 figure, mostly from stock-based payments; UK headcount grew from 43 to 103 (Neil Callanan/Bloomberg)",
@@ -1547,6 +1690,19 @@
       "title_hash": "bf07bd7d437f3c3a6a9c4c0d78df62b3175bbbdeff5044bb368fe1219f5293e7"
     },
     {
+      "title": "Perplexity for Engineering",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/perplexity-ai",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-17T19:49:16+00:00",
+      "published_raw": "2026-12-17T11:49:16-08:00",
+      "collected_at": "2026-12-19T11:59:53.813481+00:00",
+      "timeline": "recent",
+      "title_hash": "9640d637cb163806d0acedef9c978115832248a041ce64bc306bc258454a925f"
+    },
+    {
       "title": "Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261217/p54#a261217p54",
@@ -1610,6 +1766,19 @@
       "collected_at": "2026-12-17T19:44:12.585476+00:00",
       "timeline": "recent",
       "title_hash": "2a12cafdd0a4bf200cdd2bab555949e1fe34c0ff45320b0deebe1abb0724676f"
+    },
+    {
+      "title": "stepinside",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/stepinside",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-17T19:22:40+00:00",
+      "published_raw": "2026-12-17T11:22:40-08:00",
+      "collected_at": "2026-12-19T11:59:53.813481+00:00",
+      "timeline": "recent",
+      "title_hash": "fa7961baa3b803346baf8366d34f0f6f1abb8ca8bd7f8985ab5aa556b9fa4fba"
     },
     {
       "title": "Snap by Brila",
@@ -1753,6 +1922,19 @@
       "collected_at": "2026-12-17T19:44:13.475054+00:00",
       "timeline": "recent",
       "title_hash": "84cb4c97f49d7c86e785784153f630e71ec809006a74b7fa02f0bf52419f21e0"
+    },
+    {
+      "title": "Muse Realtime Voice",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/meta-ai",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-17T18:09:01+00:00",
+      "published_raw": "2026-12-17T10:09:01-08:00",
+      "collected_at": "2026-12-19T11:59:53.813481+00:00",
+      "timeline": "recent",
+      "title_hash": "0c582c3dcee3e537cc480f073276ea098159ee2ede570649f7bf8a29217c227b"
     },
     {
       "title": "Meta’s Muse wants to be the voice of your app",
@@ -1909,6 +2091,19 @@
       "collected_at": "2026-12-17T19:44:12.186987+00:00",
       "timeline": "recent",
       "title_hash": "1fd57b324aea006af62a56f76d2f8362125da1bc2831767e61db831c1eb176bc"
+    },
+    {
+      "title": "Wring 2.0",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/wring",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-17T16:52:37+00:00",
+      "published_raw": "2026-12-17T08:52:37-08:00",
+      "collected_at": "2026-12-19T11:59:53.813481+00:00",
+      "timeline": "recent",
+      "title_hash": "d2257d033878faae42001869c29daa1512b31b80611b7de22da9990606f0d24a"
     },
     {
       "title": "Howard Lutnick deflects responsibility for the flow of Nvidia chips to China, instead blaming Scott Bessent, US trade rep Jamieson Greer, and agencies like DOD (Alan Rappeport/New York Times)",
@@ -2143,6 +2338,19 @@
       "collected_at": "2026-12-17T12:58:46.918149+00:00",
       "timeline": "recent",
       "title_hash": "d67e623c1b8db688d92cf11740859e50ec56b8dae21b6281b92a93d418909bb1"
+    },
+    {
+      "title": "ElevenLabs Voice Changer v2",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/elevenlabs",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-17T11:50:31+00:00",
+      "published_raw": "2026-12-17T03:50:31-08:00",
+      "collected_at": "2026-12-19T11:59:53.813481+00:00",
+      "timeline": "backfill",
+      "title_hash": "341d01d583f9d67c34ae19676413a15f6323bae39a56125451f33b635b7b1ed5"
     },
     {
       "title": "the decadent art of reclining and the furniture that encourages it",
@@ -3204,6 +3412,19 @@
       "title_hash": "6631bdab7dbca08c5c9c253c69a40d02f0749a1ad04af54a63a5dd84ff985533"
     },
     {
+      "title": "Agentrail",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/agentrail-2",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-16T14:07:16+00:00",
+      "published_raw": "2026-12-16T06:07:16-08:00",
+      "collected_at": "2026-12-19T11:59:53.813481+00:00",
+      "timeline": "backfill",
+      "title_hash": "2d9f424c46b2cdaa3514b87b090eb69ec9bf4d650dca75d9ed44570671091cb4"
+    },
+    {
       "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
       "title_zh": "",
       "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
@@ -3763,6 +3984,19 @@
       "category": "产品应用",
       "published": "2026-12-15T19:48:51+00:00",
       "collected_at": "2026-12-16T05:55:41.982083+00:00"
+    },
+    {
+      "title": "polystatus.dev",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/polylane",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-15T19:34:56+00:00",
+      "published_raw": "2026-12-15T11:34:56-08:00",
+      "collected_at": "2026-12-19T11:59:53.813481+00:00",
+      "timeline": "backfill",
+      "title_hash": "4be6647c854a91ccf04709b498fceb99d9947ee5b67ade0ae2395f5d684a94a2"
     },
     {
       "title": "AI is getting smarter — and better at hiding what it’s up to",
@@ -4520,6 +4754,19 @@
       "category": "芯片算力",
       "published": "2026-12-14T12:45:02+00:00",
       "collected_at": "2026-12-14T13:59:11.263088+00:00"
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/deepseek",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-14T12:34:12+00:00",
+      "published_raw": "2026-12-14T04:34:12-08:00",
+      "collected_at": "2026-12-19T11:59:53.813481+00:00",
+      "timeline": "backfill",
+      "title_hash": "34511351b0320ab94e5b02d5ceb0d18e24c62d8eb3e46139a2c916188bf10a4e"
     },
     {
       "title": "Unsealed court docs detail Meta's Project Vellum, an industrial-scale operation to buy physical books, cut off their spines, and scan the text to train its AI (Hassan Ali Kanu/Politico)",
@@ -5711,6 +5958,19 @@
       "collected_at": "2026-12-11T02:36:37.537569+00:00"
     },
     {
+      "title": "NeedleVox",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/needlevox",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-10T21:29:44+00:00",
+      "published_raw": "2026-12-10T13:29:44-08:00",
+      "collected_at": "2026-12-19T11:59:53.813481+00:00",
+      "timeline": "backfill",
+      "title_hash": "2b85a40b997fb6e09798970e51ec4ac616d7f8290ef612c15862bc658cfa5f8f"
+    },
+    {
       "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
       "title_zh": "",
       "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
@@ -6027,6 +6287,19 @@
       "category": "模型更新",
       "published": "2026-12-10T12:00:00+00:00",
       "collected_at": "2026-12-11T02:36:33.250053+00:00"
+    },
+    {
+      "title": "Ginnel",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/ginnel",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-10T09:42:49+00:00",
+      "published_raw": "2026-12-10T01:42:49-08:00",
+      "collected_at": "2026-12-19T11:59:53.813481+00:00",
+      "timeline": "backfill",
+      "title_hash": "761f2370c5ebf28ba21f93406a0e79495295904296dfd45f8602d39071e91259"
     },
     {
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -6732,6 +7005,19 @@
       "collected_at": "2026-12-10T04:48:33.970764+00:00"
     },
     {
+      "title": "ABBYY FineParser",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/abbyy-fineparser",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-08T17:52:40+00:00",
+      "published_raw": "2026-12-08T09:52:40-08:00",
+      "collected_at": "2026-12-19T11:59:53.813481+00:00",
+      "timeline": "backfill",
+      "title_hash": "e938844d9c105a85827c9ed1bfc60783e85a2294ec40b1c03e3a0d643568dbdb"
+    },
+    {
       "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
       "title_zh": "",
       "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
@@ -6808,6 +7094,19 @@
       "collected_at": "2026-12-10T04:48:39.063130+00:00"
     },
     {
+      "title": "Once UI 3.x",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/once-ui-for-figma",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-07T22:52:51+00:00",
+      "published_raw": "2026-12-07T14:52:51-08:00",
+      "collected_at": "2026-12-19T11:59:53.813481+00:00",
+      "timeline": "backfill",
+      "title_hash": "a9d0c26194b356bbe32ded10590514bf09c49df3ade0459063240428526c723e"
+    },
+    {
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
       "title_zh": "",
       "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
@@ -6828,6 +7127,19 @@
       "collected_at": "2026-12-17T05:40:00.991801+00:00",
       "timeline": "backfill",
       "title_hash": "0fe060b2a2f96aeaa20d45c4a9e0eb89115abe91535a3aa707d83a38d2f15e74"
+    },
+    {
+      "title": "Helix GTM",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/helix-gtm",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-07T16:16:25+00:00",
+      "published_raw": "2026-12-07T08:16:25-08:00",
+      "collected_at": "2026-12-19T11:59:53.813481+00:00",
+      "timeline": "backfill",
+      "title_hash": "38afd5e2fa7ee66d63739e930eb700a48a42d195d8794778dc83768e905ca3ac"
     },
     {
       "title": "LayerPx",
@@ -7500,6 +7812,19 @@
       "category": "模型更新",
       "published": "2026-11-05T17:05:16+00:00",
       "collected_at": "2026-12-10T05:03:05.140538+00:00"
+    },
+    {
+      "title": "Botato",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/botato-2",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-11-04T06:57:55+00:00",
+      "published_raw": "2026-11-03T22:57:55-08:00",
+      "collected_at": "2026-12-19T11:59:53.813481+00:00",
+      "timeline": "backfill",
+      "title_hash": "cd9827ad6fc4fe4f835593a34485113c5968a14b48eef27f72599e06314acdeb"
     },
     {
       "title": "Elon Is Doing It Again: SpaceX Will Be The World’s Biggest AI Cloud",
