@@ -1,108 +1,186 @@
 {
-  "updated_at": "2026-12-19T11:59:54.566175+00:00",
-  "total": 749,
-  "new_count": 25,
+  "updated_at": "2026-12-19T17:00:48.715822+00:00",
+  "total": 755,
+  "new_count": 6,
   "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-19T11:59:52.235943+00:00",
-      "checked_at": "2026-12-19T11:59:52.235951+00:00",
+      "last_success": "2026-12-19T17:00:42.685788+00:00",
+      "checked_at": "2026-12-19T17:00:42.685798+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2026-12-19T11:59:52.344214+00:00",
-      "checked_at": "2026-12-19T11:59:52.344216+00:00",
+      "last_success": "2026-12-19T17:00:45.888683+00:00",
+      "checked_at": "2026-12-19T17:00:45.888685+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-19T11:59:52.387214+00:00",
-      "checked_at": "2026-12-19T11:59:52.387216+00:00",
+      "last_success": "2026-12-19T17:00:46.018791+00:00",
+      "checked_at": "2026-12-19T17:00:46.018792+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-19T11:59:52.517923+00:00",
-      "checked_at": "2026-12-19T11:59:52.517925+00:00",
+      "last_success": "2026-12-19T17:00:46.231486+00:00",
+      "checked_at": "2026-12-19T17:00:46.231488+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-19T11:59:52.960251+00:00",
-      "checked_at": "2026-12-19T11:59:52.960252+00:00",
+      "last_success": "2026-12-19T17:00:46.520562+00:00",
+      "checked_at": "2026-12-19T17:00:46.520564+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-19T11:59:53.034967+00:00",
-      "checked_at": "2026-12-19T11:59:53.034968+00:00",
+      "last_success": "2026-12-19T17:00:46.615894+00:00",
+      "checked_at": "2026-12-19T17:00:46.615896+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-19T11:59:53.075788+00:00",
-      "checked_at": "2026-12-19T11:59:53.075790+00:00",
+      "last_success": "2026-12-19T17:00:46.681164+00:00",
+      "checked_at": "2026-12-19T17:00:46.681166+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-19T11:59:53.650278+00:00",
-      "checked_at": "2026-12-19T11:59:53.650281+00:00",
+      "last_success": "2026-12-19T17:00:47.301854+00:00",
+      "checked_at": "2026-12-19T17:00:47.301856+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-19T11:59:53.726631+00:00",
-      "checked_at": "2026-12-19T11:59:53.726633+00:00",
+      "last_success": "2026-12-19T17:00:47.393626+00:00",
+      "checked_at": "2026-12-19T17:00:47.393628+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-19T11:59:53.814055+00:00",
-      "checked_at": "2026-12-19T11:59:53.814057+00:00",
+      "last_success": "2026-12-19T17:00:47.506413+00:00",
+      "checked_at": "2026-12-19T17:00:47.506414+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-19T11:59:54.448105+00:00",
-      "checked_at": "2026-12-19T11:59:54.448106+00:00",
+      "last_success": "2026-12-19T17:00:48.444538+00:00",
+      "checked_at": "2026-12-19T17:00:48.444539+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-19T11:59:54.566007+00:00",
-      "checked_at": "2026-12-19T11:59:54.566009+00:00",
+      "last_success": "2026-12-19T17:00:48.715642+00:00",
+      "checked_at": "2026-12-19T17:00:48.715644+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p12#a261219p12",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-19T16:20:01+00:00",
+      "published_raw": "Sat, 19 Dec 2026 11:20:01 -0500",
+      "collected_at": "2026-12-19T17:00:46.520100+00:00",
+      "timeline": "recent",
+      "title_hash": "c2a636590f3e1266dec788930e75d020bfa342f6557b8f5ccdbb55f481f80d28"
+    },
+    {
+      "title": "Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p11#a261219p11",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-19T15:40:02+00:00",
+      "published_raw": "Sat, 19 Dec 2026 10:40:02 -0500",
+      "collected_at": "2026-12-19T17:00:46.520100+00:00",
+      "timeline": "recent",
+      "title_hash": "525573cbf92f29cb5999deea951cf72c72a5b2fd3519da31db5f50546db756f0"
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "title_zh": "",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "source_id": "verge",
+      "category": "产品应用",
+      "published": "2026-12-19T15:00:00+00:00",
+      "published_raw": "2026-12-19T10:00:00-05:00",
+      "collected_at": "2026-12-19T17:00:46.680810+00:00",
+      "timeline": "recent",
+      "title_hash": "adcf721b90905c737df9cef5000cdb423c2773af1db953e6e1ac0566f50c0968"
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "title_zh": "",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "source_id": "verge",
+      "category": "产品应用",
+      "published": "2026-12-19T14:00:00+00:00",
+      "published_raw": "2026-12-19T09:00:00-05:00",
+      "collected_at": "2026-12-19T17:00:46.680810+00:00",
+      "timeline": "recent",
+      "title_hash": "182448da4cc1cb31263506655717f4e9d4dc63c9f08ab5b11bb3112ec174a117"
+    },
+    {
+      "title": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p10#a261219p10",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-19T13:35:02+00:00",
+      "published_raw": "Sat, 19 Dec 2026 08:35:02 -0500",
+      "collected_at": "2026-12-19T17:00:46.520100+00:00",
+      "timeline": "recent",
+      "title_hash": "5f9ad1f04cdf08940055a6e20453910f5464eced7dbe14416e57b69b7cb2b225"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "title_zh": "",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
+      "source_id": "verge",
+      "category": "产品应用",
+      "published": "2026-12-19T13:00:00+00:00",
+      "published_raw": "2026-12-19T08:00:00-05:00",
+      "collected_at": "2026-12-19T17:00:46.680810+00:00",
+      "timeline": "recent",
+      "title_hash": "88a915fe59bd856a28bfe47a0c60530045bf935505062035697a7855cff9a5a0"
+    },
     {
       "title": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
       "title_zh": "",
