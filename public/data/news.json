@@ -1,108 +1,173 @@
 {
-  "updated_at": "2026-12-20T12:09:45.681338+00:00",
-  "total": 792,
-  "new_count": 30,
+  "updated_at": "2026-12-20T17:18:34.157517+00:00",
+  "total": 797,
+  "new_count": 5,
   "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-20T12:09:42.526656+00:00",
-      "checked_at": "2026-12-20T12:09:42.526666+00:00",
+      "last_success": "2026-12-20T17:18:31.149108+00:00",
+      "checked_at": "2026-12-20T17:18:31.149113+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2026-12-20T12:09:42.767916+00:00",
-      "checked_at": "2026-12-20T12:09:42.767918+00:00",
+      "last_success": "2026-12-20T17:18:31.296570+00:00",
+      "checked_at": "2026-12-20T17:18:31.296572+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-20T12:09:42.832401+00:00",
-      "checked_at": "2026-12-20T12:09:42.832403+00:00",
+      "last_success": "2026-12-20T17:18:31.385343+00:00",
+      "checked_at": "2026-12-20T17:18:31.385345+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-20T12:09:43.081291+00:00",
-      "checked_at": "2026-12-20T12:09:43.081293+00:00",
+      "last_success": "2026-12-20T17:18:31.652519+00:00",
+      "checked_at": "2026-12-20T17:18:31.652521+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-20T12:09:43.626858+00:00",
-      "checked_at": "2026-12-20T12:09:43.626860+00:00",
+      "last_success": "2026-12-20T17:18:32.099944+00:00",
+      "checked_at": "2026-12-20T17:18:32.099946+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-20T12:09:43.709589+00:00",
-      "checked_at": "2026-12-20T12:09:43.709592+00:00",
+      "last_success": "2026-12-20T17:18:32.207257+00:00",
+      "checked_at": "2026-12-20T17:18:32.207259+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-20T12:09:43.789446+00:00",
-      "checked_at": "2026-12-20T12:09:43.789448+00:00",
+      "last_success": "2026-12-20T17:18:32.293776+00:00",
+      "checked_at": "2026-12-20T17:18:32.293778+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-20T12:09:44.556819+00:00",
-      "checked_at": "2026-12-20T12:09:44.556822+00:00",
+      "last_success": "2026-12-20T17:18:32.997451+00:00",
+      "checked_at": "2026-12-20T17:18:32.997454+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-20T12:09:44.640436+00:00",
-      "checked_at": "2026-12-20T12:09:44.640438+00:00",
+      "last_success": "2026-12-20T17:18:33.092384+00:00",
+      "checked_at": "2026-12-20T17:18:33.092385+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-20T12:09:44.774350+00:00",
-      "checked_at": "2026-12-20T12:09:44.774352+00:00",
+      "last_success": "2026-12-20T17:18:33.235488+00:00",
+      "checked_at": "2026-12-20T17:18:33.235489+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-20T12:09:45.511563+00:00",
-      "checked_at": "2026-12-20T12:09:45.511565+00:00",
+      "last_success": "2026-12-20T17:18:33.946246+00:00",
+      "checked_at": "2026-12-20T17:18:33.946248+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-20T12:09:45.681079+00:00",
-      "checked_at": "2026-12-20T12:09:45.681081+00:00",
+      "last_success": "2026-12-20T17:18:34.157307+00:00",
+      "checked_at": "2026-12-20T17:18:34.157308+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261220/p13#a261220p13",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-20T17:01:19+00:00",
+      "published_raw": "Sun, 20 Dec 2026 12:01:19 -0500",
+      "collected_at": "2026-12-20T17:18:32.099400+00:00",
+      "timeline": "recent",
+      "title_hash": "59034ed965db3625efe888a9c6cef49d88c596d5233d8a3415b43c15ad83df49"
+    },
+    {
+      "title": "Quest Diagnostics says a breach found in October exposed ~2.45M people's data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs (Lawrence Abrams/BleepingComputer)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261220/p12#a261220p12",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-20T16:40:01+00:00",
+      "published_raw": "Sun, 20 Dec 2026 11:40:01 -0500",
+      "collected_at": "2026-12-20T17:18:32.099400+00:00",
+      "timeline": "recent",
+      "title_hash": "7e30b6134fa73b53c0709cfcdfb0c729a498c733be38d5d72bd7553aab36666b"
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "category": "产品应用",
+      "published": "2026-12-20T16:10:00+00:00",
+      "published_raw": "Sun, 20 Dec 2026 16:10:00 +0000",
+      "collected_at": "2026-12-20T17:18:32.206490+00:00",
+      "timeline": "recent",
+      "title_hash": "929d16c33356acdc08687144679cb03fc85e5d4c8c6ca3cbba969ddfe7e45211"
+    },
+    {
+      "title": "marie chemorin on gelatin, food rituals and the beauty of the ephemeral",
+      "title_zh": "",
+      "link": "https://www.designboom.com/art/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-20T15:15:12+00:00",
+      "published_raw": "Sun, 20 Dec 2026 15:15:12 +0000",
+      "collected_at": "2026-12-20T17:18:33.945799+00:00",
+      "timeline": "recent",
+      "title_hash": "dc639058a339277766cb707e6aa6b05fc2059eb9c99005d22cc5f93275b1fbda"
+    },
+    {
+      "title": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261220/p11#a261220p11",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-20T15:01:06+00:00",
+      "published_raw": "Sun, 20 Dec 2026 10:01:06 -0500",
+      "collected_at": "2026-12-20T17:18:32.099400+00:00",
+      "timeline": "recent",
+      "title_hash": "446244daf031c00f532365776b8357e9afa6eebb799515169e7ee9fbf2039113"
+    },
     {
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "title_zh": "",
