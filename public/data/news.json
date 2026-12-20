@@ -1,108 +1,147 @@
 {
-  "updated_at": "2026-12-19T21:14:59.748315+00:00",
-  "total": 759,
-  "new_count": 4,
+  "updated_at": "2026-12-20T04:56:17.660179+00:00",
+  "total": 762,
+  "new_count": 3,
   "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-19T21:14:55.679843+00:00",
-      "checked_at": "2026-12-19T21:14:55.679853+00:00",
+      "last_success": "2026-12-20T04:56:14.619565+00:00",
+      "checked_at": "2026-12-20T04:56:14.619576+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2026-12-19T21:14:56.010376+00:00",
-      "checked_at": "2026-12-19T21:14:56.010378+00:00",
+      "last_success": "2026-12-20T04:56:14.810110+00:00",
+      "checked_at": "2026-12-20T04:56:14.810112+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-19T21:14:56.187034+00:00",
-      "checked_at": "2026-12-19T21:14:56.187038+00:00",
+      "last_success": "2026-12-20T04:56:14.948579+00:00",
+      "checked_at": "2026-12-20T04:56:14.948580+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-19T21:14:56.709932+00:00",
-      "checked_at": "2026-12-19T21:14:56.709934+00:00",
+      "last_success": "2026-12-20T04:56:15.170821+00:00",
+      "checked_at": "2026-12-20T04:56:15.170824+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-19T21:14:57.155611+00:00",
-      "checked_at": "2026-12-19T21:14:57.155613+00:00",
+      "last_success": "2026-12-20T04:56:15.464559+00:00",
+      "checked_at": "2026-12-20T04:56:15.464560+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-19T21:14:57.332360+00:00",
-      "checked_at": "2026-12-19T21:14:57.332362+00:00",
+      "last_success": "2026-12-20T04:56:15.563007+00:00",
+      "checked_at": "2026-12-20T04:56:15.563008+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-19T21:14:57.480899+00:00",
-      "checked_at": "2026-12-19T21:14:57.480901+00:00",
+      "last_success": "2026-12-20T04:56:15.629569+00:00",
+      "checked_at": "2026-12-20T04:56:15.629573+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-19T21:14:58.359971+00:00",
-      "checked_at": "2026-12-19T21:14:58.359975+00:00",
+      "last_success": "2026-12-20T04:56:16.311503+00:00",
+      "checked_at": "2026-12-20T04:56:16.311505+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-19T21:14:58.476511+00:00",
-      "checked_at": "2026-12-19T21:14:58.476513+00:00",
+      "last_success": "2026-12-20T04:56:16.407669+00:00",
+      "checked_at": "2026-12-20T04:56:16.407670+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-19T21:14:58.653402+00:00",
-      "checked_at": "2026-12-19T21:14:58.653404+00:00",
+      "last_success": "2026-12-20T04:56:16.521572+00:00",
+      "checked_at": "2026-12-20T04:56:16.521573+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-19T21:14:59.447076+00:00",
-      "checked_at": "2026-12-19T21:14:59.447078+00:00",
+      "last_success": "2026-12-20T04:56:17.466133+00:00",
+      "checked_at": "2026-12-20T04:56:17.466135+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-19T21:14:59.748095+00:00",
-      "checked_at": "2026-12-19T21:14:59.748097+00:00",
+      "last_success": "2026-12-20T04:56:17.660027+00:00",
+      "checked_at": "2026-12-20T04:56:17.660029+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "At six universities in India, IT hiring of graduates has dropped sharply in 2026's recruitment cycle, by an estimated ~15% at three and as high as 50% at one (Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p17#a261219p17",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-20T03:20:00+00:00",
+      "published_raw": "Sat, 19 Dec 2026 22:20:00 -0500",
+      "collected_at": "2026-12-20T04:56:15.464087+00:00",
+      "timeline": "recent",
+      "title_hash": "720b67f68def1aa4d195c0f1e9f3fbdea0584509ac37c7af53f32531195c77b4"
+    },
+    {
+      "title": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p16#a261219p16",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-20T00:20:00+00:00",
+      "published_raw": "Sat, 19 Dec 2026 19:20:00 -0500",
+      "collected_at": "2026-12-20T04:56:15.464087+00:00",
+      "timeline": "recent",
+      "title_hash": "f6db262febf24de98e6c90e2b1a43878551b64b8132cf357afb3ae1a0d0e4e0e"
+    },
+    {
+      "title": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261219/p15#a261219p15",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-20T00:00:14+00:00",
+      "published_raw": "Sat, 19 Dec 2026 19:00:14 -0500",
+      "collected_at": "2026-12-20T04:56:15.464087+00:00",
+      "timeline": "recent",
+      "title_hash": "d19cc99e6196423311d9e9a63db23a4e6073e656dc4d57ff460576f81c065e59"
+    },
     {
       "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
       "title_zh": "",
