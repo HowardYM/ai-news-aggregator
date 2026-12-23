@@ -1,108 +1,303 @@
 {
-  "updated_at": "2026-12-23T13:44:23.575166+00:00",
-  "total": 1042,
-  "new_count": 41,
+  "updated_at": "2026-12-23T20:39:52.307039+00:00",
+  "total": 1063,
+  "new_count": 21,
   "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-23T13:44:11.244843+00:00",
-      "checked_at": "2026-12-23T13:44:11.244847+00:00",
+      "last_success": "2026-12-23T20:39:45.894158+00:00",
+      "checked_at": "2026-12-23T20:39:45.894161+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2026-12-23T13:44:20.434577+00:00",
-      "checked_at": "2026-12-23T13:44:20.434580+00:00",
+      "last_success": "2026-12-23T20:39:49.032915+00:00",
+      "checked_at": "2026-12-23T20:39:49.032917+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-23T13:44:20.552446+00:00",
-      "checked_at": "2026-12-23T13:44:20.552448+00:00",
+      "last_success": "2026-12-23T20:39:49.138079+00:00",
+      "checked_at": "2026-12-23T20:39:49.138080+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-23T13:44:20.768329+00:00",
-      "checked_at": "2026-12-23T13:44:20.768331+00:00",
+      "last_success": "2026-12-23T20:39:49.354896+00:00",
+      "checked_at": "2026-12-23T20:39:49.354897+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-23T13:44:21.048003+00:00",
-      "checked_at": "2026-12-23T13:44:21.048006+00:00",
+      "last_success": "2026-12-23T20:39:49.640212+00:00",
+      "checked_at": "2026-12-23T20:39:49.640213+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-23T13:44:21.191370+00:00",
-      "checked_at": "2026-12-23T13:44:21.191372+00:00",
+      "last_success": "2026-12-23T20:39:49.762526+00:00",
+      "checked_at": "2026-12-23T20:39:49.762527+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-23T13:44:21.291219+00:00",
-      "checked_at": "2026-12-23T13:44:21.291221+00:00",
+      "last_success": "2026-12-23T20:39:49.887869+00:00",
+      "checked_at": "2026-12-23T20:39:49.887871+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-23T13:44:22.067278+00:00",
-      "checked_at": "2026-12-23T13:44:22.067280+00:00",
+      "last_success": "2026-12-23T20:39:50.516282+00:00",
+      "checked_at": "2026-12-23T20:39:50.516284+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-23T13:44:22.170367+00:00",
-      "checked_at": "2026-12-23T13:44:22.170369+00:00",
+      "last_success": "2026-12-23T20:39:50.628059+00:00",
+      "checked_at": "2026-12-23T20:39:50.628061+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-23T13:44:22.333773+00:00",
-      "checked_at": "2026-12-23T13:44:22.333775+00:00",
+      "last_success": "2026-12-23T20:39:50.778907+00:00",
+      "checked_at": "2026-12-23T20:39:50.778908+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-23T13:44:23.296743+00:00",
-      "checked_at": "2026-12-23T13:44:23.296745+00:00",
+      "last_success": "2026-12-23T20:39:51.885673+00:00",
+      "checked_at": "2026-12-23T20:39:51.885675+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-23T13:44:23.574844+00:00",
-      "checked_at": "2026-12-23T13:44:23.574846+00:00",
+      "last_success": "2026-12-23T20:39:52.306822+00:00",
+      "checked_at": "2026-12-23T20:39:52.306823+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p29#a261223p29",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T19:25:01+00:00",
+      "published_raw": "Wed, 23 Dec 2026 14:25:01 -0500",
+      "collected_at": "2026-12-23T20:39:49.639865+00:00",
+      "timeline": "recent",
+      "title_hash": "0eb42b65e3e5bb044e0ddd76fd6e107ea4bfadf892db9f0c04728e1d05ba23d4"
+    },
+    {
+      "title": "Sources: DAZN, valued at £16B in August, is exploring options including a sale, a merger, or an IPO; source: DAZN and Disney are in commercial partnership talks (Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p28#a261223p28",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T18:55:01+00:00",
+      "published_raw": "Wed, 23 Dec 2026 13:55:01 -0500",
+      "collected_at": "2026-12-23T20:39:49.639865+00:00",
+      "timeline": "recent",
+      "title_hash": "ac58e64b91083019a44110582483c46e6d78835b01eefbcb8d043c40c43ae7a7"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "category": "产品应用",
+      "published": "2026-12-23T18:51:10+00:00",
+      "published_raw": "Wed, 23 Dec 2026 18:51:10 +0000",
+      "collected_at": "2026-12-23T20:39:49.762065+00:00",
+      "timeline": "recent",
+      "title_hash": "566d9c476fcccc6fe4912ab90c50aec8271b8cdbb7dbdac647e20ec43eea3d38"
+    },
+    {
+      "title": "SpaceX says it found extensive unauthorized drone use on Starlink in Ukraine, much of it via retail units rather than military terminals allowed by its contract (Akash Sriram/Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p27#a261223p27",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T17:25:01+00:00",
+      "published_raw": "Wed, 23 Dec 2026 12:25:01 -0500",
+      "collected_at": "2026-12-23T20:39:49.639865+00:00",
+      "timeline": "recent",
+      "title_hash": "4d08aad8fff94633bdffe8e11b5ed9b2006078828be9342c02eba96d4b0fddd9"
+    },
+    {
+      "title": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p26#a261223p26",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T17:05:13+00:00",
+      "published_raw": "Wed, 23 Dec 2026 12:05:13 -0500",
+      "collected_at": "2026-12-23T20:39:49.639865+00:00",
+      "timeline": "recent",
+      "title_hash": "d16f1b04143b5a81d77db265bcf94d5faf5d01e1202a64e1766211f8cafdbe3a"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "category": "产品应用",
+      "published": "2026-12-23T16:43:29+00:00",
+      "published_raw": "Wed, 23 Dec 2026 16:43:29 +0000",
+      "collected_at": "2026-12-23T20:39:49.762065+00:00",
+      "timeline": "recent",
+      "title_hash": "b628a3fcd5a58eef3780a241ac6153c170d17accd1ef6dd0d399aca86d2493ad"
+    },
+    {
+      "title": "METR's alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment (Buck Shlegeris/Redwood Research)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p25#a261223p25",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T16:40:01+00:00",
+      "published_raw": "Wed, 23 Dec 2026 11:40:01 -0500",
+      "collected_at": "2026-12-23T20:39:49.639865+00:00",
+      "timeline": "recent",
+      "title_hash": "90a6265aa1341a598d494b0798bf64303abd6215041cb1f7cdc33e6125158527"
+    },
+    {
+      "title": "METR: Anthropic's AI agent \"ensembles\" use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect (Jeremy Kahn/Fortune)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p24#a261223p24",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T16:35:01+00:00",
+      "published_raw": "Wed, 23 Dec 2026 11:35:01 -0500",
+      "collected_at": "2026-12-23T20:39:49.639865+00:00",
+      "timeline": "recent",
+      "title_hash": "b1a372d76a4f50aeab6a3f7ee524917a59e996f88a00c46e610abeb882f44bdc"
+    },
+    {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge",
+      "source_id": "verge",
+      "category": "产品应用",
+      "published": "2026-12-23T16:07:21+00:00",
+      "published_raw": "2026-12-23T11:07:21-05:00",
+      "collected_at": "2026-12-23T20:39:49.887587+00:00",
+      "timeline": "recent",
+      "title_hash": "432a27e402d9b04002f871db3e59d674e7ec1d74aff50bb8d48d0ad98834751f"
+    },
+    {
+      "title": "Hugging Face CEO Clément Delangue, Mozilla, and other open-source AI advocates are organizing to educate Congress and counter frontier AI labs' lobbying efforts (J.D. Capelouto/Semafor)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p23#a261223p23",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T15:46:09+00:00",
+      "published_raw": "Wed, 23 Dec 2026 10:46:09 -0500",
+      "collected_at": "2026-12-23T20:39:49.639865+00:00",
+      "timeline": "recent",
+      "title_hash": "c65a3175b2e539b9b227d05acb5ba45e536bba26e3b3edf7a9070d75f1e31abb"
+    },
+    {
+      "title": "Claude is refusing to do a ton of math now",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge",
+      "source_id": "verge",
+      "category": "产品应用",
+      "published": "2026-12-23T15:13:22+00:00",
+      "published_raw": "2026-12-23T10:13:22-05:00",
+      "collected_at": "2026-12-23T20:39:49.887587+00:00",
+      "timeline": "recent",
+      "title_hash": "782cc6b238fa02f294847c29aa92ac7d3fda3d4b22ca4b173b35bf5b2de48910"
+    },
+    {
+      "title": "Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p22#a261223p22",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T14:50:00+00:00",
+      "published_raw": "Wed, 23 Dec 2026 09:50:00 -0500",
+      "collected_at": "2026-12-23T20:39:49.639865+00:00",
+      "timeline": "recent",
+      "title_hash": "68146ea9ce4ba15707cbfa0367967b5044d30146045e9b23298e605d2b20400d"
+    },
+    {
+      "title": "Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data (SemiAnalysis)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p21#a261223p21",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-23T14:35:01+00:00",
+      "published_raw": "Wed, 23 Dec 2026 09:35:01 -0500",
+      "collected_at": "2026-12-23T20:39:49.639865+00:00",
+      "timeline": "recent",
+      "title_hash": "e8b23f0f6bf9de22cd738581cdd196e093ecbd2f543df9278e74dc05ddaeef69"
+    },
+    {
+      "title": "Friend’s AI pendant is now $999 per month",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source": "The Verge",
+      "source_id": "verge",
+      "category": "产品应用",
+      "published": "2026-12-23T14:03:21+00:00",
+      "published_raw": "2026-12-23T09:03:21-05:00",
+      "collected_at": "2026-12-23T20:39:49.887587+00:00",
+      "timeline": "recent",
+      "title_hash": "ce1c7134b9eca29b79b040c8ab90b88501b4394dadf0bca76e49f3b45f572689"
+    },
+    {
+      "title": "Congress Is Sleepwalking Into War With China",
+      "title_zh": "",
+      "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+      "source": "SemiAnalysis",
+      "source_id": "semianalysis",
+      "category": "芯片算力",
+      "published": "2026-12-23T14:03:11+00:00",
+      "published_raw": "Wed, 23 Dec 2026 14:03:11 GMT",
+      "collected_at": "2026-12-23T20:39:50.515540+00:00",
+      "timeline": "recent",
+      "title_hash": "bf3bc968189d142059d18b1b442d4b2d99f75d379fe87258daf1e38d5254710f"
+    },
     {
       "title": "Investigation: of 100+ businesses listed on Kalshi's promotional map, many never used the platform for commercial hedging; Kalshi cut the list from 325 to 27 (Bloomberg)",
       "title_zh": "",
@@ -570,6 +765,19 @@
       "collected_at": "2026-12-23T05:57:52.627409+00:00",
       "timeline": "recent",
       "title_hash": "872a47d6375c470e6fb50d7eb178287c5a25c60f8b55decbd85e99a52f89e164"
+    },
+    {
+      "title": "Animating worlds",
+      "title_zh": "",
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "模型更新",
+      "published": "2026-12-23T00:00:00+00:00",
+      "published_raw": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "collected_at": "2026-12-23T20:39:45.892428+00:00",
+      "timeline": "recent",
+      "title_hash": "8c7cb8f54ea38d577454e11f72767d5ed8a7f992cb210771aa1653ed2773b79a"
     },
     {
       "title": "Trump says the chip export bill Congress passed unanimously could drive chip stocks \"down very substantially\", and says \"we'll see\" when asked if he'll sign it (Wall Street Journal)",
@@ -2964,6 +3172,19 @@
       "title_hash": "d029613073409c40212232393886df4e6004e9ae26ae467fe8fbdf19c52f5362"
     },
     {
+      "title": "TraceX",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/tracex",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-20T09:21:54+00:00",
+      "published_raw": "2026-12-20T01:21:54-08:00",
+      "collected_at": "2026-12-23T20:39:50.778497+00:00",
+      "timeline": "backfill",
+      "title_hash": "2d3663675f99f56198e6bbe5214185688201d8f30f9d6a050c4d51049e168df0"
+    },
+    {
       "title": "Statefold",
       "title_zh": "",
       "link": "https://www.producthunt.com/products/statefold-2",
@@ -3326,6 +3547,19 @@
       "collected_at": "2026-12-19T17:00:46.520100+00:00",
       "timeline": "recent",
       "title_hash": "5f9ad1f04cdf08940055a6e20453910f5464eced7dbe14416e57b69b7cb2b225"
+    },
+    {
+      "title": "Muse Glimmer 1.5",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/muse-by-meta",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-19T13:15:18+00:00",
+      "published_raw": "2026-12-19T05:15:18-08:00",
+      "collected_at": "2026-12-23T20:39:50.778497+00:00",
+      "timeline": "backfill",
+      "title_hash": "08e58c0141140bd62ffb055a8800176c42ef6c13c488c6fe20ffc16d5085065c"
     },
     {
       "title": "Our favorite Installer things of 2026",
@@ -4652,6 +4886,19 @@
       "collected_at": "2026-12-18T09:31:30.767365+00:00",
       "timeline": "recent",
       "title_hash": "4c3bdaa87d8979e7fa5bfca74cfc116b396feabf3ce194445b24095789e53e17"
+    },
+    {
+      "title": "YoLearn Live Tutor",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/yolearn-voice-tutor",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-18T01:03:13+00:00",
+      "published_raw": "2026-12-17T17:03:13-08:00",
+      "collected_at": "2026-12-23T20:39:50.778497+00:00",
+      "timeline": "backfill",
+      "title_hash": "ef080c689a0941c528c54796233c3dc163d7615aebcdf71f445deda2f34a32ec"
     },
     {
       "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
@@ -7994,6 +8241,19 @@
       "collected_at": "2026-12-15T12:00:22.845229+00:00"
     },
     {
+      "title": "Pubbles",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/pubbles",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-15T05:32:23+00:00",
+      "published_raw": "2026-12-14T21:32:23-08:00",
+      "collected_at": "2026-12-23T20:39:50.778497+00:00",
+      "timeline": "backfill",
+      "title_hash": "fa4e1cc65ad9d32cc315c75910ca63a01172564f20095ba72bd417173978b0ce"
+    },
+    {
       "title": "AWS Amplify",
       "title_zh": "",
       "link": "https://www.producthunt.com/products/aws",
@@ -8067,6 +8327,19 @@
       "category": "模型更新",
       "published": "2026-12-14T21:49:44+00:00",
       "collected_at": "2026-12-15T12:00:22.269379+00:00"
+    },
+    {
+      "title": "Tabfall",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/tabfall",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-14T21:11:41+00:00",
+      "published_raw": "2026-12-14T13:11:41-08:00",
+      "collected_at": "2026-12-23T20:39:50.778497+00:00",
+      "timeline": "backfill",
+      "title_hash": "7364bb67bbf22ffc40c550876c52a67e89ed9e16166fd710159db590b55b88c4"
     },
     {
       "title": "Perplexity raises at $35B valuation with participation from Nvidia",
