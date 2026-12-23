@@ -1,108 +1,420 @@
 {
-  "updated_at": "2026-12-23T05:57:55.029128+00:00",
-  "total": 1001,
-  "new_count": 14,
+  "updated_at": "2026-12-23T13:44:23.575166+00:00",
+  "total": 1042,
+  "new_count": 41,
   "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-23T05:57:48.572281+00:00",
-      "checked_at": "2026-12-23T05:57:48.572287+00:00",
+      "last_success": "2026-12-23T13:44:11.244843+00:00",
+      "checked_at": "2026-12-23T13:44:11.244847+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2026-12-23T05:57:51.843925+00:00",
-      "checked_at": "2026-12-23T05:57:51.843928+00:00",
+      "last_success": "2026-12-23T13:44:20.434577+00:00",
+      "checked_at": "2026-12-23T13:44:20.434580+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-23T05:57:51.931298+00:00",
-      "checked_at": "2026-12-23T05:57:51.931301+00:00",
+      "last_success": "2026-12-23T13:44:20.552446+00:00",
+      "checked_at": "2026-12-23T13:44:20.552448+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-23T05:57:52.180261+00:00",
-      "checked_at": "2026-12-23T05:57:52.180264+00:00",
+      "last_success": "2026-12-23T13:44:20.768329+00:00",
+      "checked_at": "2026-12-23T13:44:20.768331+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-23T05:57:52.628189+00:00",
-      "checked_at": "2026-12-23T05:57:52.628192+00:00",
+      "last_success": "2026-12-23T13:44:21.048003+00:00",
+      "checked_at": "2026-12-23T13:44:21.048006+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-23T05:57:52.752598+00:00",
-      "checked_at": "2026-12-23T05:57:52.752601+00:00",
+      "last_success": "2026-12-23T13:44:21.191370+00:00",
+      "checked_at": "2026-12-23T13:44:21.191372+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-23T05:57:52.872121+00:00",
-      "checked_at": "2026-12-23T05:57:52.872124+00:00",
+      "last_success": "2026-12-23T13:44:21.291219+00:00",
+      "checked_at": "2026-12-23T13:44:21.291221+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-23T05:57:53.834582+00:00",
-      "checked_at": "2026-12-23T05:57:53.834586+00:00",
+      "last_success": "2026-12-23T13:44:22.067278+00:00",
+      "checked_at": "2026-12-23T13:44:22.067280+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-23T05:57:53.948103+00:00",
-      "checked_at": "2026-12-23T05:57:53.948106+00:00",
+      "last_success": "2026-12-23T13:44:22.170367+00:00",
+      "checked_at": "2026-12-23T13:44:22.170369+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-23T05:57:54.109139+00:00",
-      "checked_at": "2026-12-23T05:57:54.109141+00:00",
+      "last_success": "2026-12-23T13:44:22.333773+00:00",
+      "checked_at": "2026-12-23T13:44:22.333775+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-23T05:57:54.827436+00:00",
-      "checked_at": "2026-12-23T05:57:54.827438+00:00",
+      "last_success": "2026-12-23T13:44:23.296743+00:00",
+      "checked_at": "2026-12-23T13:44:23.296745+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-23T05:57:55.028825+00:00",
-      "checked_at": "2026-12-23T05:57:55.028828+00:00",
+      "last_success": "2026-12-23T13:44:23.574844+00:00",
+      "checked_at": "2026-12-23T13:44:23.574846+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "Investigation: of 100+ businesses listed on Kalshi's promotional map, many never used the platform for commercial hedging; Kalshi cut the list from 325 to 27 (Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p20#a261223p20",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T13:15:53+00:00",
+      "published_raw": "Wed, 23 Dec 2026 08:15:53 -0500",
+      "collected_at": "2026-12-23T13:44:21.047503+00:00",
+      "timeline": "recent",
+      "title_hash": "d68f2b449d61e7ac89a81bb6de0ff1b2ba87324bd054fa8e81a1b33dd6034081"
+    },
+    {
+      "title": "Sources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia's disclosure delays; PwC audits Nvidia (Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p19#a261223p19",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T12:55:02+00:00",
+      "published_raw": "Wed, 23 Dec 2026 07:55:02 -0500",
+      "collected_at": "2026-12-23T13:44:21.047503+00:00",
+      "timeline": "recent",
+      "title_hash": "8ebac2b9ada8dd6b8b53254a71853036de143862135b0854ae23b73546ca3946"
+    },
+    {
+      "title": "An Emirati royal gives a 49% stake in Trump's World Liberty to a US trust, ending a $500M deal ahead of Democratic probes; the UAE says it \"encouraged\" the move (Wall Street Journal)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p18#a261223p18",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T12:30:42+00:00",
+      "published_raw": "Wed, 23 Dec 2026 07:30:42 -0500",
+      "collected_at": "2026-12-23T13:44:21.047503+00:00",
+      "timeline": "recent",
+      "title_hash": "3bd001074b5275d8472297457dd49b7a7c60d1285192d68f5b27b54065ffb685"
+    },
+    {
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "title_zh": "",
+      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "source": "The Verge",
+      "source_id": "verge",
+      "category": "产品应用",
+      "published": "2026-12-23T12:30:00+00:00",
+      "published_raw": "2026-12-23T07:30:00-05:00",
+      "collected_at": "2026-12-23T13:44:21.290798+00:00",
+      "timeline": "recent",
+      "title_hash": "7484c743b2ccfcdb7f25ba46a8cc71e8aeb520c93bc837b78866ec7b48468d03"
+    },
+    {
+      "title": "Some Silicon Valley technologists and AI executives are turning to occult and metaphysical practitioners like witches, psychics, and astrologers for guidance (Arielle Pardes/Business Insider)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p17#a261223p17",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T12:20:00+00:00",
+      "published_raw": "Wed, 23 Dec 2026 07:20:00 -0500",
+      "collected_at": "2026-12-23T13:44:21.047503+00:00",
+      "timeline": "recent",
+      "title_hash": "809f25fd5d50d36ed50ab891ff989d6f77a170ba703709975e59def91bb916fe"
+    },
+    {
+      "title": "Sources: major security leaders are quietly preparing for the possibility that they have under six months to move from modern encryption after AI breakthroughs (Sam Sabin/Axios)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p16#a261223p16",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T12:10:01+00:00",
+      "published_raw": "Wed, 23 Dec 2026 07:10:01 -0500",
+      "collected_at": "2026-12-23T13:44:21.047503+00:00",
+      "timeline": "recent",
+      "title_hash": "59c615e27a1d0eb5a77728094adf012deb2d8d4c396b545090b864920c0ee84b"
+    },
+    {
+      "title": "No human in the loop",
+      "title_zh": "",
+      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "source": "The Verge",
+      "source_id": "verge",
+      "category": "产品应用",
+      "published": "2026-12-23T12:00:00+00:00",
+      "published_raw": "2026-12-23T07:00:00-05:00",
+      "collected_at": "2026-12-23T13:44:21.290798+00:00",
+      "timeline": "recent",
+      "title_hash": "f64adb2ceeab3a62a9ee5c996ab9a072feb43b50c4683c199eb780df58e3efff"
+    },
+    {
+      "title": "A look at Palantir's challenges in NATO: France and Germany reject Maven over data sovereignty, growing European rivals like Thales seek contracts, and more (Katrina Manson/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p15#a261223p15",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T11:55:04+00:00",
+      "published_raw": "Wed, 23 Dec 2026 06:55:04 -0500",
+      "collected_at": "2026-12-23T13:44:21.047503+00:00",
+      "timeline": "recent",
+      "title_hash": "003ced02ddf20ad8ce81a40afd6aa3b6159fa1e33192b0d4657f268f0f3437f1"
+    },
+    {
+      "title": "Tech Transparency Project: a16z has invested hundreds of millions of dollars into AI companion and \"nudify\" platforms, including Character.AI, xAI, and Ex-Human (Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p14#a261223p14",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T11:45:41+00:00",
+      "published_raw": "Wed, 23 Dec 2026 06:45:41 -0500",
+      "collected_at": "2026-12-23T13:44:21.047503+00:00",
+      "timeline": "recent",
+      "title_hash": "9790760c2f3b8474fdd4e9b804609c0d685d1663e72cf37e9eaf31b077195f3f"
+    },
+    {
+      "title": "Investigation: Pornhub owner Aylo is in default and facing huge potential damages; Aylo creditor and former owner Bernd Bergmair could take it back in 2027 (Will Yakowicz/Forbes)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p13#a261223p13",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T11:25:00+00:00",
+      "published_raw": "Wed, 23 Dec 2026 06:25:00 -0500",
+      "collected_at": "2026-12-23T13:44:21.047503+00:00",
+      "timeline": "recent",
+      "title_hash": "2b22968ba1c5500289cba63315197d29180f7dc401f0aa3851fa2bf0d4b5ef12"
+    },
+    {
+      "title": "designboom listens: the festive soundtrack from our favorite holiday films",
+      "title_zh": "",
+      "link": "https://www.designboom.com/design/designboom-listens-festive-soundtrack-favorite-holiday-films/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-23T11:22:45+00:00",
+      "published_raw": "Wed, 23 Dec 2026 11:22:45 +0000",
+      "collected_at": "2026-12-23T13:44:23.296303+00:00",
+      "timeline": "recent",
+      "title_hash": "e6458f59692dad580375d525fa6a349bfc7e663741c03007acf9bda7b27fbe58"
+    },
+    {
+      "title": "The US ODNI declassifies a March court ruling showing that the FBI had violated rules governing the contentious Section 702 surveillance program (Raphael Satter/Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p12#a261223p12",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T11:15:58+00:00",
+      "published_raw": "Wed, 23 Dec 2026 06:15:58 -0500",
+      "collected_at": "2026-12-23T13:44:21.047503+00:00",
+      "timeline": "recent",
+      "title_hash": "206b6694b0e4913ed011491259d79a54a8611577adefe47463af71f2f971e75b"
+    },
+    {
+      "title": "inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air",
+      "title_zh": "",
+      "link": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-23T11:07:34+00:00",
+      "published_raw": "Wed, 23 Dec 2026 11:07:34 +0000",
+      "collected_at": "2026-12-23T13:44:23.296303+00:00",
+      "timeline": "recent",
+      "title_hash": "1f85263c6a1c09c29b01c39289ba1c4cb073015ea2d26dcf3ea6670f67114dee"
+    },
+    {
+      "title": "Sources: McKinsey is moving to curb consultants' \"mindless\" AI spending, including via a \"token optimizer\", after its usage jumped 30x from January to September (Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p11#a261223p11",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T11:01:22+00:00",
+      "published_raw": "Wed, 23 Dec 2026 06:01:22 -0500",
+      "collected_at": "2026-12-23T13:44:21.047503+00:00",
+      "timeline": "recent",
+      "title_hash": "d2dba2f39a7b7d60b292ea346f8d0387933c56fcfc1dbfc298e16ea3396673f8"
+    },
+    {
+      "title": "snøhetta and batlleiroig win competition for liceu mar, a cultural landmark on barcelona’s waterfront",
+      "title_zh": "",
+      "link": "https://www.designboom.com/architecture/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-23T10:56:15+00:00",
+      "published_raw": "Wed, 23 Dec 2026 10:56:15 +0000",
+      "collected_at": "2026-12-23T13:44:23.296303+00:00",
+      "timeline": "recent",
+      "title_hash": "a12ed950a19cbf78cfdb832a642039ce628ea1a379dd39b6302cef977f0172bc"
+    },
+    {
+      "title": "Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027 (New York Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p10#a261223p10",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-23T10:45:39+00:00",
+      "published_raw": "Wed, 23 Dec 2026 05:45:39 -0500",
+      "collected_at": "2026-12-23T13:44:21.047503+00:00",
+      "timeline": "recent",
+      "title_hash": "10fba4d832a0479061921820f5ded164358874e33cd59672021dd07a43e1690c"
+    },
+    {
+      "title": "This $99 phone has a vibe-codable OS",
+      "title_zh": "",
+      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "source": "The Verge",
+      "source_id": "verge",
+      "category": "产品应用",
+      "published": "2026-12-23T10:39:56+00:00",
+      "published_raw": "2026-12-23T05:39:56-05:00",
+      "collected_at": "2026-12-23T13:44:21.290798+00:00",
+      "timeline": "recent",
+      "title_hash": "0fdce7107469333c00c88f7268c46572e2e4adf42bd441d28d6542fd866be5fc"
+    },
+    {
+      "title": "Dealroom: Nvidia's 2026 investments hit $70B+ across 148 funding rounds, up from 97 in 2025; in the first nine months, Nvidia bought $58B of equity securities (Kai Nicol-Schwarz/CNBC)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p9#a261223p9",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T09:45:47+00:00",
+      "published_raw": "Wed, 23 Dec 2026 04:45:47 -0500",
+      "collected_at": "2026-12-23T13:44:21.047503+00:00",
+      "timeline": "recent",
+      "title_hash": "fed3177c17652269bdb892ba7f2accffb326d49815875f2b35cfb37b52922aea"
+    },
+    {
+      "title": "England and Wales' employment tribunal system releases a list of AI prompts for litigants to use, as judges struggle with a tide of AI-assisted litigation (Delphine Strauss/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p8#a261223p8",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T09:35:01+00:00",
+      "published_raw": "Wed, 23 Dec 2026 04:35:01 -0500",
+      "collected_at": "2026-12-23T13:44:21.047503+00:00",
+      "timeline": "recent",
+      "title_hash": "16d5fc91f323d81ea43246eec9a6e2732df9b6f88c988fca0e2493c3dc2f4b8f"
+    },
+    {
+      "title": "not a club for insiders: how hong kong design centre opens design to everyone",
+      "title_zh": "",
+      "link": "https://www.designboom.com/design/hong-kong-design-centre-opens-design-to-everyone-interview/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-23T09:30:24+00:00",
+      "published_raw": "Wed, 23 Dec 2026 09:30:24 +0000",
+      "collected_at": "2026-12-23T13:44:23.296303+00:00",
+      "timeline": "recent",
+      "title_hash": "75b1540b80edd27307d669717d12d51deb6ff3b628e8b9f6b47ad81f21805fce"
+    },
+    {
+      "title": "Sources: China weighs broad rare earth export curbs after US chip rules, and may extend controls to foreign chipmaking equipment containing Chinese rare earths (Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p7#a261223p7",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-23T09:20:07+00:00",
+      "published_raw": "Wed, 23 Dec 2026 04:20:07 -0500",
+      "collected_at": "2026-12-23T13:44:21.047503+00:00",
+      "timeline": "recent",
+      "title_hash": "91385f7d2c745c1d4d7c06d5c741a048d927a5b64e1ed07e2acb584384bd1282"
+    },
+    {
+      "title": "Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average (Avery Yen/Epoch AI)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p6#a261223p6",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T09:05:01+00:00",
+      "published_raw": "Wed, 23 Dec 2026 04:05:01 -0500",
+      "collected_at": "2026-12-23T13:44:21.047503+00:00",
+      "timeline": "recent",
+      "title_hash": "4bcc61ec4806868516a4efe57c370f646177bc4c856d36ec36cda81678d27cb9"
+    },
+    {
+      "title": "ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter",
+      "title_zh": "",
+      "link": "https://www.designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-23T07:25:40+00:00",
+      "published_raw": "Wed, 23 Dec 2026 07:25:40 +0000",
+      "collected_at": "2026-12-23T13:44:23.296303+00:00",
+      "timeline": "recent",
+      "title_hash": "2be4a20e5cf3b458132d16f3d532877a4bdb121f62f0959011136540a92ea34c"
+    },
+    {
+      "title": "Lelu",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/lelu-ai",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-23T06:23:35+00:00",
+      "published_raw": "2026-12-22T22:23:35-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "recent",
+      "title_hash": "007c6f00d50c61869324de5b51c3a9270daebc7e93d7d97694b92ef7ccb56f03"
+    },
     {
       "title": "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills.sh's \"Hot\" list (JFrog Security Research)",
       "title_zh": "",
@@ -169,6 +481,19 @@
       "title_hash": "995ece14de01084ea7778c3fea57b2f882d681004a35c7c1bfa3fba42669fcd2"
     },
     {
+      "title": "Osaurus for iPhone and iPad",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/osaurus",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-23T03:26:03+00:00",
+      "published_raw": "2026-12-22T19:26:03-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "recent",
+      "title_hash": "9f8edacb1c4e389a25cc4f670d4ea644a0f2139a63deed9e8a7126f1e53c395e"
+    },
+    {
       "title": "Roblox agrees to pay $11.1M and change business practices to settle a lawsuit by Montana's AG over its alleged role in creating a platform that harmed minors (Victoria Eavis/Montana Free Press)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261222/p52#a261222p52",
@@ -180,6 +505,19 @@
       "collected_at": "2026-12-23T05:57:52.627409+00:00",
       "timeline": "recent",
       "title_hash": "63dbf903d02f1bc2d5f008331a6b50aeabbd62fb0de399fa7686417c51605b33"
+    },
+    {
+      "title": "Snugward",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/snugward",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-23T02:41:06+00:00",
+      "published_raw": "2026-12-22T18:41:06-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "recent",
+      "title_hash": "a6fee64d9aab5be1fd9c835933273cbb8e46e6cb67a1b69d98551a06432ec2b3"
     },
     {
       "title": "Sources: an interagency panel suggested 20-30 names for Commerce's Entity List in summer 2025, including Megaspeed; Commerce took no action until November 2026 (Robbie Whelan/Wall Street Journal)",
@@ -310,6 +648,32 @@
       "collected_at": "2026-12-22T23:03:16.059757+00:00",
       "timeline": "recent",
       "title_hash": "cf75bfb822e55df6aa3bb10b037dd1c4aa8e68195af3bc580794d25e68b2eafa"
+    },
+    {
+      "title": "Bob",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/bob-6",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-22T21:58:17+00:00",
+      "published_raw": "2026-12-22T13:58:17-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "recent",
+      "title_hash": "81b637d8fcd2c6da6359e6963113a1170de795e4b725b84d1e0b4cfd9ec58ce9"
+    },
+    {
+      "title": "Devin for iPhone and iPad",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/devin-bots",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-22T21:58:12+00:00",
+      "published_raw": "2026-12-22T13:58:12-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "recent",
+      "title_hash": "6aefbc9d418064f09b590a2af9277153c4dbd7a411531c8add5af9902f8282f2"
     },
     {
       "title": "CISA submitted the final draft rules for the 2022 Cyber Incident Reporting for Critical Infrastructure Act in October, after years of delays in implementing it (Angus Loten/Wall Street Journal)",
@@ -494,6 +858,19 @@
       "title_hash": "0f0f4785b083d1acc892ef810f70de4d2f76e6d0060ef92aec203a1b1e446685"
     },
     {
+      "title": "Things MCP",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/things",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-22T18:59:34+00:00",
+      "published_raw": "2026-12-22T10:59:34-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "recent",
+      "title_hash": "8d6c6ecf8b75f553f2ed79b15b922020721c11e59e34f56e84271802df943fb2"
+    },
+    {
       "title": "Congress' AI policy feels like bringing a chainsaw to surgery, as it unanimously passes chip curbs and Democrats seek DOJ scrutiny of Nvidia's Hugging Face deal (Bloomberg)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261222/p34#a261222p34",
@@ -518,6 +895,19 @@
       "collected_at": "2026-12-22T23:03:16.059757+00:00",
       "timeline": "recent",
       "title_hash": "fc9889ad78dfaf70657226834e88304919d5ff3df7c2ffc4572a36c573cce1a1"
+    },
+    {
+      "title": "Ideogram 4.6 Layerize",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/ideogram",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-22T17:38:42+00:00",
+      "published_raw": "2026-12-22T09:38:42-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "recent",
+      "title_hash": "33d8208e73ed9e9e2fe4c7870b8ec841afc7934e6aff10a95bf7d7c26c985fa5"
     },
     {
       "title": "Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
@@ -650,6 +1040,19 @@
       "title_hash": "bfc2be7d93a63754f139c3e2549346e8ea748868c67a830b8c5dcf2e2dbcebc3"
     },
     {
+      "title": "Speechless",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/speechless-2",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-22T13:45:16+00:00",
+      "published_raw": "2026-12-22T05:45:16-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "recent",
+      "title_hash": "1b0829cf2151dda277d3ed177b47ef2c3fe9a529c3b779861c89d149dbbc2789"
+    },
+    {
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
       "title_zh": "",
       "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
@@ -767,6 +1170,19 @@
       "title_hash": "35c556dcdba99d6bde60cfc666eebd08311f1d85d374ef96712dd99716321dee"
     },
     {
+      "title": "Starship Tracker",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/starship-tracker",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-22T11:56:36+00:00",
+      "published_raw": "2026-12-22T03:56:36-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "recent",
+      "title_hash": "97eda5f8029fe6beae16842108625676ea8f2f2f5d8cd19614c086d041bd3355"
+    },
+    {
       "title": "Palo Alto Networks, LevelBlue, TeamT5, and other cybersecurity incident response companies are hitting capacity and turning away clients as AI hacks explode (Bloomberg)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261222/p21#a261222p21",
@@ -858,6 +1274,19 @@
       "title_hash": "4d7f2d48b44835673500aaa6902277a36e45f90eae7d69c0a558ec1936d6cd75"
     },
     {
+      "title": "MusicXML Singer",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/musicxml-singer",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-22T10:03:41+00:00",
+      "published_raw": "2026-12-22T02:03:41-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "recent",
+      "title_hash": "7bf339398824f5e2388eaa26c0fb2ba7beb9368a634c101a93ec2a6905a14031"
+    },
+    {
       "title": "sealed off from its own engine, ressence type 10 watch floats inside a monochromatic oil chamber",
       "title_zh": "",
       "link": "https://www.designboom.com/design/ressence-type-10-watch-monochromatic-oil-chamber/",
@@ -895,6 +1324,19 @@
       "collected_at": "2026-12-22T16:43:28.773967+00:00",
       "timeline": "recent",
       "title_hash": "06a1e801d20ff4b66ea04815accd2f20ee93aba9da9a2eafe77ff4000f945f2a"
+    },
+    {
+      "title": "Playyy",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/playyy",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-22T07:01:36+00:00",
+      "published_raw": "2026-12-21T23:01:36-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "recent",
+      "title_hash": "5cd6024fe253ffacdb58c22fae4f095c87b9b25558c118d0f7d6ee9e2298cd8d"
     },
     {
       "title": "Sources: China's state planner summoned CXMT and YMTC last week to assess their stocks of DUV lithography equipment and spare parts amid new US export controls (Cheng Leng/Financial Times)",
@@ -1534,6 +1976,19 @@
       "title_hash": "eaef6b1a0788cb3f3adcc1b889e7267e66cfc1963d1dbb37c410338aa260d096"
     },
     {
+      "title": "Mistral 5",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/mistral-7b",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-21T16:03:01+00:00",
+      "published_raw": "2026-12-21T08:03:01-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "recent",
+      "title_hash": "ee4f8b57101f55a3d10a4b362b39bd23799e59fa4518055efe6e8eb3d4997d77"
+    },
+    {
       "title": "Matty",
       "title_zh": "",
       "link": "https://www.producthunt.com/products/matty-2",
@@ -2028,6 +2483,19 @@
       "title_hash": "8020466b7d6c7e860e93dc7e60f0f038dbb28bc85b5f3bfe6b31640e661c79a2"
     },
     {
+      "title": "Pulse Browser",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/rescuetime",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-21T03:12:35+00:00",
+      "published_raw": "2026-12-20T19:12:35-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "backfill",
+      "title_hash": "5064875be1be312609e5123c419792f8d86e787e7ce5a79e88bd3f8604958c04"
+    },
+    {
       "title": "Spectral Labs, which built a CAD environment called Quartz to develop and test design ideas using AI agents, raised a $20M Series A led by Khosla Ventures (Alice Tecotzky/Business Insider)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261220/p26#a261220p26",
@@ -2169,6 +2637,19 @@
       "collected_at": "2026-12-21T22:37:50.028254+00:00",
       "timeline": "recent",
       "title_hash": "f6e1a327e26a6df15d85dc4103d0a134c9667551ffebdf212925077fd55c80e4"
+    },
+    {
+      "title": "Browser use Permission Layer for agents",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-20T23:08:44+00:00",
+      "published_raw": "2026-12-20T15:08:44-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "backfill",
+      "title_hash": "d8bc08f623ab1c851a90f4fdc8a8f2ef86acb908ca31f89c2e0359b9530e5223"
     },
     {
       "title": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down (Wall Street Journal)",
@@ -2483,6 +2964,19 @@
       "title_hash": "d029613073409c40212232393886df4e6004e9ae26ae467fe8fbdf19c52f5362"
     },
     {
+      "title": "Statefold",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/statefold-2",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-20T08:33:55+00:00",
+      "published_raw": "2026-12-20T00:33:55-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "backfill",
+      "title_hash": "1e57186a6aced8729fa15a2b913b4e3f63087588a958bba17858a874c454adfb"
+    },
+    {
       "title": "S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261220/p9#a261220p9",
@@ -2689,6 +3183,19 @@
       "collected_at": "2026-12-20T04:56:15.464087+00:00",
       "timeline": "recent",
       "title_hash": "d19cc99e6196423311d9e9a63db23a4e6073e656dc4d57ff460576f81c065e59"
+    },
+    {
+      "title": "Tesla Dive",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/tesla-dive",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-19T22:43:19+00:00",
+      "published_raw": "2026-12-19T14:43:19-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "backfill",
+      "title_hash": "38065549614861f8daf276a5c8070f58cc0246b0aff4ec6c1b870d8ce44aaa43"
     },
     {
       "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
@@ -8879,6 +9386,19 @@
       "collected_at": "2026-12-11T19:29:35.412429+00:00"
     },
     {
+      "title": "RunEvr Collaborative Boards",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/runevr",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-11T09:29:21+00:00",
+      "published_raw": "2026-12-11T01:29:21-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "backfill",
+      "title_hash": "1148e0a8dc5c1973aa0ae81d1be5babf8eba95096b40a32160d01017c4c68a20"
+    },
+    {
       "title": "After outcry, Chamberlain decides it doesn’t own your data",
       "title_zh": "",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
@@ -9455,6 +9975,19 @@
       "category": "芯片算力",
       "published": "2026-12-10T09:18:08+00:00",
       "collected_at": "2026-12-11T02:36:36.954961+00:00"
+    },
+    {
+      "title": "Artefakte",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/artefakte",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-10T08:46:55+00:00",
+      "published_raw": "2026-12-10T00:46:55-08:00",
+      "collected_at": "2026-12-23T13:44:22.333165+00:00",
+      "timeline": "backfill",
+      "title_hash": "a25b812f52c1f682478618dd0dbda33688c822484649b6b99e41d3fa998d02ca"
     },
     {
       "title": "Reconstructing molecular structures with AI",
