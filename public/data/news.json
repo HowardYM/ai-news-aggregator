@@ -1,108 +1,251 @@
 {
-  "updated_at": "2026-12-23T20:39:52.307039+00:00",
-  "total": 1063,
-  "new_count": 21,
+  "updated_at": "2026-12-24T01:27:12.046496+00:00",
+  "total": 1079,
+  "new_count": 16,
   "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-23T20:39:45.894158+00:00",
-      "checked_at": "2026-12-23T20:39:45.894161+00:00",
+      "last_success": "2026-12-24T01:27:09.123995+00:00",
+      "checked_at": "2026-12-24T01:27:09.124004+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2026-12-23T20:39:49.032915+00:00",
-      "checked_at": "2026-12-23T20:39:49.032917+00:00",
+      "last_success": "2026-12-24T01:27:09.300969+00:00",
+      "checked_at": "2026-12-24T01:27:09.300971+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-23T20:39:49.138079+00:00",
-      "checked_at": "2026-12-23T20:39:49.138080+00:00",
+      "last_success": "2026-12-24T01:27:09.428656+00:00",
+      "checked_at": "2026-12-24T01:27:09.428658+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-23T20:39:49.354896+00:00",
-      "checked_at": "2026-12-23T20:39:49.354897+00:00",
+      "last_success": "2026-12-24T01:27:09.676721+00:00",
+      "checked_at": "2026-12-24T01:27:09.676723+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-23T20:39:49.640212+00:00",
-      "checked_at": "2026-12-23T20:39:49.640213+00:00",
+      "last_success": "2026-12-24T01:27:09.970026+00:00",
+      "checked_at": "2026-12-24T01:27:09.970028+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-23T20:39:49.762526+00:00",
-      "checked_at": "2026-12-23T20:39:49.762527+00:00",
+      "last_success": "2026-12-24T01:27:10.061197+00:00",
+      "checked_at": "2026-12-24T01:27:10.061199+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-23T20:39:49.887869+00:00",
-      "checked_at": "2026-12-23T20:39:49.887871+00:00",
+      "last_success": "2026-12-24T01:27:10.109217+00:00",
+      "checked_at": "2026-12-24T01:27:10.109219+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-23T20:39:50.516282+00:00",
-      "checked_at": "2026-12-23T20:39:50.516284+00:00",
+      "last_success": "2026-12-24T01:27:10.755266+00:00",
+      "checked_at": "2026-12-24T01:27:10.755268+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-23T20:39:50.628059+00:00",
-      "checked_at": "2026-12-23T20:39:50.628061+00:00",
+      "last_success": "2026-12-24T01:27:10.850363+00:00",
+      "checked_at": "2026-12-24T01:27:10.850364+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-23T20:39:50.778907+00:00",
-      "checked_at": "2026-12-23T20:39:50.778908+00:00",
+      "last_success": "2026-12-24T01:27:10.963883+00:00",
+      "checked_at": "2026-12-24T01:27:10.963885+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-23T20:39:51.885673+00:00",
-      "checked_at": "2026-12-23T20:39:51.885675+00:00",
+      "last_success": "2026-12-24T01:27:11.844127+00:00",
+      "checked_at": "2026-12-24T01:27:11.844128+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-23T20:39:52.306822+00:00",
-      "checked_at": "2026-12-23T20:39:52.306823+00:00",
+      "last_success": "2026-12-24T01:27:12.046260+00:00",
+      "checked_at": "2026-12-24T01:27:12.046262+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10 (Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p38#a261223p38",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-24T01:20:01+00:00",
+      "published_raw": "Wed, 23 Dec 2026 20:20:01 -0500",
+      "collected_at": "2026-12-24T01:27:09.969558+00:00",
+      "timeline": "recent",
+      "title_hash": "3e52cf07295c41c4769e480bb7be2716d115efdf470e118c0e7a9e3900ab2d6b"
+    },
+    {
+      "title": "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures (Alejandro Serrano/The Texas Tribune)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p37#a261223p37",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-24T00:45:01+00:00",
+      "published_raw": "Wed, 23 Dec 2026 19:45:01 -0500",
+      "collected_at": "2026-12-24T01:27:09.969558+00:00",
+      "timeline": "recent",
+      "title_hash": "bb5794bd22af5997d9c1b459e394a832519be97e69504b91b03e9f78fd5368b7"
+    },
+    {
+      "title": "TOP 10 personal gadgets of 2026: from retro tech to playful inventions",
+      "title_zh": "",
+      "link": "https://www.designboom.com/technology/top-10-personal-gadgets-of-2026/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-24T00:34:29+00:00",
+      "published_raw": "Thu, 24 Dec 2026 00:34:29 +0000",
+      "collected_at": "2026-12-24T01:27:11.843737+00:00",
+      "timeline": "recent",
+      "title_hash": "d4b950a71b18766476ff9b78953e1526b4684fd6d4c4413fbb54b5b649fc1582"
+    },
+    {
+      "title": "A letter shows the SEC pressed Anthropic to use \"super intelligence\", Trump's preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p36#a261223p36",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-24T00:25:00+00:00",
+      "published_raw": "Wed, 23 Dec 2026 19:25:00 -0500",
+      "collected_at": "2026-12-24T01:27:09.969558+00:00",
+      "timeline": "recent",
+      "title_hash": "a7e5f5990d4be2d978045bebf474de0cb2fee51430bdb688294585dd6c8cbbe5"
+    },
+    {
+      "title": "Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shinhye Kang/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p35#a261223p35",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-23T23:50:01+00:00",
+      "published_raw": "Wed, 23 Dec 2026 18:50:01 -0500",
+      "collected_at": "2026-12-24T01:27:09.969558+00:00",
+      "timeline": "recent",
+      "title_hash": "77e07946067ba7d0ce7bbb783c8a115e11096a8277d3e05655e957ac6e54ce29"
+    },
+    {
+      "title": "Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle safety standards (Aisha Malik/TechCrunch)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p34#a261223p34",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T23:25:00+00:00",
+      "published_raw": "Wed, 23 Dec 2026 18:25:00 -0500",
+      "collected_at": "2026-12-24T01:27:09.969558+00:00",
+      "timeline": "recent",
+      "title_hash": "8f767ac7c965579aeb924b9b723906b35ba1ef151b7e15870d7f2a344b221db6"
+    },
+    {
+      "title": "The Ukrainian Embassy says it wasn't told of Starlink misuse before SpaceX imposed limits, and understands the US contract covers \"low-speed aerial platforms\" (Caleigh Keating/CNBC)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p33#a261223p33",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T23:00:45+00:00",
+      "published_raw": "Wed, 23 Dec 2026 18:00:45 -0500",
+      "collected_at": "2026-12-24T01:27:09.969558+00:00",
+      "timeline": "recent",
+      "title_hash": "fe2db4ca7dd72a103fb990e5294eeffc13d66aa47f9b7af7efb7d7c10d2ee838"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "category": "产品应用",
+      "published": "2026-12-23T22:19:38+00:00",
+      "published_raw": "Wed, 23 Dec 2026 22:19:38 +0000",
+      "collected_at": "2026-12-24T01:27:10.060564+00:00",
+      "timeline": "recent",
+      "title_hash": "a71ecc875b321c7b5e5cd5857eee449e00a32a136eeaa866521595041bbc67b0"
+    },
+    {
+      "title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p32#a261223p32",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-23T21:55:02+00:00",
+      "published_raw": "Wed, 23 Dec 2026 16:55:02 -0500",
+      "collected_at": "2026-12-24T01:27:09.969558+00:00",
+      "timeline": "recent",
+      "title_hash": "30c53f1cacdc34ec5dd3e60c9f289b62afa0e1f03857e2cb89a5fa0eed1027ca"
+    },
+    {
+      "title": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p31#a261223p31",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T21:30:01+00:00",
+      "published_raw": "Wed, 23 Dec 2026 16:30:01 -0500",
+      "collected_at": "2026-12-24T01:27:09.969558+00:00",
+      "timeline": "recent",
+      "title_hash": "58d640fe38e04ccbec02f9d0fbf9d559e4c4aa4898ec129fb714bcb0351ddbbc"
+    },
+    {
+      "title": "Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks (Sarah Perez/TechCrunch)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261223/p30#a261223p30",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-23T21:05:03+00:00",
+      "published_raw": "Wed, 23 Dec 2026 16:05:03 -0500",
+      "collected_at": "2026-12-24T01:27:09.969558+00:00",
+      "timeline": "recent",
+      "title_hash": "8ece93f3858a0f1e70245a26a1db69afab6e35cc79f3b5ee13d22a170510a21b"
+    },
     {
       "title": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
       "title_zh": "",
@@ -873,6 +1016,19 @@
     {
       "title": "Devin for iPhone and iPad",
       "title_zh": "",
+      "link": "https://www.producthunt.com/products/devin-by-cognition",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-22T21:58:12+00:00",
+      "published_raw": "2026-12-22T13:58:12-08:00",
+      "collected_at": "2026-12-24T01:27:10.963311+00:00",
+      "timeline": "recent",
+      "title_hash": "6aefbc9d418064f09b590a2af9277153c4dbd7a411531c8add5af9902f8282f2"
+    },
+    {
+      "title": "Devin for iPhone and iPad",
+      "title_zh": "",
       "link": "https://www.producthunt.com/products/devin-bots",
       "source": "Product Hunt",
       "source_id": "producthunt",
@@ -1092,6 +1248,19 @@
       "title_hash": "dfb769989d41d7a8d9613a530928d0b93f4c61e9b42dd7c099f1d2515c806550"
     },
     {
+      "title": "SpareScope",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/sparescope",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-22T18:04:56+00:00",
+      "published_raw": "2026-12-22T10:04:56-08:00",
+      "collected_at": "2026-12-24T01:27:10.963311+00:00",
+      "timeline": "recent",
+      "title_hash": "7014606a7af5523c246f69fd412d77faec0cc3e90be41fe5e38e91c8e513b87e"
+    },
+    {
       "title": "An interview with Jensen Huang about his return to Nvidia, the company's plans to retain ownership of computing infrastructure, his personal lessons, and more (No Priors on YouTube)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261222/p33#a261222p33",
@@ -1272,6 +1441,19 @@
       "collected_at": "2026-12-22T16:43:26.991266+00:00",
       "timeline": "recent",
       "title_hash": "0ca812f2b2ca2ec25da87dfdeb32a68d423374177eff8647fa6f5cc7cefef9b8"
+    },
+    {
+      "title": "Cherrypick",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/cherrypick-2",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-22T13:29:56+00:00",
+      "published_raw": "2026-12-22T05:29:56-08:00",
+      "collected_at": "2026-12-24T01:27:10.963311+00:00",
+      "timeline": "recent",
+      "title_hash": "cb60a9c11d1292f9e9c6e502b0e538a26f70fa4fdf885ceeee1dd887aada0cc9"
     },
     {
       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
@@ -4483,6 +4665,19 @@
       "collected_at": "2026-12-18T17:42:55.000390+00:00",
       "timeline": "recent",
       "title_hash": "d9bf73898dc534dd1d362c81eb945f70c093d6644b858e09aee3211fcd680a2b"
+    },
+    {
+      "title": "edie",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/edie",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-18T10:21:38+00:00",
+      "published_raw": "2026-12-18T02:21:38-08:00",
+      "collected_at": "2026-12-24T01:27:10.963311+00:00",
+      "timeline": "backfill",
+      "title_hash": "df955c5275aecee4fef878f0d0d4eece85fe5064f66cfef9812c3854137cc9a1"
     },
     {
       "title": "How we built Intelligent UI in ChatGPT",
@@ -10955,6 +11150,19 @@
       "category": "模型更新",
       "published": "2026-12-08T18:00:00+00:00",
       "collected_at": "2026-12-10T04:48:33.970764+00:00"
+    },
+    {
+      "title": "GentleMail",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/gentlemail",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-08T17:59:57+00:00",
+      "published_raw": "2026-12-08T09:59:57-08:00",
+      "collected_at": "2026-12-24T01:27:10.963311+00:00",
+      "timeline": "backfill",
+      "title_hash": "f96778c4e218c90d17e6942970669fc0bd2edd763472f3b3a5c7983c454873eb"
     },
     {
       "title": "ABBYY FineParser",
