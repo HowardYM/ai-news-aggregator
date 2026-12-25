@@ -1,108 +1,225 @@
 {
-  "updated_at": "2026-12-25T10:26:24.954496+00:00",
-  "total": 1153,
-  "new_count": 21,
+  "updated_at": "2026-12-25T18:42:09.707996+00:00",
+  "total": 1164,
+  "new_count": 11,
   "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-25T10:26:22.172926+00:00",
-      "checked_at": "2026-12-25T10:26:22.172928+00:00",
+      "last_success": "2026-12-25T18:42:05.652484+00:00",
+      "checked_at": "2026-12-25T18:42:05.652492+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2026-12-25T10:26:22.345108+00:00",
-      "checked_at": "2026-12-25T10:26:22.345109+00:00",
+      "last_success": "2026-12-25T18:42:06.302311+00:00",
+      "checked_at": "2026-12-25T18:42:06.302313+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-25T10:26:22.427312+00:00",
-      "checked_at": "2026-12-25T10:26:22.427314+00:00",
+      "last_success": "2026-12-25T18:42:06.442664+00:00",
+      "checked_at": "2026-12-25T18:42:06.442666+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-25T10:26:22.652714+00:00",
-      "checked_at": "2026-12-25T10:26:22.652716+00:00",
+      "last_success": "2026-12-25T18:42:06.717286+00:00",
+      "checked_at": "2026-12-25T18:42:06.717288+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-25T10:26:23.107571+00:00",
-      "checked_at": "2026-12-25T10:26:23.107572+00:00",
+      "last_success": "2026-12-25T18:42:07.165606+00:00",
+      "checked_at": "2026-12-25T18:42:07.165608+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-25T10:26:23.222552+00:00",
-      "checked_at": "2026-12-25T10:26:23.222554+00:00",
+      "last_success": "2026-12-25T18:42:07.286673+00:00",
+      "checked_at": "2026-12-25T18:42:07.286675+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-25T10:26:23.261377+00:00",
-      "checked_at": "2026-12-25T10:26:23.261378+00:00",
+      "last_success": "2026-12-25T18:42:07.440969+00:00",
+      "checked_at": "2026-12-25T18:42:07.440971+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-25T10:26:23.827666+00:00",
-      "checked_at": "2026-12-25T10:26:23.827669+00:00",
+      "last_success": "2026-12-25T18:42:08.130750+00:00",
+      "checked_at": "2026-12-25T18:42:08.130753+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-25T10:26:23.903650+00:00",
-      "checked_at": "2026-12-25T10:26:23.903651+00:00",
+      "last_success": "2026-12-25T18:42:08.241265+00:00",
+      "checked_at": "2026-12-25T18:42:08.241267+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-25T10:26:24.003291+00:00",
-      "checked_at": "2026-12-25T10:26:24.003293+00:00",
+      "last_success": "2026-12-25T18:42:08.432333+00:00",
+      "checked_at": "2026-12-25T18:42:08.432334+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-25T10:26:24.686970+00:00",
-      "checked_at": "2026-12-25T10:26:24.686971+00:00",
+      "last_success": "2026-12-25T18:42:09.394123+00:00",
+      "checked_at": "2026-12-25T18:42:09.394125+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-25T10:26:24.954249+00:00",
-      "checked_at": "2026-12-25T10:26:24.954251+00:00",
+      "last_success": "2026-12-25T18:42:09.707673+00:00",
+      "checked_at": "2026-12-25T18:42:09.707675+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261225/p11#a261225p11",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-25T17:25:01+00:00",
+      "published_raw": "Fri, 25 Dec 2026 12:25:01 -0500",
+      "collected_at": "2026-12-25T18:42:07.165100+00:00",
+      "timeline": "recent",
+      "title_hash": "0829c480a007e23e7d4d9fdd252fce84786b0ffe33b0b86bbf1f3a16c43b3836"
+    },
+    {
+      "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261225/p10#a261225p10",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-25T15:35:01+00:00",
+      "published_raw": "Fri, 25 Dec 2026 10:35:01 -0500",
+      "collected_at": "2026-12-25T18:42:07.165100+00:00",
+      "timeline": "recent",
+      "title_hash": "b81c5c5797868c0d7775e5b41aa8f0eea9dc615140a0a92a43a90b00ebeb8197"
+    },
+    {
+      "title": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261225/p9#a261225p9",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-25T14:35:00+00:00",
+      "published_raw": "Fri, 25 Dec 2026 09:35:00 -0500",
+      "collected_at": "2026-12-25T18:42:07.165100+00:00",
+      "timeline": "recent",
+      "title_hash": "b37df47f638ba613b6cc3f7a50e72b121b69ab61a3e123dbfb21ea41fb7ddd73"
+    },
+    {
+      "title": "China threatens \"resolute countermeasures\" if Trump signs the chip controls bill; Trump earlier played down risks, saying \"China and I have a good relationship\" (Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261225/p8#a261225p8",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-25T14:20:01+00:00",
+      "published_raw": "Fri, 25 Dec 2026 09:20:01 -0500",
+      "collected_at": "2026-12-25T18:42:07.165100+00:00",
+      "timeline": "recent",
+      "title_hash": "4f87f7a3889f484a619eb8bde7f59fb45181058a6913c794bf5e12eeee4652f1"
+    },
+    {
+      "title": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261225/p7#a261225p7",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-25T13:05:01+00:00",
+      "published_raw": "Fri, 25 Dec 2026 08:05:01 -0500",
+      "collected_at": "2026-12-25T18:42:07.165100+00:00",
+      "timeline": "recent",
+      "title_hash": "74d6bb19cc26862b2a6a64eecfe5954cc095c2281dbbf254af99202c4de78087"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "source_id": "verge",
+      "category": "产品应用",
+      "published": "2026-12-25T12:00:00+00:00",
+      "published_raw": "2026-12-25T07:00:00-05:00",
+      "collected_at": "2026-12-25T18:42:07.440562+00:00",
+      "timeline": "recent",
+      "title_hash": "320c2860dcac8a3f0220711578490836224f0548fff784241bb9ac8dea5d1305"
+    },
+    {
+      "title": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261225/p6#a261225p6",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-25T11:50:00+00:00",
+      "published_raw": "Fri, 25 Dec 2026 06:50:00 -0500",
+      "collected_at": "2026-12-25T18:42:07.165100+00:00",
+      "timeline": "recent",
+      "title_hash": "5cfcf04279ec7eb72688d5b4eec485c4bd5df80b3decf7fbd3a3ade05f54a7d6"
+    },
+    {
+      "title": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261225/p5#a261225p5",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-25T11:20:03+00:00",
+      "published_raw": "Fri, 25 Dec 2026 06:20:03 -0500",
+      "collected_at": "2026-12-25T18:42:07.165100+00:00",
+      "timeline": "recent",
+      "title_hash": "3afc6ea853914f73fc72823741c6d47953867e88a8ec734c76c3d9bbbb33ed97"
+    },
+    {
+      "title": "Pope Leo XIV warns of AI risks in his Christmas sermon, decrying \"the tendency to subjugate human life to economic interests and the pursuit of power\" (Joshua McElwee/Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261225/p4#a261225p4",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-25T10:55:01+00:00",
+      "published_raw": "Fri, 25 Dec 2026 05:55:01 -0500",
+      "collected_at": "2026-12-25T18:42:07.165100+00:00",
+      "timeline": "recent",
+      "title_hash": "5c6da41ca58e83b166342b7d9cab8177feeb78100f7dcccfefd4a10b88a39346"
+    },
     {
       "title": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)",
       "title_zh": "",
@@ -128,6 +245,19 @@
       "collected_at": "2026-12-25T10:26:23.107186+00:00",
       "timeline": "recent",
       "title_hash": "bb33710601f84c78a5b9bad49151b982238e79938da3aaadbd3787ec6acf2f61"
+    },
+    {
+      "title": "200 illuminated bubbles form inflatable canopy suspended above eindhoven square",
+      "title_zh": "",
+      "link": "https://www.designboom.com/art/200-illuminated-bubbles-inflatable-canopy-suspended-eindhoven-square-bubbelbath/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-25T07:05:31+00:00",
+      "published_raw": "Fri, 25 Dec 2026 07:05:31 +0000",
+      "collected_at": "2026-12-25T18:42:09.393710+00:00",
+      "timeline": "recent",
+      "title_hash": "efef7a0431569fed2214fe7324cb76739cd91773a6f823d111cd53431885dd1f"
     },
     {
       "title": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
@@ -518,6 +648,19 @@
       "collected_at": "2026-12-24T18:43:06.433341+00:00",
       "timeline": "recent",
       "title_hash": "76039f55dbb76e2e8a0c1f0592485a970adbc6106482ba0a0f54574c7a8d69f1"
+    },
+    {
+      "title": "Sound Generation in ChatGPT and Codex",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/chatgpt",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-24T10:32:34+00:00",
+      "published_raw": "2026-12-24T02:32:34-08:00",
+      "collected_at": "2026-12-25T18:42:08.431795+00:00",
+      "timeline": "recent",
+      "title_hash": "9605151d717b4dfe679fdd65a354528e09d739670d3f2521ad6ee97cad2fe8b8"
     },
     {
       "title": "Sound Generation in ChatGPT and Codex",
