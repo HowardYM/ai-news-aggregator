@@ -1,108 +1,186 @@
 {
-  "updated_at": "2026-12-24T18:43:08.774925+00:00",
-  "total": 1126,
-  "new_count": 16,
-  "active_sources": 11,
+  "updated_at": "2026-12-25T01:18:54.164007+00:00",
+  "total": 1132,
+  "new_count": 6,
+  "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-24T18:42:56.227758+00:00",
-      "checked_at": "2026-12-24T18:42:56.227762+00:00",
+      "last_success": "2026-12-25T01:18:50.728118+00:00",
+      "checked_at": "2026-12-25T01:18:50.728126+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2026-12-24T10:17:00.530733+00:00",
-      "checked_at": "2026-12-24T18:43:05.492735+00:00",
-      "status": "failed",
-      "count": 0
+      "last_success": "2026-12-25T01:18:50.993655+00:00",
+      "checked_at": "2026-12-25T01:18:50.993657+00:00",
+      "status": "success",
+      "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-24T18:43:05.662945+00:00",
-      "checked_at": "2026-12-24T18:43:05.662948+00:00",
+      "last_success": "2026-12-25T01:18:51.149694+00:00",
+      "checked_at": "2026-12-25T01:18:51.149696+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-24T18:43:05.910938+00:00",
-      "checked_at": "2026-12-24T18:43:05.910940+00:00",
+      "last_success": "2026-12-25T01:18:51.397369+00:00",
+      "checked_at": "2026-12-25T01:18:51.397371+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-24T18:43:06.251319+00:00",
-      "checked_at": "2026-12-24T18:43:06.251321+00:00",
+      "last_success": "2026-12-25T01:18:51.697416+00:00",
+      "checked_at": "2026-12-25T01:18:51.697418+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-24T18:43:06.354924+00:00",
-      "checked_at": "2026-12-24T18:43:06.354925+00:00",
+      "last_success": "2026-12-25T01:18:51.831695+00:00",
+      "checked_at": "2026-12-25T01:18:51.831697+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-24T18:43:06.433746+00:00",
-      "checked_at": "2026-12-24T18:43:06.433747+00:00",
+      "last_success": "2026-12-25T01:18:51.936717+00:00",
+      "checked_at": "2026-12-25T01:18:51.936719+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-24T18:43:07.209852+00:00",
-      "checked_at": "2026-12-24T18:43:07.209859+00:00",
+      "last_success": "2026-12-25T01:18:52.709226+00:00",
+      "checked_at": "2026-12-25T01:18:52.709229+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-24T18:43:07.301151+00:00",
-      "checked_at": "2026-12-24T18:43:07.301154+00:00",
+      "last_success": "2026-12-25T01:18:52.796903+00:00",
+      "checked_at": "2026-12-25T01:18:52.796905+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-24T18:43:07.530983+00:00",
-      "checked_at": "2026-12-24T18:43:07.530984+00:00",
+      "last_success": "2026-12-25T01:18:52.955127+00:00",
+      "checked_at": "2026-12-25T01:18:52.955129+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-24T18:43:08.446266+00:00",
-      "checked_at": "2026-12-24T18:43:08.446268+00:00",
+      "last_success": "2026-12-25T01:18:53.872931+00:00",
+      "checked_at": "2026-12-25T01:18:53.872933+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-24T18:43:08.774630+00:00",
-      "checked_at": "2026-12-24T18:43:08.774632+00:00",
+      "last_success": "2026-12-25T01:18:54.163703+00:00",
+      "checked_at": "2026-12-25T01:18:54.163705+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261224/p25#a261224p25",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-24T22:35:01+00:00",
+      "published_raw": "Thu, 24 Dec 2026 17:35:01 -0500",
+      "collected_at": "2026-12-25T01:18:51.696890+00:00",
+      "timeline": "recent",
+      "title_hash": "854396ed95f90dc3e415071ee311bfe57765d467b01b360a82afafedd79f2fb1"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "category": "产品应用",
+      "published": "2026-12-24T22:32:42+00:00",
+      "published_raw": "Thu, 24 Dec 2026 22:32:42 +0000",
+      "collected_at": "2026-12-25T01:18:51.830978+00:00",
+      "timeline": "recent",
+      "title_hash": "69041fc5f3126acfc2ca63b569fe9b6003e52d335bcb3756cecb5334e853babb"
+    },
+    {
+      "title": "TOP 10 public spaces of 2026",
+      "title_zh": "",
+      "link": "https://www.designboom.com/architecture/top-10-public-spaces-2026/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-24T21:35:27+00:00",
+      "published_raw": "Thu, 24 Dec 2026 21:35:27 +0000",
+      "collected_at": "2026-12-25T01:18:53.872482+00:00",
+      "timeline": "recent",
+      "title_hash": "7216c078cd29333bbc17dde96990a82af1e27a9ebd89ae866d784a2286fa0482"
+    },
+    {
+      "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261224/p24#a261224p24",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-24T20:30:01+00:00",
+      "published_raw": "Thu, 24 Dec 2026 15:30:01 -0500",
+      "collected_at": "2026-12-25T01:18:51.696890+00:00",
+      "timeline": "recent",
+      "title_hash": "7ec4c091be334b3791ace8a816a539855e79beab3d68e1da09700b64e9501d4a"
+    },
+    {
+      "title": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261224/p23#a261224p23",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-24T19:55:10+00:00",
+      "published_raw": "Thu, 24 Dec 2026 14:55:10 -0500",
+      "collected_at": "2026-12-25T01:18:51.696890+00:00",
+      "timeline": "recent",
+      "title_hash": "f545d81a07f52f24de30529b531769c7c94a23ca8eec3d2d74b91797e6c94804"
+    },
+    {
+      "title": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\" (Dustin Volz/New York Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261224/p22#a261224p22",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-24T19:25:01+00:00",
+      "published_raw": "Thu, 24 Dec 2026 14:25:01 -0500",
+      "collected_at": "2026-12-25T01:18:51.696890+00:00",
+      "timeline": "recent",
+      "title_hash": "0dc89b298052f2cd485b619dce0336b07599b2101157e873b063d658f864f763"
+    },
     {
       "title": "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it \"can cause lots of problems\" (NBC News)",
       "title_zh": "",
