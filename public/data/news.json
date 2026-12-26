@@ -1,108 +1,173 @@
 {
-  "updated_at": "2026-12-26T17:39:46.465983+00:00",
-  "total": 1190,
-  "new_count": 6,
-  "active_sources": 11,
+  "updated_at": "2026-12-26T21:47:13.073203+00:00",
+  "total": 1195,
+  "new_count": 5,
+  "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-26T17:39:33.580831+00:00",
-      "checked_at": "2026-12-26T17:39:33.580836+00:00",
+      "last_success": "2026-12-26T21:47:07.046420+00:00",
+      "checked_at": "2026-12-26T21:47:07.046429+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2026-12-26T09:53:29.823835+00:00",
-      "checked_at": "2026-12-26T17:39:42.827145+00:00",
-      "status": "failed",
-      "count": 0
+      "last_success": "2026-12-26T21:47:10.248407+00:00",
+      "checked_at": "2026-12-26T21:47:10.248409+00:00",
+      "status": "success",
+      "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-26T17:39:42.974047+00:00",
-      "checked_at": "2026-12-26T17:39:42.974050+00:00",
+      "last_success": "2026-12-26T21:47:10.378252+00:00",
+      "checked_at": "2026-12-26T21:47:10.378254+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-26T17:39:43.246904+00:00",
-      "checked_at": "2026-12-26T17:39:43.246907+00:00",
+      "last_success": "2026-12-26T21:47:10.554401+00:00",
+      "checked_at": "2026-12-26T21:47:10.554403+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-26T17:39:43.477856+00:00",
-      "checked_at": "2026-12-26T17:39:43.477859+00:00",
+      "last_success": "2026-12-26T21:47:10.870218+00:00",
+      "checked_at": "2026-12-26T21:47:10.870220+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-26T17:39:43.660251+00:00",
-      "checked_at": "2026-12-26T17:39:43.660254+00:00",
+      "last_success": "2026-12-26T21:47:10.962724+00:00",
+      "checked_at": "2026-12-26T21:47:10.962727+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-26T17:39:43.768968+00:00",
-      "checked_at": "2026-12-26T17:39:43.768971+00:00",
+      "last_success": "2026-12-26T21:47:11.011668+00:00",
+      "checked_at": "2026-12-26T21:47:11.011669+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-26T17:39:44.908943+00:00",
-      "checked_at": "2026-12-26T17:39:44.908949+00:00",
+      "last_success": "2026-12-26T21:47:11.680526+00:00",
+      "checked_at": "2026-12-26T21:47:11.680528+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-26T17:39:45.020566+00:00",
-      "checked_at": "2026-12-26T17:39:45.020569+00:00",
+      "last_success": "2026-12-26T21:47:11.773573+00:00",
+      "checked_at": "2026-12-26T21:47:11.773575+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-26T17:39:45.206565+00:00",
-      "checked_at": "2026-12-26T17:39:45.206568+00:00",
+      "last_success": "2026-12-26T21:47:11.969993+00:00",
+      "checked_at": "2026-12-26T21:47:11.969994+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-26T17:39:46.131352+00:00",
-      "checked_at": "2026-12-26T17:39:46.131355+00:00",
+      "last_success": "2026-12-26T21:47:12.885528+00:00",
+      "checked_at": "2026-12-26T21:47:12.885529+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-26T17:39:46.465624+00:00",
-      "checked_at": "2026-12-26T17:39:46.465626+00:00",
+      "last_success": "2026-12-26T21:47:13.072949+00:00",
+      "checked_at": "2026-12-26T21:47:13.072951+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "vertical aluminum turntable by ruka studio transforms spinning records into kinetic art",
+      "title_zh": "",
+      "link": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-26T21:35:56+00:00",
+      "published_raw": "Sat, 26 Dec 2026 21:35:56 +0000",
+      "collected_at": "2026-12-26T21:47:12.885151+00:00",
+      "timeline": "recent",
+      "title_hash": "c8979acf2d1630abd3f50dc512ebfd8ff2164c408e530f0805ee23305348dd4d"
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "category": "产品应用",
+      "published": "2026-12-26T21:30:32+00:00",
+      "published_raw": "Sat, 26 Dec 2026 21:30:32 +0000",
+      "collected_at": "2026-12-26T21:47:10.962127+00:00",
+      "timeline": "recent",
+      "title_hash": "075b08bc6eb95b0a36263e17b326769d1c5a14c00c252a2a5fe361e352f2d02a"
+    },
+    {
+      "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261226/p9#a261226p9",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-26T20:10:03+00:00",
+      "published_raw": "Sat, 26 Dec 2026 15:10:03 -0500",
+      "collected_at": "2026-12-26T21:47:10.869774+00:00",
+      "timeline": "recent",
+      "title_hash": "c4fe74a9ae255aab4588c66e09fec489bd5e1ad93559c4652925b4662305aadb"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "category": "产品应用",
+      "published": "2026-12-26T18:25:12+00:00",
+      "published_raw": "Sat, 26 Dec 2026 18:25:12 +0000",
+      "collected_at": "2026-12-26T21:47:10.962127+00:00",
+      "timeline": "recent",
+      "title_hash": "b0d0ffcb030de0bb78dc7b42ef9516991d9e29c4ae0a07b5e6e2341d2f741b75"
+    },
+    {
+      "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261226/p8#a261226p8",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-26T18:01:17+00:00",
+      "published_raw": "Sat, 26 Dec 2026 13:01:17 -0500",
+      "collected_at": "2026-12-26T21:47:10.869774+00:00",
+      "timeline": "recent",
+      "title_hash": "534b6885fdd001c30c4978c30e476b09b1d49550f1b64c2e142742d6bcd36832"
+    },
     {
       "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
       "title_zh": "",
