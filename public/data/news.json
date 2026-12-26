@@ -1,108 +1,186 @@
 {
-  "updated_at": "2026-12-25T18:42:09.707996+00:00",
-  "total": 1164,
-  "new_count": 11,
+  "updated_at": "2026-12-26T01:09:29.776165+00:00",
+  "total": 1171,
+  "new_count": 7,
   "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-25T18:42:05.652484+00:00",
-      "checked_at": "2026-12-25T18:42:05.652492+00:00",
+      "last_success": "2026-12-26T01:09:26.566836+00:00",
+      "checked_at": "2026-12-26T01:09:26.566845+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2026-12-25T18:42:06.302311+00:00",
-      "checked_at": "2026-12-25T18:42:06.302313+00:00",
+      "last_success": "2026-12-26T01:09:26.751009+00:00",
+      "checked_at": "2026-12-26T01:09:26.751011+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-25T18:42:06.442664+00:00",
-      "checked_at": "2026-12-25T18:42:06.442666+00:00",
+      "last_success": "2026-12-26T01:09:26.825386+00:00",
+      "checked_at": "2026-12-26T01:09:26.825388+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-25T18:42:06.717286+00:00",
-      "checked_at": "2026-12-25T18:42:06.717288+00:00",
+      "last_success": "2026-12-26T01:09:27.214049+00:00",
+      "checked_at": "2026-12-26T01:09:27.214051+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-25T18:42:07.165606+00:00",
-      "checked_at": "2026-12-25T18:42:07.165608+00:00",
+      "last_success": "2026-12-26T01:09:27.748792+00:00",
+      "checked_at": "2026-12-26T01:09:27.748795+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-25T18:42:07.286673+00:00",
-      "checked_at": "2026-12-25T18:42:07.286675+00:00",
+      "last_success": "2026-12-26T01:09:27.831059+00:00",
+      "checked_at": "2026-12-26T01:09:27.831061+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-25T18:42:07.440969+00:00",
-      "checked_at": "2026-12-25T18:42:07.440971+00:00",
+      "last_success": "2026-12-26T01:09:27.927017+00:00",
+      "checked_at": "2026-12-26T01:09:27.927019+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-25T18:42:08.130750+00:00",
-      "checked_at": "2026-12-25T18:42:08.130753+00:00",
+      "last_success": "2026-12-26T01:09:28.720801+00:00",
+      "checked_at": "2026-12-26T01:09:28.720804+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-25T18:42:08.241265+00:00",
-      "checked_at": "2026-12-25T18:42:08.241267+00:00",
+      "last_success": "2026-12-26T01:09:28.799093+00:00",
+      "checked_at": "2026-12-26T01:09:28.799095+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-25T18:42:08.432333+00:00",
-      "checked_at": "2026-12-25T18:42:08.432334+00:00",
+      "last_success": "2026-12-26T01:09:28.937795+00:00",
+      "checked_at": "2026-12-26T01:09:28.937797+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-25T18:42:09.394123+00:00",
-      "checked_at": "2026-12-25T18:42:09.394125+00:00",
+      "last_success": "2026-12-26T01:09:29.613480+00:00",
+      "checked_at": "2026-12-26T01:09:29.613482+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-25T18:42:09.707673+00:00",
-      "checked_at": "2026-12-25T18:42:09.707675+00:00",
+      "last_success": "2026-12-26T01:09:29.775874+00:00",
+      "checked_at": "2026-12-26T01:09:29.775876+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "A look back at the European unicorns of 2026",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "source": "TechCrunch Startups",
+      "source_id": "tc-startups",
+      "category": "创业公司",
+      "published": "2026-12-25T23:45:00+00:00",
+      "published_raw": "Fri, 25 Dec 2026 23:45:00 +0000",
+      "collected_at": "2026-12-26T01:09:28.798290+00:00",
+      "timeline": "recent",
+      "title_hash": "823b3a9811b0c49dcf6182a57ad12056293599e1ac7da4b4e29dc2b44bd79932"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "category": "产品应用",
+      "published": "2026-12-25T23:25:29+00:00",
+      "published_raw": "Fri, 25 Dec 2026 23:25:29 +0000",
+      "collected_at": "2026-12-26T01:09:27.830313+00:00",
+      "timeline": "recent",
+      "title_hash": "b26eed9f20b954c5e118b1a9a1eb08cc7848e4d819274d0db1ebf480b4f0e52c"
+    },
+    {
+      "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261225/p14#a261225p14",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-25T22:40:00+00:00",
+      "published_raw": "Fri, 25 Dec 2026 17:40:00 -0500",
+      "collected_at": "2026-12-26T01:09:27.748209+00:00",
+      "timeline": "recent",
+      "title_hash": "243c7596c753499462bd4ebce1315bca4055bb725893cd59ac9c3d9204b695fc"
+    },
+    {
+      "title": "TOP 10 chairs of 2026",
+      "title_zh": "",
+      "link": "https://www.designboom.com/design/top-10-chairs-2026/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-25T21:35:12+00:00",
+      "published_raw": "Fri, 25 Dec 2026 21:35:12 +0000",
+      "collected_at": "2026-12-26T01:09:29.612987+00:00",
+      "timeline": "recent",
+      "title_hash": "ecaec530afe47ed32a4cf6962d02a3e420ba2a4f971c92b161b02b9d5afe2035"
+    },
+    {
+      "title": "New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261225/p13#a261225p13",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-25T21:05:01+00:00",
+      "published_raw": "Fri, 25 Dec 2026 16:05:01 -0500",
+      "collected_at": "2026-12-26T01:09:27.748209+00:00",
+      "timeline": "recent",
+      "title_hash": "db9bae756975d31e131d3e600bfe4e06f951bcc8835ae9ddc8c5858c0eccd21a"
+    },
+    {
+      "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261225/p12#a261225p12",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-25T19:10:01+00:00",
+      "published_raw": "Fri, 25 Dec 2026 14:10:01 -0500",
+      "collected_at": "2026-12-26T01:09:27.748209+00:00",
+      "timeline": "recent",
+      "title_hash": "447dcb2a48a1fb10f26ad8852b92996c50a4096199da771c224fdb01e98e84b8"
+    },
     {
       "title": "China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
       "title_zh": "",
@@ -1155,6 +1233,19 @@
       "collected_at": "2026-12-24T10:17:02.646022+00:00",
       "timeline": "recent",
       "title_hash": "1a29fb0367389361f3d4599e61a068ee2524fefb2004a68ca91346bb1061a210"
+    },
+    {
+      "title": "Flights by The Weather Channel",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/the-weather-channel",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-23T18:15:22+00:00",
+      "published_raw": "2026-12-23T10:15:22-08:00",
+      "collected_at": "2026-12-26T01:09:28.937092+00:00",
+      "timeline": "backfill",
+      "title_hash": "7adda5e38fbcaeb3c8a1bb414b50d2656fd5589f9057e6ebb3ca8acab6554e94"
     },
     {
       "title": "Flights by The Weather Channel",
