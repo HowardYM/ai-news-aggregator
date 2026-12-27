@@ -1,108 +1,121 @@
 {
-  "updated_at": "2026-12-26T21:47:13.073203+00:00",
-  "total": 1195,
-  "new_count": 5,
+  "updated_at": "2026-12-27T05:41:06.575384+00:00",
+  "total": 1196,
+  "new_count": 1,
   "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-26T21:47:07.046420+00:00",
-      "checked_at": "2026-12-26T21:47:07.046429+00:00",
+      "last_success": "2026-12-27T05:41:03.243622+00:00",
+      "checked_at": "2026-12-27T05:41:03.243628+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2026-12-26T21:47:10.248407+00:00",
-      "checked_at": "2026-12-26T21:47:10.248409+00:00",
+      "last_success": "2026-12-27T05:41:03.397153+00:00",
+      "checked_at": "2026-12-27T05:41:03.397156+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-26T21:47:10.378252+00:00",
-      "checked_at": "2026-12-26T21:47:10.378254+00:00",
+      "last_success": "2026-12-27T05:41:03.525669+00:00",
+      "checked_at": "2026-12-27T05:41:03.525673+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-26T21:47:10.554401+00:00",
-      "checked_at": "2026-12-26T21:47:10.554403+00:00",
+      "last_success": "2026-12-27T05:41:03.752020+00:00",
+      "checked_at": "2026-12-27T05:41:03.752023+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-26T21:47:10.870218+00:00",
-      "checked_at": "2026-12-26T21:47:10.870220+00:00",
+      "last_success": "2026-12-27T05:41:03.886130+00:00",
+      "checked_at": "2026-12-27T05:41:03.886133+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-26T21:47:10.962724+00:00",
-      "checked_at": "2026-12-26T21:47:10.962727+00:00",
+      "last_success": "2026-12-27T05:41:03.972428+00:00",
+      "checked_at": "2026-12-27T05:41:03.972431+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-26T21:47:11.011668+00:00",
-      "checked_at": "2026-12-26T21:47:11.011669+00:00",
+      "last_success": "2026-12-27T05:41:04.022834+00:00",
+      "checked_at": "2026-12-27T05:41:04.022836+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-26T21:47:11.680526+00:00",
-      "checked_at": "2026-12-26T21:47:11.680528+00:00",
+      "last_success": "2026-12-27T05:41:04.996910+00:00",
+      "checked_at": "2026-12-27T05:41:04.996914+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-26T21:47:11.773573+00:00",
-      "checked_at": "2026-12-26T21:47:11.773575+00:00",
+      "last_success": "2026-12-27T05:41:05.081074+00:00",
+      "checked_at": "2026-12-27T05:41:05.081077+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-26T21:47:11.969993+00:00",
-      "checked_at": "2026-12-26T21:47:11.969994+00:00",
+      "last_success": "2026-12-27T05:41:05.309703+00:00",
+      "checked_at": "2026-12-27T05:41:05.309706+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-26T21:47:12.885528+00:00",
-      "checked_at": "2026-12-26T21:47:12.885529+00:00",
+      "last_success": "2026-12-27T05:41:06.337387+00:00",
+      "checked_at": "2026-12-27T05:41:06.337389+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-26T21:47:13.072949+00:00",
-      "checked_at": "2026-12-26T21:47:13.072951+00:00",
+      "last_success": "2026-12-27T05:41:06.575024+00:00",
+      "checked_at": "2026-12-27T05:41:06.575027+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261226/p10#a261226p10",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-27T01:10:01+00:00",
+      "published_raw": "Sat, 26 Dec 2026 20:10:01 -0500",
+      "collected_at": "2026-12-27T05:41:03.885281+00:00",
+      "timeline": "recent",
+      "title_hash": "7ea702f1669aa09ff1dfbe4b228740b7e48a446b96519b1b236c6fb4b2c58532"
+    },
     {
       "title": "vertical aluminum turntable by ruka studio transforms spinning records into kinetic art",
       "title_zh": "",
