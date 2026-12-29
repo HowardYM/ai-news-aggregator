@@ -1,108 +1,160 @@
 {
-  "updated_at": "2026-12-28T22:25:02.740163+00:00",
-  "total": 1277,
-  "new_count": 20,
-  "active_sources": 11,
+  "updated_at": "2026-12-29T07:01:51.055906+00:00",
+  "total": 1281,
+  "new_count": 4,
+  "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-28T22:24:49.437478+00:00",
-      "checked_at": "2026-12-28T22:24:49.437483+00:00",
+      "last_success": "2026-12-29T07:01:47.409173+00:00",
+      "checked_at": "2026-12-29T07:01:47.409178+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2026-12-28T01:03:25.792569+00:00",
-      "checked_at": "2026-12-28T22:24:58.715229+00:00",
-      "status": "failed",
-      "count": 0
+      "last_success": "2026-12-29T07:01:48.009772+00:00",
+      "checked_at": "2026-12-29T07:01:48.009775+00:00",
+      "status": "success",
+      "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-28T22:24:58.811814+00:00",
-      "checked_at": "2026-12-28T22:24:58.811817+00:00",
+      "last_success": "2026-12-29T07:01:48.089506+00:00",
+      "checked_at": "2026-12-29T07:01:48.089509+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-28T22:24:59.717471+00:00",
-      "checked_at": "2026-12-28T22:24:59.717474+00:00",
+      "last_success": "2026-12-29T07:01:48.485274+00:00",
+      "checked_at": "2026-12-29T07:01:48.485276+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-28T22:25:00.275517+00:00",
-      "checked_at": "2026-12-28T22:25:00.275520+00:00",
+      "last_success": "2026-12-29T07:01:48.871212+00:00",
+      "checked_at": "2026-12-29T07:01:48.871215+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-28T22:25:00.441904+00:00",
-      "checked_at": "2026-12-28T22:25:00.441906+00:00",
+      "last_success": "2026-12-29T07:01:48.963964+00:00",
+      "checked_at": "2026-12-29T07:01:48.963967+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-28T22:25:00.546889+00:00",
-      "checked_at": "2026-12-28T22:25:00.546891+00:00",
+      "last_success": "2026-12-29T07:01:49.045044+00:00",
+      "checked_at": "2026-12-29T07:01:49.045046+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-28T22:25:01.428687+00:00",
-      "checked_at": "2026-12-28T22:25:01.428692+00:00",
+      "last_success": "2026-12-29T07:01:49.900202+00:00",
+      "checked_at": "2026-12-29T07:01:49.900206+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-28T22:25:01.572797+00:00",
-      "checked_at": "2026-12-28T22:25:01.572799+00:00",
+      "last_success": "2026-12-29T07:01:49.987779+00:00",
+      "checked_at": "2026-12-29T07:01:49.987781+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-28T22:25:01.727683+00:00",
-      "checked_at": "2026-12-28T22:25:01.727685+00:00",
+      "last_success": "2026-12-29T07:01:50.121663+00:00",
+      "checked_at": "2026-12-29T07:01:50.121666+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-28T22:25:02.459947+00:00",
-      "checked_at": "2026-12-28T22:25:02.459949+00:00",
+      "last_success": "2026-12-29T07:01:50.838917+00:00",
+      "checked_at": "2026-12-29T07:01:50.838919+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-28T22:25:02.739764+00:00",
-      "checked_at": "2026-12-28T22:25:02.739767+00:00",
+      "last_success": "2026-12-29T07:01:51.055483+00:00",
+      "checked_at": "2026-12-29T07:01:51.055486+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261228/p24#a261228p24",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-29T03:45:01+00:00",
+      "published_raw": "Mon, 28 Dec 2026 22:45:01 -0500",
+      "collected_at": "2026-12-29T07:01:48.870589+00:00",
+      "timeline": "recent",
+      "title_hash": "1568e8488a842df1cd72e5d32d6e77d84de11a144e765c7ddf52af931e72c021"
+    },
+    {
+      "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261228/p23#a261228p23",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-29T01:41:52+00:00",
+      "published_raw": "Mon, 28 Dec 2026 20:41:52 -0500",
+      "collected_at": "2026-12-29T07:01:48.870589+00:00",
+      "timeline": "recent",
+      "title_hash": "9aa3fef595027d25b8421b9285fbd43472097c8143ba9bd246a45bb6d32323d9"
+    },
+    {
+      "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261228/p22#a261228p22",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-29T00:50:32+00:00",
+      "published_raw": "Mon, 28 Dec 2026 19:50:32 -0500",
+      "collected_at": "2026-12-29T07:01:48.870589+00:00",
+      "timeline": "recent",
+      "title_hash": "1dbe376d4333f9d684dc3e4ff3d5711387d5239da9f98bbe05ccee60f440d21b"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "category": "产品应用",
+      "published": "2026-12-28T22:30:28+00:00",
+      "published_raw": "Mon, 28 Dec 2026 22:30:28 +0000",
+      "collected_at": "2026-12-29T07:01:48.963022+00:00",
+      "timeline": "recent",
+      "title_hash": "850e73f91d61625661fcb5077f75120ebfdbebbf5d47289d1beff643014ebbe4"
+    },
     {
       "title": "TOP 10 chapter stories of 2026",
       "title_zh": "",
