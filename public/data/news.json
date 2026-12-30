@@ -1,108 +1,251 @@
 {
-  "updated_at": "2026-12-29T23:34:32.857034+00:00",
-  "total": 1338,
-  "new_count": 14,
+  "updated_at": "2026-12-30T06:18:01.689516+00:00",
+  "total": 1354,
+  "new_count": 16,
   "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-29T23:34:25.555589+00:00",
-      "checked_at": "2026-12-29T23:34:25.555594+00:00",
+      "last_success": "2026-12-30T06:17:58.258070+00:00",
+      "checked_at": "2026-12-30T06:17:58.258077+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2026-12-29T23:34:29.376801+00:00",
-      "checked_at": "2026-12-29T23:34:29.376803+00:00",
+      "last_success": "2026-12-30T06:17:58.443979+00:00",
+      "checked_at": "2026-12-30T06:17:58.443981+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-29T23:34:29.513700+00:00",
-      "checked_at": "2026-12-29T23:34:29.513701+00:00",
+      "last_success": "2026-12-30T06:17:58.597909+00:00",
+      "checked_at": "2026-12-30T06:17:58.597911+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-29T23:34:29.832338+00:00",
-      "checked_at": "2026-12-29T23:34:29.832339+00:00",
+      "last_success": "2026-12-30T06:17:58.925400+00:00",
+      "checked_at": "2026-12-30T06:17:58.925402+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-29T23:34:30.320143+00:00",
-      "checked_at": "2026-12-29T23:34:30.320145+00:00",
+      "last_success": "2026-12-30T06:17:59.411717+00:00",
+      "checked_at": "2026-12-30T06:17:59.411719+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-29T23:34:30.441887+00:00",
-      "checked_at": "2026-12-29T23:34:30.441888+00:00",
+      "last_success": "2026-12-30T06:17:59.531796+00:00",
+      "checked_at": "2026-12-30T06:17:59.531798+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-29T23:34:30.614799+00:00",
-      "checked_at": "2026-12-29T23:34:30.614800+00:00",
+      "last_success": "2026-12-30T06:17:59.650579+00:00",
+      "checked_at": "2026-12-30T06:17:59.650581+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-29T23:34:31.275484+00:00",
-      "checked_at": "2026-12-29T23:34:31.275487+00:00",
+      "last_success": "2026-12-30T06:18:00.420421+00:00",
+      "checked_at": "2026-12-30T06:18:00.420424+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-29T23:34:31.375422+00:00",
-      "checked_at": "2026-12-29T23:34:31.375423+00:00",
+      "last_success": "2026-12-30T06:18:00.520188+00:00",
+      "checked_at": "2026-12-30T06:18:00.520190+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-29T23:34:31.557939+00:00",
-      "checked_at": "2026-12-29T23:34:31.557940+00:00",
+      "last_success": "2026-12-30T06:18:00.689689+00:00",
+      "checked_at": "2026-12-30T06:18:00.689691+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-29T23:34:32.567493+00:00",
-      "checked_at": "2026-12-29T23:34:32.567494+00:00",
+      "last_success": "2026-12-30T06:18:01.459870+00:00",
+      "checked_at": "2026-12-30T06:18:01.459871+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-29T23:34:32.856734+00:00",
-      "checked_at": "2026-12-29T23:34:32.856735+00:00",
+      "last_success": "2026-12-30T06:18:01.689185+00:00",
+      "checked_at": "2026-12-30T06:18:01.689187+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom (The Information)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261230/p4#a261230p4",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-30T06:10:16+00:00",
+      "published_raw": "Wed, 30 Dec 2026 01:10:16 -0500",
+      "collected_at": "2026-12-30T06:17:59.411187+00:00",
+      "timeline": "recent",
+      "title_hash": "a8a7caea58a9717a876c3357c9c34405efdc410b1ffcc3b0c27dde8e8c2c10b8"
+    },
+    {
+      "title": "Singapore faces a wave of cyberattacks that have compromised the personal data of millions of people, exposing vulnerabilities in its digitally advanced economy (Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261230/p3#a261230p3",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-30T06:05:00+00:00",
+      "published_raw": "Wed, 30 Dec 2026 01:05:00 -0500",
+      "collected_at": "2026-12-30T06:17:59.411187+00:00",
+      "timeline": "recent",
+      "title_hash": "30458b905332ac69382ccac0afbb54d6b00df6a1fa60bcaa23af6c5d8a2b17ba"
+    },
+    {
+      "title": "The OpenAI Foundation met its goal of committing $1B to 200+ organizations in December, three months early, and has disbursed about a third of the funds so far (Cristina Criddle/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261230/p2#a261230p2",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-30T05:55:00+00:00",
+      "published_raw": "Wed, 30 Dec 2026 00:55:00 -0500",
+      "collected_at": "2026-12-30T06:17:59.411187+00:00",
+      "timeline": "recent",
+      "title_hash": "1f1f97b9d9e0cbf3143e6a715acadab39f21cf4c062c1733b87905b549e35d78"
+    },
+    {
+      "title": "South Korea's FTC blocks Naver's acquisition of Dunamu, owner of Upbit, the country's largest crypto exchange, over concerns the deal would restrict competition (Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261230/p1#a261230p1",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-30T05:25:02+00:00",
+      "published_raw": "Wed, 30 Dec 2026 00:25:02 -0500",
+      "collected_at": "2026-12-30T06:17:59.411187+00:00",
+      "timeline": "recent",
+      "title_hash": "621299f21f95237df1592f8aaaf45bbc49d9b6979853425366255dd471a1365b"
+    },
+    {
+      "title": "Entrust agrees to acquire PlainID, which develops enterprise authorization management tech for AI agents, sources say for ~$250M; PlainID has raised ~$100M (Meir Orbach/CTech)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261229/p28#a261229p28",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-30T04:50:01+00:00",
+      "published_raw": "Tue, 29 Dec 2026 23:50:01 -0500",
+      "collected_at": "2026-12-30T06:17:59.411187+00:00",
+      "timeline": "recent",
+      "title_hash": "71359ae286c1e7b2c9be02421535db60b88e98f9627ee4a0a72ee5989fbe7dfc"
+    },
+    {
+      "title": "A federal judge rules Trump Media's Truth API, which sells \"real-time\" access to Trump's Truth Social posts, likely violates the First and Fifth amendments (Todd Spangler/Variety)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261229/p27#a261229p27",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-30T02:20:00+00:00",
+      "published_raw": "Tue, 29 Dec 2026 21:20:00 -0500",
+      "collected_at": "2026-12-30T06:17:59.411187+00:00",
+      "timeline": "recent",
+      "title_hash": "67f1b7e0b664569bbd9e9376f6b58ae07fec526d43f3462ea1ca572970a8ebdb"
+    },
+    {
+      "title": "How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography's credibility as a 200-year-old institution (Jason Farago/New York Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261229/p26#a261229p26",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-30T01:10:01+00:00",
+      "published_raw": "Tue, 29 Dec 2026 20:10:01 -0500",
+      "collected_at": "2026-12-30T06:17:59.411187+00:00",
+      "timeline": "recent",
+      "title_hash": "0708fec8dcb26144e49ead887286e91903b03bdb0cb4286108ec18929f1e3437"
+    },
+    {
+      "title": "Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed (The Information)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261229/p25#a261229p25",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-30T00:20:00+00:00",
+      "published_raw": "Tue, 29 Dec 2026 19:20:00 -0500",
+      "collected_at": "2026-12-30T06:17:59.411187+00:00",
+      "timeline": "recent",
+      "title_hash": "16d03688454017d88adb08060c7698942487e48155a2bd1e42df507b281669c3"
+    },
+    {
+      "title": "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies (Laura Bratton/The Information)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261229/p24#a261229p24",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-30T00:05:00+00:00",
+      "published_raw": "Tue, 29 Dec 2026 19:05:00 -0500",
+      "collected_at": "2026-12-30T06:17:59.411187+00:00",
+      "timeline": "recent",
+      "title_hash": "103bc5a3eb793bb88a4e31a3f45a113be241ee4ea09c8e07af033b80e7be0382"
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "category": "产品应用",
+      "published": "2026-12-30T00:02:26+00:00",
+      "published_raw": "Wed, 30 Dec 2026 00:02:26 +0000",
+      "collected_at": "2026-12-30T06:17:59.531099+00:00",
+      "timeline": "recent",
+      "title_hash": "70a29d3d0dd0b13737dd9bc06fdeb983963f6f9895207ea1d7e4916c228e8bb5"
+    },
+    {
+      "title": "An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware (Patrick Wardle/Objective-See's Blog)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261229/p23#a261229p23",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-29T23:50:01+00:00",
+      "published_raw": "Tue, 29 Dec 2026 18:50:01 -0500",
+      "collected_at": "2026-12-30T06:17:59.411187+00:00",
+      "timeline": "recent",
+      "title_hash": "eea6f1caf5da1adaeb55e2247ae75e27326c0dc21cdf8d30c4e206f8b248adc0"
+    },
     {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "title_zh": "",
@@ -180,6 +323,19 @@
       "collected_at": "2026-12-29T23:34:30.319715+00:00",
       "timeline": "recent",
       "title_hash": "8834a5795e53bc3837726b5fed70e811f55eb0c528abad09e0b36ffb8bb7ef3e"
+    },
+    {
+      "title": "TOP 10: 2026’s most innovative homes under 65 sqm",
+      "title_zh": "",
+      "link": "https://www.designboom.com/architecture/top-10-homes-under-65-sqm-of-2026/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-29T21:25:20+00:00",
+      "published_raw": "Tue, 29 Dec 2026 21:25:20 +0000",
+      "collected_at": "2026-12-30T06:18:01.459446+00:00",
+      "timeline": "recent",
+      "title_hash": "435e5152470e5c4143da072183e573f819863cd89f777ebf351026b530b30eb6"
     },
     {
       "title": "At an event this summer, Alexandr Wang said AI will create \"incredible abundance\", build better businesses than humans, show \"capitalism is a false aim\", more (Cade Metz/New York Times)",
@@ -897,6 +1053,19 @@
       "title_hash": "1ee84209a5066c1821cb323f05515d5e5f7336d7553476657ca615c06a29c436"
     },
     {
+      "title": "Latte",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/latte",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-28T14:51:36+00:00",
+      "published_raw": "2026-12-28T06:51:36-08:00",
+      "collected_at": "2026-12-30T06:18:00.689066+00:00",
+      "timeline": "recent",
+      "title_hash": "201c8cbbff58fbfa7cc259eb37e08f7eb8eaf5d2b2fa50046bd44fc4dd7eff2f"
+    },
+    {
       "title": "China is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitree and Deep Robotics (Brian Spegele/Wall Street Journal)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261228/p16#a261228p16",
@@ -908,6 +1077,19 @@
       "collected_at": "2026-12-28T22:25:00.274877+00:00",
       "timeline": "recent",
       "title_hash": "95cafe7ce51d75c02f2814475bd5f580c637b811ca3885aa01f5903ca6ec7e4b"
+    },
+    {
+      "title": "Ask by AllthingsPM",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-28T14:32:47+00:00",
+      "published_raw": "2026-12-28T06:32:47-08:00",
+      "collected_at": "2026-12-30T06:18:00.689066+00:00",
+      "timeline": "recent",
+      "title_hash": "721f67dd2e656f618a456fabb624ecee04834af7287f1fac74ce8b3046c29284"
     },
     {
       "title": "Cloudy",
@@ -1038,6 +1220,19 @@
       "collected_at": "2026-12-28T22:25:00.274877+00:00",
       "timeline": "recent",
       "title_hash": "8322058038b2d38a9a08cae709eaec56f46db3869afe90ded025fd06c6ee841c"
+    },
+    {
+      "title": "ClipStyles",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/clipstyles",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-28T11:22:24+00:00",
+      "published_raw": "2026-12-28T03:22:24-08:00",
+      "collected_at": "2026-12-30T06:18:00.689066+00:00",
+      "timeline": "recent",
+      "title_hash": "c6107ba0da16dcdcba974205faa0e14869eee130c63fb9057f452b942b220b50"
     },
     {
       "title": "Springer Nature takes publishing systems offline over a Dec. 24 cybersecurity incident and says there's \"no evidence that research records have been impacted\" (Victoria Forster/Forbes)",
@@ -1675,6 +1870,19 @@
       "collected_at": "2026-12-27T13:11:53.638490+00:00",
       "timeline": "recent",
       "title_hash": "0fe5fc4c95c8a463fc4f3e5018e13153b7518ede715088eec15bdec34f1ced1e"
+    },
+    {
+      "title": "Invofox Field Provenance",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/invofox",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-27T02:49:05+00:00",
+      "published_raw": "2026-12-26T18:49:05-08:00",
+      "collected_at": "2026-12-30T06:18:00.689066+00:00",
+      "timeline": "backfill",
+      "title_hash": "a3c489de9cdea82c935fe4d61d02489f5a809ee4d3d1baf2299a251cd1ff73ec"
     },
     {
       "title": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
