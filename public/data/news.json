@@ -1,108 +1,186 @@
 {
-  "updated_at": "2026-12-30T16:58:46.637240+00:00",
-  "total": 1398,
-  "new_count": 44,
+  "updated_at": "2026-12-30T23:36:46.849653+00:00",
+  "total": 1404,
+  "new_count": 6,
   "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-30T16:58:42.224137+00:00",
-      "checked_at": "2026-12-30T16:58:42.224141+00:00",
+      "last_success": "2026-12-30T23:36:42.545422+00:00",
+      "checked_at": "2026-12-30T23:36:42.545430+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2026-12-30T16:58:42.445466+00:00",
-      "checked_at": "2026-12-30T16:58:42.445468+00:00",
+      "last_success": "2026-12-30T23:36:42.915886+00:00",
+      "checked_at": "2026-12-30T23:36:42.915889+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-30T16:58:42.582507+00:00",
-      "checked_at": "2026-12-30T16:58:42.582510+00:00",
+      "last_success": "2026-12-30T23:36:43.065305+00:00",
+      "checked_at": "2026-12-30T23:36:43.065308+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-30T16:58:43.483165+00:00",
-      "checked_at": "2026-12-30T16:58:43.483167+00:00",
+      "last_success": "2026-12-30T23:36:43.323990+00:00",
+      "checked_at": "2026-12-30T23:36:43.323994+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-30T16:58:43.972431+00:00",
-      "checked_at": "2026-12-30T16:58:43.972434+00:00",
+      "last_success": "2026-12-30T23:36:43.873848+00:00",
+      "checked_at": "2026-12-30T23:36:43.873851+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-30T16:58:44.188764+00:00",
-      "checked_at": "2026-12-30T16:58:44.188766+00:00",
+      "last_success": "2026-12-30T23:36:44.048563+00:00",
+      "checked_at": "2026-12-30T23:36:44.048566+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-30T16:58:44.327423+00:00",
-      "checked_at": "2026-12-30T16:58:44.327426+00:00",
+      "last_success": "2026-12-30T23:36:44.151978+00:00",
+      "checked_at": "2026-12-30T23:36:44.151980+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-30T16:58:45.131961+00:00",
-      "checked_at": "2026-12-30T16:58:45.131964+00:00",
+      "last_success": "2026-12-30T23:36:45.177793+00:00",
+      "checked_at": "2026-12-30T23:36:45.177798+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-30T16:58:45.275728+00:00",
-      "checked_at": "2026-12-30T16:58:45.275730+00:00",
+      "last_success": "2026-12-30T23:36:45.290154+00:00",
+      "checked_at": "2026-12-30T23:36:45.290157+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-30T16:58:45.437356+00:00",
-      "checked_at": "2026-12-30T16:58:45.437358+00:00",
+      "last_success": "2026-12-30T23:36:45.479308+00:00",
+      "checked_at": "2026-12-30T23:36:45.479310+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-30T16:58:46.380659+00:00",
-      "checked_at": "2026-12-30T16:58:46.380661+00:00",
+      "last_success": "2026-12-30T23:36:46.474839+00:00",
+      "checked_at": "2026-12-30T23:36:46.474841+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-30T16:58:46.636864+00:00",
-      "checked_at": "2026-12-30T16:58:46.636865+00:00",
+      "last_success": "2026-12-30T23:36:46.849080+00:00",
+      "checked_at": "2026-12-30T23:36:46.849083+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months (Stephen Alpher/CoinDesk)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261230/p33#a261230p33",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-30T23:30:01+00:00",
+      "published_raw": "Wed, 30 Dec 2026 18:30:01 -0500",
+      "collected_at": "2026-12-30T23:36:43.873021+00:00",
+      "timeline": "recent",
+      "title_hash": "091d418e51054258d8dc68ba778318e30e690f88afb943a4b03ce8766e4ed78e"
+    },
+    {
+      "title": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261230/p32#a261230p32",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-30T22:30:00+00:00",
+      "published_raw": "Wed, 30 Dec 2026 17:30:00 -0500",
+      "collected_at": "2026-12-30T23:36:43.873021+00:00",
+      "timeline": "recent",
+      "title_hash": "0b6ce652836fc7198ba63906e4fe93d161ad130bda9a4419399cfe76230dea88"
+    },
+    {
+      "title": "The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences (Nate Silver/Silver Bulletin)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261230/p31#a261230p31",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-30T22:10:00+00:00",
+      "published_raw": "Wed, 30 Dec 2026 17:10:00 -0500",
+      "collected_at": "2026-12-30T23:36:43.873021+00:00",
+      "timeline": "recent",
+      "title_hash": "1ec48c9d60e80c5149cdbcf8f7009d8b2b1684f2f9bf58ee0b1091ae7064544d"
+    },
+    {
+      "title": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010 (Sangmi Cha/Bloomberg)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261230/p30#a261230p30",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-30T21:00:12+00:00",
+      "published_raw": "Wed, 30 Dec 2026 16:00:12 -0500",
+      "collected_at": "2026-12-30T23:36:43.873021+00:00",
+      "timeline": "recent",
+      "title_hash": "3b968e149e571d7449d26c3bed610413ddd8940646bf1c6ae9056a81de2b693b"
+    },
+    {
+      "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261230/p29#a261230p29",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-30T19:05:00+00:00",
+      "published_raw": "Wed, 30 Dec 2026 14:05:00 -0500",
+      "collected_at": "2026-12-30T23:36:43.873021+00:00",
+      "timeline": "recent",
+      "title_hash": "755311b0ad61e575201ea346f753d2a030e80609a91a4651788de3c2ae2d041a"
+    },
+    {
+      "title": "Trump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death (Cassandra Dumay/Politico)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261230/p28#a261230p28",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-30T17:05:00+00:00",
+      "published_raw": "Wed, 30 Dec 2026 12:05:00 -0500",
+      "collected_at": "2026-12-30T23:36:43.873021+00:00",
+      "timeline": "recent",
+      "title_hash": "45186b9ae241d7a3c4261ad3b759db32cd14373737d055b9adb594b15ba7ccf0"
+    },
     {
       "title": "Mozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue (Jim Edwards/Fortune)",
       "title_zh": "",
