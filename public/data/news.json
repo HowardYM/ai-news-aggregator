@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-31T06:15:18.692704+00:00",
-  "total": 1411,
-  "new_count": 7,
+  "updated_at": "2026-12-31T14:35:48.583853+00:00",
+  "total": 1429,
+  "new_count": 18,
   "active_sources": 11,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2026-12-31T06:15:06.787218+00:00",
-      "checked_at": "2026-12-31T06:15:06.787222+00:00",
+      "last_success": "2026-12-31T14:35:36.287357+00:00",
+      "checked_at": "2026-12-31T14:35:36.287362+00:00",
       "status": "success",
       "count": 20
     },
@@ -17,92 +17,235 @@
       "name": "Google DeepMind",
       "source_id": "deepmind",
       "last_success": "2026-12-30T23:36:42.915886+00:00",
-      "checked_at": "2026-12-31T06:15:16.070307+00:00",
+      "checked_at": "2026-12-31T14:35:45.452909+00:00",
       "status": "failed",
       "count": 0
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2026-12-31T06:15:16.165372+00:00",
-      "checked_at": "2026-12-31T06:15:16.165375+00:00",
+      "last_success": "2026-12-31T14:35:45.597830+00:00",
+      "checked_at": "2026-12-31T14:35:45.597832+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2026-12-31T06:15:16.397647+00:00",
-      "checked_at": "2026-12-31T06:15:16.397649+00:00",
+      "last_success": "2026-12-31T14:35:45.857583+00:00",
+      "checked_at": "2026-12-31T14:35:45.857585+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2026-12-31T06:15:16.618231+00:00",
-      "checked_at": "2026-12-31T06:15:16.618233+00:00",
+      "last_success": "2026-12-31T14:35:46.086325+00:00",
+      "checked_at": "2026-12-31T14:35:46.086327+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2026-12-31T06:15:16.750616+00:00",
-      "checked_at": "2026-12-31T06:15:16.750617+00:00",
+      "last_success": "2026-12-31T14:35:46.203418+00:00",
+      "checked_at": "2026-12-31T14:35:46.203420+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2026-12-31T06:15:16.881631+00:00",
-      "checked_at": "2026-12-31T06:15:16.881633+00:00",
+      "last_success": "2026-12-31T14:35:46.318473+00:00",
+      "checked_at": "2026-12-31T14:35:46.318475+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2026-12-31T06:15:17.604980+00:00",
-      "checked_at": "2026-12-31T06:15:17.604984+00:00",
+      "last_success": "2026-12-31T14:35:47.103328+00:00",
+      "checked_at": "2026-12-31T14:35:47.103332+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2026-12-31T06:15:17.690096+00:00",
-      "checked_at": "2026-12-31T06:15:17.690098+00:00",
+      "last_success": "2026-12-31T14:35:47.205605+00:00",
+      "checked_at": "2026-12-31T14:35:47.205607+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2026-12-31T06:15:17.838693+00:00",
-      "checked_at": "2026-12-31T06:15:17.838695+00:00",
+      "last_success": "2026-12-31T14:35:47.396785+00:00",
+      "checked_at": "2026-12-31T14:35:47.396787+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2026-12-31T06:15:18.487338+00:00",
-      "checked_at": "2026-12-31T06:15:18.487340+00:00",
+      "last_success": "2026-12-31T14:35:48.346325+00:00",
+      "checked_at": "2026-12-31T14:35:48.346327+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2026-12-31T06:15:18.692369+00:00",
-      "checked_at": "2026-12-31T06:15:18.692371+00:00",
+      "last_success": "2026-12-31T14:35:48.583494+00:00",
+      "checked_at": "2026-12-31T14:35:48.583496+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261231/p9#a261231p9",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-31T12:25:01+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:25:01 -0500",
+      "collected_at": "2026-12-31T14:35:46.085766+00:00",
+      "timeline": "recent",
+      "title_hash": "94c43f665a8daad8e3c66b01b1551117150caf162ab32d49977f3ecb194600ed"
+    },
+    {
+      "title": "2026’s biggest power play",
+      "title_zh": "",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge",
+      "source_id": "verge",
+      "category": "产品应用",
+      "published": "2026-12-31T12:00:00+00:00",
+      "published_raw": "2026-12-31T07:00:00-05:00",
+      "collected_at": "2026-12-31T14:35:46.318023+00:00",
+      "timeline": "recent",
+      "title_hash": "22d48f677a7c5b57e4b4b569bc84374c959554f0397eceddfcdc9b88e8c0698e"
+    },
+    {
+      "title": "the intimacy of spoons and how they can change the taste of food",
+      "title_zh": "",
+      "link": "https://www.designboom.com/design/intimacy-spoons-how-changes-taste-food-cutlery/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-31T11:50:21+00:00",
+      "published_raw": "Thu, 31 Dec 2026 11:50:21 +0000",
+      "collected_at": "2026-12-31T14:35:48.345823+00:00",
+      "timeline": "recent",
+      "title_hash": "b7ca9881c62d404454e1975d5479a5ca27fc255566efe44b139c53da14df2616"
+    },
+    {
+      "title": "37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products (Marcus Mendes/9to5Mac)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261231/p8#a261231p8",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-31T11:25:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 06:25:00 -0500",
+      "collected_at": "2026-12-31T14:35:46.085766+00:00",
+      "timeline": "recent",
+      "title_hash": "341fc6bc6d5aa3c920a40956d3d119dfacecd14e3064a3512425108f6dc9126a"
+    },
+    {
+      "title": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more (David Bellamy/@davidrbellamy)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261231/p7#a261231p7",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-31T10:45:01+00:00",
+      "published_raw": "Thu, 31 Dec 2026 05:45:01 -0500",
+      "collected_at": "2026-12-31T14:35:46.085766+00:00",
+      "timeline": "recent",
+      "title_hash": "788ba3c585007a6feacea5bda787b30272bf4a99ce4783fa1ff1ac6880068ebc"
+    },
+    {
+      "title": "a kitchen doubles as a library in this playful renovation of a 1950s apartment",
+      "title_zh": "",
+      "link": "https://www.designboom.com/architecture/double-sided-kitchen-doubles-library-renovation-house-apartment-guillermo-trapiello/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-31T10:23:22+00:00",
+      "published_raw": "Thu, 31 Dec 2026 10:23:22 +0000",
+      "collected_at": "2026-12-31T14:35:48.345823+00:00",
+      "timeline": "recent",
+      "title_hash": "aa55f10cb0b9165143a1538c71f0596705e70ccd46ebebcdbe3ac55673c7ece2"
+    },
+    {
+      "title": "yuji okitsu translates bao bao issey miyake’s geometric bags into optical lens installation in hong kong",
+      "title_zh": "",
+      "link": "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2026-12-31T07:45:07+00:00",
+      "published_raw": "Thu, 31 Dec 2026 07:45:07 +0000",
+      "collected_at": "2026-12-31T14:35:48.345823+00:00",
+      "timeline": "recent",
+      "title_hash": "22a08448fdff3f5cd17617ee777439be17678fe9e9552e2d8bd1a30533f713d6"
+    },
+    {
+      "title": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261231/p6#a261231p6",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-31T07:35:01+00:00",
+      "published_raw": "Thu, 31 Dec 2026 02:35:01 -0500",
+      "collected_at": "2026-12-31T14:35:46.085766+00:00",
+      "timeline": "recent",
+      "title_hash": "dab637c270dd9bdcaca7461af17b8a970299cdb06bb6a39ae04c69dc38e3e931"
+    },
+    {
+      "title": "Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better (Soulless)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261231/p5#a261231p5",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-31T06:45:01+00:00",
+      "published_raw": "Thu, 31 Dec 2026 01:45:01 -0500",
+      "collected_at": "2026-12-31T14:35:46.085766+00:00",
+      "timeline": "recent",
+      "title_hash": "c6b528146b0177314853e697b65e6ce13dcf6ee70562c5726e17de0ce670bb50"
+    },
+    {
+      "title": "Hedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026 (Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261231/p4#a261231p4",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2026-12-31T06:30:00+00:00",
+      "published_raw": "Thu, 31 Dec 2026 01:30:00 -0500",
+      "collected_at": "2026-12-31T14:35:46.085766+00:00",
+      "timeline": "recent",
+      "title_hash": "a604b8b34df8a0379ac64898785fda74542a997a7cfe6d1cc81f65b3ca7bc4ee"
+    },
+    {
+      "title": "Documents show Chinese chipmakers rely heavily on foreign machinery and expertise; SemiAnalysis says China produced just five immersion DUV machines in 2026 (Eduardo Baptista/Reuters)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/261231/p3#a261231p3",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2026-12-31T06:15:03+00:00",
+      "published_raw": "Thu, 31 Dec 2026 01:15:03 -0500",
+      "collected_at": "2026-12-31T14:35:46.085766+00:00",
+      "timeline": "recent",
+      "title_hash": "f6ad9e20bfd6b511f010b49ccce4d10b8d31bca84d6b4fad019dfe80e33015f3"
+    },
     {
       "title": "FDM CCS Insight: Chinese manufacturers accounted for just 19% of smartphones in Europe and 12% in the UK in 2026, down from 25% and 16%, respectively, in 2025 (Kieran Smith/Financial Times)",
       "title_zh": "",
@@ -141,6 +284,19 @@
       "collected_at": "2026-12-31T06:15:16.617715+00:00",
       "timeline": "recent",
       "title_hash": "c4070fdbfe834a97e9552e8f8ceb096fb5cb15434130399f0846e709e2dd44a6"
+    },
+    {
+      "title": "Unsloth Creative Studio",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/unsloth",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T04:02:02+00:00",
+      "published_raw": "2026-12-30T20:02:02-08:00",
+      "collected_at": "2026-12-31T14:35:47.396092+00:00",
+      "timeline": "recent",
+      "title_hash": "add245a4af3261d5f97a7100957202f361c04631866780d78a3b7661614b8c1f"
     },
     {
       "title": "A profile of CFTC Chairman Michael Selig, who has focused on asserting the agency's authority over prediction markets and on challenging US state regulations (Bloomberg)",
@@ -273,6 +429,19 @@
       "title_hash": "45186b9ae241d7a3c4261ad3b759db32cd14373737d055b9adb594b15ba7ccf0"
     },
     {
+      "title": "0security",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/0security",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-30T17:01:50+00:00",
+      "published_raw": "2026-12-30T09:01:50-08:00",
+      "collected_at": "2026-12-31T14:35:47.396092+00:00",
+      "timeline": "recent",
+      "title_hash": "5959ec42b15fad38f8926f607579ce90d2780ea8a6ca0310233f53de16434b95"
+    },
+    {
       "title": "Mozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue (Jim Edwards/Fortune)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261230/p27#a261230p27",
@@ -401,6 +570,19 @@
       "collected_at": "2026-12-30T16:58:43.971711+00:00",
       "timeline": "recent",
       "title_hash": "cf6571ac8980cc7e1347d6686a12d2d7459ac36beea40729c1830d722929b618"
+    },
+    {
+      "title": "blood-dav",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/blood-dav",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-30T13:38:47+00:00",
+      "published_raw": "2026-12-30T05:38:47-08:00",
+      "collected_at": "2026-12-31T14:35:47.396092+00:00",
+      "timeline": "recent",
+      "title_hash": "4c0459681a104caa477ccaf06097188586be81dbf8c8d4ba08bbb1e5d5abb96e"
     },
     {
       "title": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters)",
@@ -1014,6 +1196,19 @@
       "title_hash": "d864b1e087c31bb79a3beb74d9d53e5631eb15026766e7e4ff216fec161e4433"
     },
     {
+      "title": "Firecrawl People Search",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/extract-by-firecrawl",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-29T18:03:33+00:00",
+      "published_raw": "2026-12-29T10:03:33-08:00",
+      "collected_at": "2026-12-31T14:35:47.396092+00:00",
+      "timeline": "recent",
+      "title_hash": "431b5e8fc63d4588e07192efb1bd5cca21e9c626f9a4d0b93a465d109a53d55e"
+    },
+    {
       "title": "Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon (Loren Grush/Bloomberg)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261229/p14#a261229p14",
@@ -1259,6 +1454,19 @@
       "collected_at": "2026-12-29T17:14:19.181457+00:00",
       "timeline": "recent",
       "title_hash": "762f3b41fd5cbee637f6aba0659131095cb480a3cc8151e0c94ad8abc7d222ad"
+    },
+    {
+      "title": "ActionMeshV2 by Meta",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/meta",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-29T12:12:23+00:00",
+      "published_raw": "2026-12-29T04:12:23-08:00",
+      "collected_at": "2026-12-31T14:35:47.396092+00:00",
+      "timeline": "backfill",
+      "title_hash": "e86ef7489b93252f0894ef5d553aa66ac06a3242de5a3f8fbddcd352cd346da7"
     },
     {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -2728,6 +2936,19 @@
       "collected_at": "2026-12-26T17:39:43.477035+00:00",
       "timeline": "recent",
       "title_hash": "165ece89a738b8a7c69d75eacefe091fa99dd576c77accb979401a5f068bef6a"
+    },
+    {
+      "title": "Notion Custom Blocks",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/notion",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-26T15:50:13+00:00",
+      "published_raw": "2026-12-26T07:50:13-08:00",
+      "collected_at": "2026-12-31T14:35:47.396092+00:00",
+      "timeline": "backfill",
+      "title_hash": "6fb9c02aba9fe6376e1363f7ce02ce64e8bb74f12a5356e496c6682ff36d3de7"
     },
     {
       "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
@@ -16692,6 +16913,19 @@
       "collected_at": "2026-12-22T16:43:28.072817+00:00",
       "timeline": "backfill",
       "title_hash": "52b3009cd5151598ba797af44ce9721fe89479a3f664837862de60407ba86c00"
+    },
+    {
+      "title": "Murror: Practice Care",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/murror",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-02-26T07:18:32+00:00",
+      "published_raw": "2026-02-25T23:18:32-08:00",
+      "collected_at": "2026-12-31T14:35:47.396092+00:00",
+      "timeline": "backfill",
+      "title_hash": "a3aab4e2deddaadf8b0688a469cecbf5fd13c2fad81e8a47bb71c8462e3fd89e"
     },
     {
       "title": "Pop Site",
