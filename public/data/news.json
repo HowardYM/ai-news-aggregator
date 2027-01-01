@@ -1,108 +1,212 @@
 {
-  "updated_at": "2027-01-01T17:22:08.406507+00:00",
-  "total": 1484,
-  "new_count": 31,
+  "updated_at": "2027-01-01T23:34:25.455011+00:00",
+  "total": 1494,
+  "new_count": 10,
   "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2027-01-01T17:22:06.062092+00:00",
-      "checked_at": "2027-01-01T17:22:06.062101+00:00",
+      "last_success": "2027-01-01T23:34:18.518834+00:00",
+      "checked_at": "2027-01-01T23:34:18.518839+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2027-01-01T17:22:06.115562+00:00",
-      "checked_at": "2027-01-01T17:22:06.115563+00:00",
+      "last_success": "2027-01-01T23:34:21.731658+00:00",
+      "checked_at": "2027-01-01T23:34:21.731662+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2027-01-01T17:22:06.157674+00:00",
-      "checked_at": "2027-01-01T17:22:06.157676+00:00",
+      "last_success": "2027-01-01T23:34:21.823066+00:00",
+      "checked_at": "2027-01-01T23:34:21.823069+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2027-01-01T17:22:06.350307+00:00",
-      "checked_at": "2027-01-01T17:22:06.350308+00:00",
+      "last_success": "2027-01-01T23:34:22.327494+00:00",
+      "checked_at": "2027-01-01T23:34:22.327497+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2027-01-01T17:22:06.774739+00:00",
-      "checked_at": "2027-01-01T17:22:06.774741+00:00",
+      "last_success": "2027-01-01T23:34:22.955007+00:00",
+      "checked_at": "2027-01-01T23:34:22.955009+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2027-01-01T17:22:06.850515+00:00",
-      "checked_at": "2027-01-01T17:22:06.850517+00:00",
+      "last_success": "2027-01-01T23:34:23.224577+00:00",
+      "checked_at": "2027-01-01T23:34:23.224581+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2027-01-01T17:22:06.878189+00:00",
-      "checked_at": "2027-01-01T17:22:06.878190+00:00",
+      "last_success": "2027-01-01T23:34:23.314910+00:00",
+      "checked_at": "2027-01-01T23:34:23.314912+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2027-01-01T17:22:07.475926+00:00",
-      "checked_at": "2027-01-01T17:22:07.475930+00:00",
+      "last_success": "2027-01-01T23:34:24.307306+00:00",
+      "checked_at": "2027-01-01T23:34:24.307311+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2027-01-01T17:22:07.552926+00:00",
-      "checked_at": "2027-01-01T17:22:07.552927+00:00",
+      "last_success": "2027-01-01T23:34:24.398401+00:00",
+      "checked_at": "2027-01-01T23:34:24.398405+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2027-01-01T17:22:07.646694+00:00",
-      "checked_at": "2027-01-01T17:22:07.646696+00:00",
+      "last_success": "2027-01-01T23:34:24.552641+00:00",
+      "checked_at": "2027-01-01T23:34:24.552644+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2027-01-01T17:22:08.276478+00:00",
-      "checked_at": "2027-01-01T17:22:08.276480+00:00",
+      "last_success": "2027-01-01T23:34:25.291185+00:00",
+      "checked_at": "2027-01-01T23:34:25.291187+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2027-01-01T17:22:08.406190+00:00",
-      "checked_at": "2027-01-01T17:22:08.406192+00:00",
+      "last_success": "2027-01-01T23:34:25.454529+00:00",
+      "checked_at": "2027-01-01T23:34:25.454531+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/270101/p14#a270101p14",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2027-01-01T22:10:01+00:00",
+      "published_raw": "Fri, 01 Jan 2027 17:10:01 -0500",
+      "collected_at": "2027-01-01T23:34:22.954166+00:00",
+      "timeline": "recent",
+      "title_hash": "4eb0d3385fea77df572afce6d06c84a6bbde75573520f2e9f8a0512e339faf7e"
+    },
+    {
+      "title": "yilin wu catches passing clouds and gives them shape to stay",
+      "title_zh": "",
+      "link": "https://www.designboom.com/art/yilin-wu-passing-clouds-shape-ceramics-clay-interview/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2027-01-01T21:35:40+00:00",
+      "published_raw": "Fri, 01 Jan 2027 21:35:40 +0000",
+      "collected_at": "2027-01-01T23:34:25.290533+00:00",
+      "timeline": "recent",
+      "title_hash": "59bdaaf0f6099ae51ac21dfb3f5f0ff78fe74b99fb4311eb28eebdc22bb432e6"
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "title_zh": "",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "source_id": "verge",
+      "category": "产品应用",
+      "published": "2027-01-01T21:08:31+00:00",
+      "published_raw": "2027-01-01T16:08:31-05:00",
+      "collected_at": "2027-01-01T23:34:23.314266+00:00",
+      "timeline": "recent",
+      "title_hash": "512efc42ce5ce3730dbbdd928046d29195176bff5a97b885908eb5e8c5b5a0f7"
+    },
+    {
+      "title": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/270101/p13#a270101p13",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2027-01-01T20:45:45+00:00",
+      "published_raw": "Fri, 01 Jan 2027 15:45:45 -0500",
+      "collected_at": "2027-01-01T23:34:22.954166+00:00",
+      "timeline": "recent",
+      "title_hash": "90b4673b643d33adad0c323680351bd0b4bda6ea76dc5b021e30c22d1f17ebb6"
+    },
+    {
+      "title": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York (The Verge)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/270101/p12#a270101p12",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2027-01-01T19:15:36+00:00",
+      "published_raw": "Fri, 01 Jan 2027 14:15:36 -0500",
+      "collected_at": "2027-01-01T23:34:22.954166+00:00",
+      "timeline": "recent",
+      "title_hash": "ce3fcdc967304d4057dbcf32652ea2923ca1e636d38b2155ac8e9f8adbfd18e5"
+    },
+    {
+      "title": "AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/270101/p11#a270101p11",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2027-01-01T18:01:42+00:00",
+      "published_raw": "Fri, 01 Jan 2027 13:01:42 -0500",
+      "collected_at": "2027-01-01T23:34:22.954166+00:00",
+      "timeline": "recent",
+      "title_hash": "bf07a08770bfc440de7165c556506324ef80c451a193816a74b3a3996e6a57a9"
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "title_zh": "",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "category": "产品应用",
+      "published": "2027-01-01T18:00:00+00:00",
+      "published_raw": "Fri, 01 Jan 2027 18:00:00 +0000",
+      "collected_at": "2027-01-01T23:34:23.223304+00:00",
+      "timeline": "recent",
+      "title_hash": "155edb28e1fbd2e14235b09834b187e3a39c3dfc42bf4a55d0059f23e4c3dfa2"
+    },
+    {
+      "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/270101/p10#a270101p10",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2027-01-01T17:35:01+00:00",
+      "published_raw": "Fri, 01 Jan 2027 12:35:01 -0500",
+      "collected_at": "2027-01-01T23:34:22.954166+00:00",
+      "timeline": "recent",
+      "title_hash": "ec7c46764a4578990f4260a71ebd6aadf327b12811173ae2bbb76997f4178445"
+    },
     {
       "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
       "title_zh": "",
@@ -349,6 +453,19 @@
       "collected_at": "2027-01-01T06:49:45.446850+00:00",
       "timeline": "recent",
       "title_hash": "a877d94491258fc5f4265824045a5813c849181e3c36e9f90d8a5115675cba13"
+    },
+    {
+      "title": "ZipTwig",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/ziptwig",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T23:31:28+00:00",
+      "published_raw": "2026-12-31T15:31:28-08:00",
+      "collected_at": "2027-01-01T23:34:24.551653+00:00",
+      "timeline": "recent",
+      "title_hash": "b13dcf333aeb5ccb82f7a4e8d7a2ff8224a668eedaa726e6cb38f80f31ebd690"
     },
     {
       "title": "DoTell",
@@ -674,6 +791,19 @@
       "collected_at": "2026-12-31T21:23:09.873268+00:00",
       "timeline": "recent",
       "title_hash": "934bcdeb569b3a8604d7f7c9ee90dc417363c7c2c0121cfaa40a536cd1630558"
+    },
+    {
+      "title": "Audial Audio to MIDI",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/audialmusic-ai",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T15:37:45+00:00",
+      "published_raw": "2026-12-31T07:37:45-08:00",
+      "collected_at": "2027-01-01T23:34:24.551653+00:00",
+      "timeline": "recent",
+      "title_hash": "efd81367e067e9ce6f8b29cf1a79583b0f39123bddb36a189df1df5a142610d7"
     },
     {
       "title": "Filing: US utility Xcel Energy signs a 20-year deal to power an unnamed hyperscaler's data center, with an ~$8B investment and ~4.4GW of new generation planned (Katha Kalia/Reuters)",
