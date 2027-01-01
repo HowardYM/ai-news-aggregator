@@ -1,108 +1,264 @@
 {
-  "updated_at": "2027-01-01T06:49:47.944998+00:00",
-  "total": 1453,
-  "new_count": 8,
+  "updated_at": "2027-01-01T17:22:08.406507+00:00",
+  "total": 1484,
+  "new_count": 31,
   "active_sources": 12,
   "total_sources": 12,
   "source_status": [
     {
       "name": "OpenAI",
       "source_id": "openai",
-      "last_success": "2027-01-01T06:49:44.765710+00:00",
-      "checked_at": "2027-01-01T06:49:44.765720+00:00",
+      "last_success": "2027-01-01T17:22:06.062092+00:00",
+      "checked_at": "2027-01-01T17:22:06.062101+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Google DeepMind",
       "source_id": "deepmind",
-      "last_success": "2027-01-01T06:49:44.969572+00:00",
-      "checked_at": "2027-01-01T06:49:44.969573+00:00",
+      "last_success": "2027-01-01T17:22:06.115562+00:00",
+      "checked_at": "2027-01-01T17:22:06.115563+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Hugging Face",
       "source_id": "huggingface",
-      "last_success": "2027-01-01T06:49:45.089598+00:00",
-      "checked_at": "2027-01-01T06:49:45.089600+00:00",
+      "last_success": "2027-01-01T17:22:06.157674+00:00",
+      "checked_at": "2027-01-01T17:22:06.157676+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "NVIDIA",
       "source_id": "nvidia",
-      "last_success": "2027-01-01T06:49:45.289535+00:00",
-      "checked_at": "2027-01-01T06:49:45.289537+00:00",
+      "last_success": "2027-01-01T17:22:06.350307+00:00",
+      "checked_at": "2027-01-01T17:22:06.350308+00:00",
       "status": "success",
       "count": 18
     },
     {
       "name": "Techmeme",
       "source_id": "techmeme",
-      "last_success": "2027-01-01T06:49:45.447379+00:00",
-      "checked_at": "2027-01-01T06:49:45.447380+00:00",
+      "last_success": "2027-01-01T17:22:06.774739+00:00",
+      "checked_at": "2027-01-01T17:22:06.774741+00:00",
       "status": "success",
       "count": 15
     },
     {
       "name": "TechCrunch",
       "source_id": "techcrunch-ai",
-      "last_success": "2027-01-01T06:49:45.547922+00:00",
-      "checked_at": "2027-01-01T06:49:45.547925+00:00",
+      "last_success": "2027-01-01T17:22:06.850515+00:00",
+      "checked_at": "2027-01-01T17:22:06.850517+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "The Verge",
       "source_id": "verge",
-      "last_success": "2027-01-01T06:49:45.595341+00:00",
-      "checked_at": "2027-01-01T06:49:45.595343+00:00",
+      "last_success": "2027-01-01T17:22:06.878189+00:00",
+      "checked_at": "2027-01-01T17:22:06.878190+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "SemiAnalysis",
       "source_id": "semianalysis",
-      "last_success": "2027-01-01T06:49:46.282704+00:00",
-      "checked_at": "2027-01-01T06:49:46.282706+00:00",
+      "last_success": "2027-01-01T17:22:07.475926+00:00",
+      "checked_at": "2027-01-01T17:22:07.475930+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "TechCrunch Startups",
       "source_id": "tc-startups",
-      "last_success": "2027-01-01T06:49:46.375035+00:00",
-      "checked_at": "2027-01-01T06:49:46.375038+00:00",
+      "last_success": "2027-01-01T17:22:07.552926+00:00",
+      "checked_at": "2027-01-01T17:22:07.552927+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Product Hunt",
       "source_id": "producthunt",
-      "last_success": "2027-01-01T06:49:46.587202+00:00",
-      "checked_at": "2027-01-01T06:49:46.587203+00:00",
+      "last_success": "2027-01-01T17:22:07.646694+00:00",
+      "checked_at": "2027-01-01T17:22:07.646696+00:00",
       "status": "success",
       "count": 20
     },
     {
       "name": "Designboom",
       "source_id": "designboom",
-      "last_success": "2027-01-01T06:49:47.686527+00:00",
-      "checked_at": "2027-01-01T06:49:47.686529+00:00",
+      "last_success": "2027-01-01T17:22:08.276478+00:00",
+      "checked_at": "2027-01-01T17:22:08.276480+00:00",
       "status": "success",
       "count": 10
     },
     {
       "name": "TrendWatching",
       "source_id": "trendwatching",
-      "last_success": "2027-01-01T06:49:47.944717+00:00",
-      "checked_at": "2027-01-01T06:49:47.944719+00:00",
+      "last_success": "2027-01-01T17:22:08.406190+00:00",
+      "checked_at": "2027-01-01T17:22:08.406192+00:00",
       "status": "success",
       "count": 10
     }
   ],
   "items": [
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "title_zh": "",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "source_id": "verge",
+      "category": "产品应用",
+      "published": "2027-01-01T16:56:47+00:00",
+      "published_raw": "2027-01-01T11:56:47-05:00",
+      "collected_at": "2027-01-01T17:22:06.877835+00:00",
+      "timeline": "recent",
+      "title_hash": "17cb48e1b56bc529cab68baf18cf7c9bb40cb299186cf35ea65ada15d7d858f7"
+    },
+    {
+      "title": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\" (Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/270101/p9#a270101p9",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2027-01-01T16:45:31+00:00",
+      "published_raw": "Fri, 01 Jan 2027 11:45:31 -0500",
+      "collected_at": "2027-01-01T17:22:06.774285+00:00",
+      "timeline": "recent",
+      "title_hash": "7e56998b18d4cc1c066553c7744df0fb07ece31f03a99790bd4c7c9f877cdb59"
+    },
+    {
+      "title": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/270101/p8#a270101p8",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2027-01-01T16:15:46+00:00",
+      "published_raw": "Fri, 01 Jan 2027 11:15:46 -0500",
+      "collected_at": "2027-01-01T17:22:06.774285+00:00",
+      "timeline": "recent",
+      "title_hash": "56a64494964343f6a09342d908f8b9b8abb86bdbb026517b4c9a778d70f42769"
+    },
+    {
+      "title": "Some US data center developers are offering cash payments and \"rebates\" to residents to back their projects, as well as hiring \"local liaisons\" to persuade them (Zehra Munir/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/270101/p7#a270101p7",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "芯片算力",
+      "published": "2027-01-01T14:01:22+00:00",
+      "published_raw": "Fri, 01 Jan 2027 09:01:22 -0500",
+      "collected_at": "2027-01-01T17:22:06.774285+00:00",
+      "timeline": "recent",
+      "title_hash": "b42d56a0ebb4b3521c40455a19e57c788f8546dcea2b477187b48c45dba44558"
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "title_zh": "",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "source_id": "verge",
+      "category": "产品应用",
+      "published": "2027-01-01T13:00:00+00:00",
+      "published_raw": "2027-01-01T08:00:00-05:00",
+      "collected_at": "2027-01-01T17:22:06.877835+00:00",
+      "timeline": "recent",
+      "title_hash": "b65d4f418758581ddef732338a5a01a74b7328417f5cc5b41d908eff6e4100ad"
+    },
+    {
+      "title": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/270101/p6#a270101p6",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2027-01-01T11:00:59+00:00",
+      "published_raw": "Fri, 01 Jan 2027 06:00:59 -0500",
+      "collected_at": "2027-01-01T17:22:06.774285+00:00",
+      "timeline": "recent",
+      "title_hash": "018b5046a3f30dc67a899e4970118b390ac5baa6f877a48989267f6dec95ede9"
+    },
+    {
+      "title": "self-locking oyster-shell bioconcrete modules form artificial coral reef system in china’s waters",
+      "title_zh": "",
+      "link": "https://www.designboom.com/design/self-locking-oyster-shell-bioconcrete-modules-artificial-coral-reef-system-china-waters-chengjun-li/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2027-01-01T10:35:57+00:00",
+      "published_raw": "Fri, 01 Jan 2027 10:35:57 +0000",
+      "collected_at": "2027-01-01T17:22:08.276075+00:00",
+      "timeline": "recent",
+      "title_hash": "fa85723cfd99f92a42a92ef68c3ab595a10ba7e71fd3825b98a42f03aecb95f1"
+    },
+    {
+      "title": "Dating apps turn to group events as growth slows across the industry after its pandemic-era peak; Bumble hosted ~100 events in 15 US cities in 2026 (Kieran Smith/Financial Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/270101/p5#a270101p5",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2027-01-01T10:25:11+00:00",
+      "published_raw": "Fri, 01 Jan 2027 05:25:11 -0500",
+      "collected_at": "2027-01-01T17:22:06.774285+00:00",
+      "timeline": "recent",
+      "title_hash": "6055b855cde663d861b8fcd14f42d9e7ab3d29a6eefedebf8106b4d594b37348"
+    },
+    {
+      "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/270101/p4#a270101p4",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2027-01-01T07:30:01+00:00",
+      "published_raw": "Fri, 01 Jan 2027 02:30:01 -0500",
+      "collected_at": "2027-01-01T17:22:06.774285+00:00",
+      "timeline": "recent",
+      "title_hash": "530c9b91530ca8aa55f8dbf4189dbcbdacdaf9dc256a2093aa8f307c58ab39e0"
+    },
+    {
+      "title": "a trace of dinner transforms bones, shells, and glass bottles into ceramic glazes",
+      "title_zh": "",
+      "link": "https://www.designboom.com/design/a-trace-of-dinner-transforms-bones-shells-and-glass-bottles-into-glazes-into-ceramic-glazes/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2027-01-01T07:25:06+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:25:06 +0000",
+      "collected_at": "2027-01-01T17:22:08.276075+00:00",
+      "timeline": "recent",
+      "title_hash": "8309f7053f3340c7d3a979c95337328825a22524bdd7475558871d7c62e9633d"
+    },
+    {
+      "title": "designboom radar: exhibitions to see around the world this january",
+      "title_zh": "",
+      "link": "https://www.designboom.com/art/january-2026-exhibition-radar/",
+      "source": "Designboom",
+      "source_id": "designboom",
+      "category": "产品设计",
+      "published": "2027-01-01T07:15:28+00:00",
+      "published_raw": "Fri, 01 Jan 2027 07:15:28 +0000",
+      "collected_at": "2027-01-01T17:22:08.276075+00:00",
+      "timeline": "recent",
+      "title_hash": "1aea4dea46fd216af1c9f82bea8932efd0aad232ffa61c2eb29d6580e9dcc816"
+    },
+    {
+      "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
+      "title_zh": "",
+      "link": "https://www.techmeme.com/270101/p3#a270101p3",
+      "source": "Techmeme",
+      "source_id": "techmeme",
+      "category": "行业动态",
+      "published": "2027-01-01T06:55:04+00:00",
+      "published_raw": "Fri, 01 Jan 2027 01:55:04 -0500",
+      "collected_at": "2027-01-01T17:22:06.774285+00:00",
+      "timeline": "recent",
+      "title_hash": "a22e1e15cc60462fe80f0b1755e8487e5a92c4f8af7a40d9a53c3074cabe7f55"
+    },
     {
       "title": "Analysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none (Ziqian Zhong/LessWrong)",
       "title_zh": "",
@@ -156,6 +312,19 @@
       "title_hash": "e7f2912a12525ec58b17e83f169b9def1cb95ca6b2e6a62d8c1245b3ca010566"
     },
     {
+      "title": "DevRevenue",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/devrevenue",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2027-01-01T03:19:51+00:00",
+      "published_raw": "2026-12-31T19:19:51-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "ff957a08d466b2fbc8b05a16d3a632c4ff47731df80fe9682447f60fb6d19c77"
+    },
+    {
       "title": "DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261231/p25#a261231p25",
@@ -182,6 +351,19 @@
       "title_hash": "a877d94491258fc5f4265824045a5813c849181e3c36e9f90d8a5115675cba13"
     },
     {
+      "title": "DoTell",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/dotell",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T23:26:03+00:00",
+      "published_raw": "2026-12-31T15:26:03-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "7f25a0a0c2a01f3641a1512f9461cbb5c4211405c85d58cdeca6e8ce3857a7ea"
+    },
+    {
       "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261231/p23#a261231p23",
@@ -193,6 +375,32 @@
       "collected_at": "2027-01-01T06:49:45.446850+00:00",
       "timeline": "recent",
       "title_hash": "15a0b7816c1213aba31c29054e25124ef930f728e4c773f75d52e1afbb5aa320"
+    },
+    {
+      "title": "VM Bridge",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/vm-bridge",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T22:59:05+00:00",
+      "published_raw": "2026-12-31T14:59:05-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "7c56eca6272063a57140d3d331e672eeb4d55cbcafa65c0a1c8488977912e2a0"
+    },
+    {
+      "title": "Hum",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/hum-9",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T22:43:33+00:00",
+      "published_raw": "2026-12-31T14:43:33-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "04fb78ddc42ed5b74614607666e7180ed3c1e87c2ba111484386965dfd0c1bda"
     },
     {
       "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
@@ -232,6 +440,19 @@
       "collected_at": "2026-12-31T21:23:08.482890+00:00",
       "timeline": "recent",
       "title_hash": "d90a066a2db8cdb59bc0ac1e1c924c00bc7b0c5fddd7e10f36501624cfcb2304"
+    },
+    {
+      "title": "Xiaomi-Robotics-2",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/xiaomi",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T20:38:58+00:00",
+      "published_raw": "2026-12-31T12:38:58-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "02aa3a4666f4afd4b26089d9cb406a1c180c6238ed6a29fae6e16b4492b286de"
     },
     {
       "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
@@ -312,6 +533,19 @@
       "title_hash": "50e91d9090384e0ae21e4861b202f872294eeef5ff447480edd4beed67405b04"
     },
     {
+      "title": "Spotyum",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/spotyum",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T19:05:48+00:00",
+      "published_raw": "2026-12-31T11:05:48-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "a9063817d6d7881e194e0f92192c2761361ff4f722049a4a2bf266cdc1f6382a"
+    },
+    {
       "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261231/p14#a261231p14",
@@ -323,6 +557,19 @@
       "collected_at": "2026-12-31T21:23:08.482890+00:00",
       "timeline": "recent",
       "title_hash": "004bc834dfe8c7ed81b70f2a47e0926c3bb1f9a6799d37341d2f62165282a728"
+    },
+    {
+      "title": "mindmirror",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/mindmirror-4",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T18:49:02+00:00",
+      "published_raw": "2026-12-31T10:49:02-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "a4f37bf833c600ee1efe432f866da51a919e1d57170d0c9e1d62906803349077"
     },
     {
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -351,6 +598,19 @@
       "title_hash": "d8070c765cb822c1aa5c23549ec33e42fb79dcddf6ab4f8285a0ceae5b751727"
     },
     {
+      "title": "Grumbo",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/grumbo",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T17:44:21+00:00",
+      "published_raw": "2026-12-31T09:44:21-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "a4301ba02f0e5e96f247ca9fe3fe6f59d8cfb74ac6e61801a50f5fbd5b8bf6bf"
+    },
+    {
       "title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)",
       "title_zh": "",
       "link": "https://www.techmeme.com/261231/p12#a261231p12",
@@ -362,6 +622,32 @@
       "collected_at": "2026-12-31T21:23:08.482890+00:00",
       "timeline": "recent",
       "title_hash": "2727538f4a05662a257ddf169e52a49ae77c26701daa33fe5f246e2c0f79c460"
+    },
+    {
+      "title": "Lucebox",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/lucebox",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T16:40:55+00:00",
+      "published_raw": "2026-12-31T08:40:55-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "83c64f48fa814756721b758ed6409faaaa39d0fa5d9bb69d70e5e0d0ed006550"
+    },
+    {
+      "title": "Graphify",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/graphify-4",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T16:40:49+00:00",
+      "published_raw": "2026-12-31T08:40:49-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "aaef3928cdb8052e107b1f5fb01b60a1e9461a72fbd484f0df71b8553196d0e9"
     },
     {
       "title": "France's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)",
@@ -401,6 +687,45 @@
       "collected_at": "2026-12-31T21:23:08.482890+00:00",
       "timeline": "recent",
       "title_hash": "fa62d48fd6007349dc893dd003faa403d717310f10de251f8053b2f41a648aa9"
+    },
+    {
+      "title": "Omi TeamUp",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/omi-teamup",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T14:42:42+00:00",
+      "published_raw": "2026-12-31T06:42:42-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "ba32202d607850c03c3eec43bf834fc63e90a0873386a95a6e07381a416e5cbd"
+    },
+    {
+      "title": "StarVessel",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/starvessel",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T14:08:46+00:00",
+      "published_raw": "2026-12-31T06:08:46-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "b51484db3c68c338d5a0d0ca05ff5b5280b4fd55a9b31da8d8eb27059d267d9f"
+    },
+    {
+      "title": "Autumn",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/autumn-5",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T13:03:30+00:00",
+      "published_raw": "2026-12-31T05:03:30-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "defae04158b9c17d7b4a5f7bd72bd712dc1d10b0ddc1fbcc07bb76bb1d27b75f"
     },
     {
       "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)",
@@ -468,6 +793,19 @@
       "title_hash": "788ba3c585007a6feacea5bda787b30272bf4a99ce4783fa1ff1ac6880068ebc"
     },
     {
+      "title": "meadow",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/meadow-4",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T10:40:09+00:00",
+      "published_raw": "2026-12-31T02:40:09-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "6d02f7d61e02d070944a9a37856f43d78fb89f8adea6150cd2fdcb53d2a4cc4a"
+    },
+    {
       "title": "a kitchen doubles as a library in this playful renovation of a 1950s apartment",
       "title_zh": "",
       "link": "https://www.designboom.com/architecture/double-sided-kitchen-doubles-library-renovation-house-apartment-guillermo-trapiello/",
@@ -479,6 +817,19 @@
       "collected_at": "2026-12-31T14:35:48.345823+00:00",
       "timeline": "recent",
       "title_hash": "aa55f10cb0b9165143a1538c71f0596705e70ccd46ebebcdbe3ac55673c7ece2"
+    },
+    {
+      "title": "Skope",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/skope-4",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T08:56:40+00:00",
+      "published_raw": "2026-12-31T00:56:40-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "71581251f58f106def4d089eeaeac91745cbadcfdf0661eabb69df5d7724531b"
     },
     {
       "title": "yuji okitsu translates bao bao issey miyake’s geometric bags into optical lens installation in hong kong",
@@ -518,6 +869,19 @@
       "collected_at": "2026-12-31T14:35:46.085766+00:00",
       "timeline": "recent",
       "title_hash": "c6b528146b0177314853e697b65e6ce13dcf6ee70562c5726e17de0ce670bb50"
+    },
+    {
+      "title": "Kelvin",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/kelvin-2",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-31T06:34:19+00:00",
+      "published_raw": "2026-12-30T22:34:19-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "03105d508afac3108f115aef7a1c685b848f06631b81f2345535458c5937631f"
     },
     {
       "title": "Hedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026 (Financial Times)",
@@ -687,6 +1051,19 @@
       "collected_at": "2026-12-30T23:36:43.873021+00:00",
       "timeline": "recent",
       "title_hash": "1ec48c9d60e80c5149cdbcf8f7009d8b2b1684f2f9bf58ee0b1091ae7064544d"
+    },
+    {
+      "title": "Blober.io",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/blober-io",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-30T21:22:33+00:00",
+      "published_raw": "2026-12-30T13:22:33-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "recent",
+      "title_hash": "56894b90a1ae88c6d596ad6f630a68d8fc7f1a8dd7fb80903a025fb4625fde3c"
     },
     {
       "title": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010 (Sangmi Cha/Bloomberg)",
@@ -1469,6 +1846,19 @@
       "title_hash": "effb15393a493f29f6a631019a323ae4c03e7c5832530b9c43560ea2b3fb6b07"
     },
     {
+      "title": "Metal",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/metal-3",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-29T20:27:57+00:00",
+      "published_raw": "2026-12-29T12:27:57-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "backfill",
+      "title_hash": "03ecab669ba200ba17f994677e88894400fd627e6f70439247ce0cbda8ca9a20"
+    },
+    {
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "title_zh": "",
       "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
@@ -1649,6 +2039,19 @@
       "collected_at": "2026-12-29T17:14:19.262703+00:00",
       "timeline": "recent",
       "title_hash": "878abc353fa73b17b60ca10838c9a3e468d86d6cf9909ac39c9365eb82297d48"
+    },
+    {
+      "title": "Sturdy",
+      "title_zh": "",
+      "link": "https://www.producthunt.com/products/sturdy-2",
+      "source": "Product Hunt",
+      "source_id": "producthunt",
+      "category": "新品发布",
+      "published": "2026-12-29T15:30:03+00:00",
+      "published_raw": "2026-12-29T07:30:03-08:00",
+      "collected_at": "2027-01-01T17:22:07.646164+00:00",
+      "timeline": "backfill",
+      "title_hash": "25a5c452fb9585d5c81a63b29d537d5505a91ed9722eb95e8e80f42c005041e8"
     },
     {
       "title": "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)",
